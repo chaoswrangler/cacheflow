@@ -1,5 +1,5 @@
 # Cache Flow: Design & UX research (AI, engineering & data)
-# 2 open roles first found 24 hours before 2026-11-28 15:04 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-11-29 00:08 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Program Manager, Content Designer, Learning Innovation, Amazon Customer Service | Amazon / AWS | Seattle, Washington, USA | onsite | base $82,700–$129,800 | category: Design & UX research | level: Mid | posted 2026-11-26 | found 2026-11-28 | req 10615067 | skills: Customer success & adoption, Training & certification programs, 0→1 incubation, Program management, AI / ML (general), Generative AI / LLMs, Agents & agentic workflows, AI governance | https://www.amazon.jobs/en/jobs/10615067/program-manager-content-designer-learning-innovation-amazon-customer-service
