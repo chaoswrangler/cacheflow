@@ -1,6 +1,5 @@
 # Cache Flow: Consulting & advisory (Consulting & advisory)
-# 2 open roles first found 24 hours before 2026-11-29 00:08 (UTC). Updated after each collection, about 4 times a day.
+# 0 open roles first found 24 hours before 2026-11-29 15:42 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Merchandising Transformation Senior Consultant | Deloitte | location not stated | unknown | pay not stated | category: Strategy, business operations & chief of staff, Consulting & advisory | level: Senior | post date unknown | found 2026-11-28 | https://apply.deloitte.com/en_US/careers/JobDetail/Merchandising-Transformation-Senior-Consultant/375613
-Senior Consultant, Operations/Finance Tax Strategy - Tax Transformation | Deloitte | location not stated | unknown | pay not stated | category: Strategy, business operations & chief of staff, Consulting & advisory, Finance & accounting | level: Senior | post date unknown | found 2026-11-28 | https://apply.deloitte.com/en_US/careers/JobDetail/Senior-Consultant-Operations-Finance-Tax-Strategy-Tax-Transformation/365479
+

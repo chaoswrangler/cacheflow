@@ -1,5 +1,5 @@
 # Cache Flow: GRC, risk & privacy (Security practitioners)
-# 1 open roles first found 24 hours before 2026-11-29 00:08 (UTC). Updated after each collection, about 4 times a day.
+# 0 open roles first found 24 hours before 2026-11-29 15:42 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Tax Manager Global Withholding Tax, Foreign Reporting and Compliance | Amazon / AWS | Seattle, Washington, USA | onsite | base $89,900–$157,200 | category: GRC, risk & privacy, Finance & accounting | level: Mid | posted 2026-11-27 | found 2026-11-28 | req 10616053 | skills: Scripting (Python / PowerShell), SQL, GRC & compliance, Audit, Customer success & adoption, 0→1 incubation, Automation, Financial services | https://www.amazon.jobs/en/jobs/10616053/tax-manager-global-withholding-tax-foreign-reporting-and-compliance
+
