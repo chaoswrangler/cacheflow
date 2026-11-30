@@ -1,5 +1,7 @@
 # Cache Flow: Customer support (Corporate functions)
-# 1 open roles first found 24 hours before 2026-11-30 01:41 (UTC). Updated after each collection, about 4 times a day.
+# 3 open roles first found 24 hours before 2026-11-30 15:06 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
+Data Platform Support Lead | Deloitte | location not stated | unknown | pay not stated | category: Customer support | level: Lead/principal | post date unknown | found 2026-11-30 | https://apply.deloitte.com/en_US/careers/JobDetail/Data-Platform-Support-Lead/375982
 Manager, Customer Support | PermitFlow | New York City, NY | hybrid | pay not stated | category: Customer support | level: Mid | posted 2026-11-29 | found 2026-11-29 | skills: GRC & compliance, Sales enablement, Customer success & adoption, Escalation management, AI / ML (general), Agents & agentic workflows, AI platforms (OpenAI, Bedrock, Vertex), Automation | https://jobs.ashbyhq.com/permitflow/08d45471-0427-4024-a3e9-b65142e77bcd
+Senior Technical Support Engineer | Salesforce | California - San Francisco | onsite | pay not stated | category: Customer support | level: Senior | approx. 2026-11-30 | found 2026-11-30 | req JR362333 | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Senior-Technical-Support-Engineer_JR362333
