@@ -1,5 +1,6 @@
 # Cache Flow: Sales & solutions engineering (Sales & customer success)
-# 0 open roles first found 24 hours before 2026-11-29 15:42 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-11-30 01:41 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-
+Solutions Engineer - Egypt | Cisco | Cairo, Egypt | onsite | pay not stated | category: Sales & solutions engineering | level: Mid | posted 2026-11-28 | found 2026-11-30 | req 2030341 | skills: CISSP / CISM / CCSP, Pipeline & revenue, Complex deals & negotiation, Territory & account planning, Positioning & messaging, Pre-sales / solutions, RFPs & security questionnaires, Value engineering & ROI | https://careers.cisco.com/global/en/job/2030341
+Solutions Engineer - ORANGE COUNTY | Splunk | Irvine, California, United States of America | onsite | pay $212,200–$308,300 | category: Sales & solutions engineering | level: Mid | posted 2026-10-26 | found 2026-11-30 | req 2025184 | skills: CompTIA Security+, AWS, Azure, Observability, Pipeline & revenue, Territory & account planning, Channel & partners, Business development & strategic partner | https://careers.cisco.com/global/en/job/2025184

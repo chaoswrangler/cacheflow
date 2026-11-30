@@ -715,3 +715,90 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-23,Legal tech,other,22,22,13,13,5,20,124000,186000,0,0,2
 2026-11-23,Legal tech,people,1,1,2,2,5,1,103000,155000,0,0,1
 2026-11-23,Legal tech,product,1,1,0,0,,0,,,1,0,1
+2026-11-30,AI,all,1,1,1,1,10.2,1,223000,318000,0,0,1
+2026-11-30,AI,finance,0,0,1,1,10.2,0,,,0,0,0
+2026-11-30,AI,other,1,1,0,0,,1,223000,318000,0,0,1
+2026-11-30,all,ai,2,2,2,2,10,2,164500,200000,0,1,1
+2026-11-30,all,all,171,171,95,95,8.1,13,164500,200000,2,1,17
+2026-11-30,all,consulting,0,0,1,1,6.1,0,,,0,0,0
+2026-11-30,all,cs,1,1,4,4,8,0,,,0,0,1
+2026-11-30,all,data,1,1,1,1,8.2,0,,,0,0,1
+2026-11-30,all,demand,1,1,2,2,10,1,179900,243400,0,0,1
+2026-11-30,all,design,0,0,2,2,9,0,,,0,0,0
+2026-11-30,all,eng,32,32,16,16,8,0,,,0,0,1
+2026-11-30,all,finance,5,5,7,7,8.1,0,,,0,0,1
+2026-11-30,all,grc,1,1,1,1,8.2,0,,,0,0,1
+2026-11-30,all,gtm,1,1,1,1,5.2,0,,,0,0,1
+2026-11-30,all,learning,0,0,1,1,7.1,0,,,0,0,0
+2026-11-30,all,marketing,0,0,5,5,9.9,0,,,0,0,0
+2026-11-30,all,mleng,12,12,1,1,6.1,1,143700,194400,0,0,3
+2026-11-30,all,other,98,98,15,15,8.1,4,152000,241000,0,0,10
+2026-11-30,all,partner,1,1,1,1,9.9,1,149000,215750,0,0,1
+2026-11-30,all,people,2,2,4,4,8,2,120000,142500,0,0,2
+2026-11-30,all,pmm,0,0,1,1,9.9,0,,,0,0,0
+2026-11-30,all,product,2,2,6,6,9,1,149000,215750,0,0,2
+2026-11-30,all,sales,3,3,7,7,8.1,0,,,2,0,2
+2026-11-30,all,se,2,2,2,2,8,1,212200,308300,0,0,2
+2026-11-30,all,seceng,2,2,3,3,8.1,0,,,0,0,1
+2026-11-30,all,secops,2,2,2,2,5,0,,,0,0,1
+2026-11-30,all,strategy,0,0,6,6,10,0,,,0,0,0
+2026-11-30,all,support,0,0,5,5,8.2,0,,,0,0,0
+2026-11-30,all,threat,0,0,1,1,4.3,0,,,0,0,0
+2026-11-30,all,tpm,13,13,9,9,8.1,1,91000,209500,0,0,3
+2026-11-30,all,uncategorized,0,0,4,4,10,0,,,0,0,0
+2026-11-30,"Cloud, data & dev tools",all,2,2,2,2,9,0,,,2,0,1
+2026-11-30,"Cloud, data & dev tools",sales,2,2,1,1,8.1,0,,,2,0,1
+2026-11-30,"Cloud, data & dev tools",uncategorized,0,0,1,1,10.2,0,,,0,0,0
+2026-11-30,Consumer & marketplaces,all,0,0,1,1,6.1,0,,,0,0,0
+2026-11-30,Consumer & marketplaces,mleng,0,0,1,1,6.1,0,,,0,0,0
+2026-11-30,Cybersecurity,all,6,6,8,8,10,2,196100,337400,0,0,2
+2026-11-30,Cybersecurity,eng,0,0,2,2,10,0,,,0,0,0
+2026-11-30,Cybersecurity,other,5,5,1,1,10.2,1,180000,366500,0,0,2
+2026-11-30,Cybersecurity,people,0,0,1,1,10.2,0,,,0,0,0
+2026-11-30,Cybersecurity,sales,0,0,2,2,10,0,,,0,0,0
+2026-11-30,Cybersecurity,se,1,1,1,1,7.1,1,212200,308300,0,0,1
+2026-11-30,Cybersecurity,threat,0,0,1,1,4.3,0,,,0,0,0
+2026-11-30,Enterprise SaaS,all,90,90,4,4,10,2,112000,152875,0,0,4
+2026-11-30,Enterprise SaaS,eng,0,0,4,4,10,0,,,0,0,0
+2026-11-30,Enterprise SaaS,mleng,1,1,0,0,,0,,,0,0,1
+2026-11-30,Enterprise SaaS,other,80,80,0,0,,0,,,0,0,2
+2026-11-30,Enterprise SaaS,partner,1,1,0,0,,1,149000,215750,0,0,1
+2026-11-30,Enterprise SaaS,people,1,1,0,0,,1,75000,90000,0,0,1
+2026-11-30,Enterprise SaaS,product,1,1,0,0,,1,149000,215750,0,0,1
+2026-11-30,Enterprise SaaS,tpm,7,7,0,0,,0,,,0,0,1
+2026-11-30,Fintech & financial services,all,2,2,3,3,4.3,0,,,0,0,1
+2026-11-30,Fintech & financial services,other,2,2,2,2,4,0,,,0,0,1
+2026-11-30,Fintech & financial services,seceng,0,0,1,1,2.2,0,,,0,0,0
+2026-11-30,Fintech & financial services,secops,0,0,1,1,2.2,0,,,0,0,0
+2026-11-30,Healthcare & life sciences,all,1,1,0,0,,1,165000,195000,0,0,1
+2026-11-30,Healthcare & life sciences,people,1,1,0,0,,1,165000,195000,0,0,1
+2026-11-30,Hyperscaler & big tech,ai,0,0,2,2,10,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,all,65,65,72,72,8,3,143700,209500,0,0,4
+2026-11-30,Hyperscaler & big tech,consulting,0,0,1,1,6.1,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,cs,1,1,4,4,8,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,data,1,1,1,1,8.2,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,demand,1,1,2,2,10,1,179900,243400,0,0,1
+2026-11-30,Hyperscaler & big tech,design,0,0,2,2,9,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,eng,32,32,10,10,8,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,finance,5,5,6,6,8,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,grc,1,1,1,1,8.2,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,gtm,1,1,1,1,5.2,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,learning,0,0,1,1,7.1,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,marketing,0,0,5,5,9.9,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,mleng,11,11,0,0,,1,143700,194400,0,0,2
+2026-11-30,Hyperscaler & big tech,other,8,8,8,8,8,0,,,0,0,2
+2026-11-30,Hyperscaler & big tech,partner,0,0,1,1,9.9,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,people,0,0,3,3,4.9,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,pmm,0,0,1,1,9.9,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,product,1,1,6,6,9,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,sales,1,1,4,4,8,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,se,1,1,1,1,7.9,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,seceng,2,2,2,2,9,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,secops,2,2,1,1,8.1,0,,,0,0,1
+2026-11-30,Hyperscaler & big tech,strategy,0,0,6,6,10,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,support,0,0,5,5,8.2,0,,,0,0,0
+2026-11-30,Hyperscaler & big tech,tpm,6,6,9,9,8.1,1,91000,209500,0,0,2
+2026-11-30,Hyperscaler & big tech,uncategorized,0,0,3,3,9.9,0,,,0,0,0
+2026-11-30,"Industrial, mobility & govtech",ai,2,2,0,0,,2,164500,200000,0,1,1
+2026-11-30,"Industrial, mobility & govtech",all,4,4,4,4,7,4,144250,182000,0,1,3
+2026-11-30,"Industrial, mobility & govtech",other,2,2,4,4,7,2,97000,124500,0,0,2

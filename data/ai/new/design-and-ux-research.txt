@@ -1,5 +1,5 @@
 # Cache Flow: Design & UX research (AI, engineering & data)
-# 1 open roles first found 24 hours before 2026-11-29 15:42 (UTC). Updated after each collection, about 4 times a day.
+# 1 open roles first found 24 hours before 2026-11-30 01:41 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Product Designer | Coinbase | Remote - USA; US - Remote Zone 1 (Job Requisitions Only) | remote | base $180,370–$212,200 | category: Design & UX research | level: Senior | first published 2026-11-28 | found 2026-11-29 | req P78993 | skills: Privacy, Pricing & packaging, Demand generation, Customer success & adoption, Product management, Product strategy & roadmap, Program management, AI / ML (general) | https://www.coinbase.com/careers/positions/8407169?gh_jid=8407169
