@@ -1,5 +1,5 @@
 # Cache Flow: Customer support (Corporate functions)
-# 50 open roles first found 24 hours before 2026-12-03 12:57 (UTC). Updated after each collection, about 4 times a day.
+# 50 open roles first found 24 hours before 2026-12-03 14:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Support Lead - Manhattan Active OMS | Accenture | location not stated | unknown | pay not stated | category: Customer support | level: Lead/principal | approx. 2026-12-01 | found 2026-12-03 | req R00376143 | https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Columbus-400-W-Nationwide-Blvd-Corp/Support-Lead---Manhattan-Active-OMS_R00376143

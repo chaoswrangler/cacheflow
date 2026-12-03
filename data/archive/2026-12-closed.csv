@@ -2062,3 +2062,54 @@ gh:adyen:8090235,2026-12-03T12:40:48.844Z,2026-12-03T01:01:20.817Z,0.5,Adyen,Sof
 wd:nvidia:JR2028791,2026-12-03T12:40:48.844Z,2026-11-21T21:58:58.541Z,11.6,NVIDIA,Senior Staff Software Engineer - Agentic IT Operations,complete_search
 wd:nvidia:JR2027716,2026-12-03T12:40:48.844Z,2026-11-21T21:58:58.541Z,11.6,NVIDIA,"Senior DTCO Engineer, CPU Physical Design",complete_search
 wd:nvidia:JR2018046-1,2026-12-03T12:40:48.844Z,2026-11-21T21:58:58.541Z,11.6,NVIDIA,"Senior Debug System Engineer, Datacenter",complete_search
+wd:accenture:R00361715-1,2026-12-03T14:14:56.068Z,2026-11-21T21:58:58.541Z,11.7,Accenture,"Senior Backend SaaS Engineer (Go, Python, Node.js)",complete_search
+wd:accenture:R00349614,2026-12-03T14:14:56.068Z,2026-11-21T21:58:58.541Z,11.7,Accenture,Life & Annuity Application Data Lead,complete_search
+wd:accenture:R00352351,2026-12-03T14:14:56.068Z,2026-11-22T02:50:32.012Z,11.5,Accenture,SAP RISE Technical Senior Manager - Consumer Goods,complete_search
+wd:accenture:R00353368,2026-12-03T14:14:56.068Z,2026-11-22T02:50:32.012Z,11.5,Accenture,Forward Deployed AI Engineer Sr Manager,complete_search
+wd:accenture:R00335102,2026-12-03T14:14:56.068Z,2026-11-22T15:57:15.604Z,10.9,Accenture,Oracle Sales Capture Senior Manager,complete_search
+wd:accenture:R00362967,2026-12-03T14:14:56.068Z,2026-11-21T21:58:58.541Z,11.7,Accenture,Service CCaaS Technology Delivery Lead,complete_search
+wd:accenture:R00359060,2026-12-03T14:14:56.068Z,2026-11-22T02:50:32.012Z,11.5,Accenture,Data Architect / Data Engineering Lead - Financial Services,complete_search
+wd:accenture:R00365702,2026-12-03T14:14:56.068Z,2026-11-21T21:58:58.541Z,11.7,Accenture,Travel Security Senior Manager,complete_search
+wd:accenture:R00367592,2026-12-03T14:14:56.068Z,2026-11-21T21:58:58.541Z,11.7,Accenture,Digital Forensics & Incident Response Specialist,complete_search
+wd:accenture:R00354005,2026-12-03T14:14:56.068Z,2026-11-21T23:36:19.243Z,11.6,Accenture,AI Solution Engineer,complete_search
+ashby:mistral-ai:3fbccc6e-277e-437c-b1c0-8ea0cb34d98c,2026-12-03T14:14:56.068Z,2026-11-20T04:50:02.629Z,13.4,Mistral AI,Security Compliance Specialist,complete_scan
+ashby:mistral-ai:029a7f5b-cbbf-42b7-bda9-5e29e1a8dcc4,2026-12-03T14:14:56.068Z,2026-11-20T04:50:02.629Z,13.4,Mistral AI,Senior Third-Party Risk Specialist,complete_scan
+gh:rubrik:8303160,2026-12-03T14:14:56.068Z,2026-11-19T19:34:22.449Z,13.8,Rubrik,Channel Development Manager - Ohio Valley,complete_scan
+html:apple:operations-program-manager-post-ramp-qualification,2026-12-03T14:14:56.068Z,2026-12-03T12:40:48.844Z,0.1,Apple,"Operations Program Manager, Post Ramp Qualification",complete_scan
+html:apple:senior-ml-infrastructure-engineer-ve-algorithms,2026-12-03T14:14:56.068Z,2026-12-03T12:40:48.844Z,0.1,Apple,Senior ML Infrastructure Engineer - VE Algorithms,complete_scan
+html:apple:camera-embedded-software-engineer,2026-12-03T14:14:56.068Z,2026-12-03T12:40:48.844Z,0.1,Apple,Camera Embedded Software Engineer,complete_scan
+html:apple:simulation-automation-lead,2026-12-03T14:14:56.068Z,2026-12-03T12:40:48.844Z,0.1,Apple,Simulation Automation Lead,complete_scan
+html:apple:realitykit-os-integration-platform-rendering-software-engineer-vision-products-software,2026-12-03T14:14:56.068Z,2026-12-03T12:40:48.844Z,0.1,Apple,"RealityKit OS Integration Platform Rendering Software Engineer, Vision Products Software",complete_scan
+html:apple:machine-learning-engineer-system-experience-proactive,2026-12-03T14:14:56.068Z,2026-12-03T12:40:48.844Z,0.1,Apple,"Machine Learning Engineer, System Experience - Proactive",complete_scan
+gh:databricks:8438263002,2026-12-03T14:14:56.068Z,2026-11-24T20:42:14.987Z,8.7,Databricks,Industry Executive- DoW (AI Transformation),complete_scan
+gh:datadog:8289964,2026-12-03T14:14:56.068Z,2026-11-19T19:34:22.449Z,13.8,Datadog,"Director, Key Accounts",complete_scan
+gh:doordashusa:8383962,2026-12-03T14:14:56.068Z,2026-11-20T04:50:02.629Z,13.4,DoorDash,DashMart Shift Lead,complete_scan
+gh:doordashusa:8440774,2026-12-03T14:14:56.068Z,2026-12-03T12:40:48.844Z,0.1,DoorDash,District Manager - Dashmart,complete_scan
+gh:doordashusa:8440778,2026-12-03T14:14:56.068Z,2026-12-03T12:40:48.844Z,0.1,DoorDash,District Manager - Dashmart,complete_scan
+gh:doordashusa:6394889,2026-12-03T14:14:56.068Z,2026-11-20T04:50:02.629Z,13.4,DoorDash,Shift Lead - North Valley,complete_scan
+gh:elastic:8412102,2026-12-03T14:14:56.068Z,2026-12-01T18:30:11.426Z,1.8,Elastic,"Senior Security Research Engineer, MLOps",complete_scan
+gh:veeamsoftware:5031442101,2026-12-03T14:14:56.068Z,2026-11-20T04:50:02.629Z,13.4,Veeam,"Workplace Services Specialist III (Onsite:  San Jose, CA office)",complete_scan
+gh:sentinellabs:8209730003,2026-12-03T14:14:56.068Z,2026-11-24T20:42:14.987Z,8.7,SentinelOne,"Senior Customer Success Manager, Dedicated",complete_scan
+ashby:noxmetals:601b9b37-14d5-43c4-b6c7-f5f8bddf8f99,2026-12-03T14:14:56.068Z,2026-11-25T04:15:57.751Z,8.4,Nox Metals,Customer Success Manager,complete_scan
+ashby:noxmetals:2b25e0b0-0a4b-4a7e-855a-f35939d9ef1d,2026-12-03T14:14:56.068Z,2026-11-25T04:15:57.751Z,8.4,Nox Metals,Business Development Representative,complete_scan
+gh:yubico:4517129009,2026-12-03T14:14:56.068Z,2026-11-26T02:35:05.784Z,7.5,Yubico,Sr. Business Operations Analyst,complete_scan
+gh:pendo:8526974002,2026-12-03T14:14:56.068Z,2026-11-19T19:34:22.449Z,13.8,Pendo,Lead Product Marketing Manager,complete_scan
+wd:crowdstrike:R30528,2026-12-03T14:14:56.068Z,2026-11-19T20:33:44.484Z,13.7,CrowdStrike,"Sr. Software Engineer, UI Developer Tooling (Hybrid, New York)",complete_search
+orc:jpmc:210811646,2026-12-03T14:14:56.068Z,2026-12-03T01:01:20.817Z,0.6,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Christiana Fashion Center Branch, Newark, DE",complete_scan
+orc:jpmc:210812354,2026-12-03T14:14:56.068Z,2026-12-03T01:01:20.817Z,0.6,JPMorgan Chase,Senior Home Lending Advisor - New York NY - Radio City,complete_scan
+orc:jpmc:210813437,2026-12-03T14:14:56.068Z,2026-12-03T01:01:20.817Z,0.6,JPMorgan Chase,"J.P. Morgan Advisors - Wealth Advisor Development Associate- Chicago, IL",complete_scan
+orc:jpmc:210813440,2026-12-03T14:14:56.068Z,2026-12-03T01:01:20.817Z,0.6,JPMorgan Chase,Applied Artificial Intelligence/ Machine Learning - Sr Assoc,complete_scan
+orc:jpmc:210803339,2026-12-03T14:14:56.068Z,2026-11-30T14:42:56.934Z,3,JPMorgan Chase,Project Manager,complete_scan
+orc:jpmc:210806533,2026-12-03T14:14:56.068Z,2026-11-24T16:04:32.972Z,8.9,JPMorgan Chase,AML Escalations Associate,complete_scan
+orc:jpmc:210811604,2026-12-03T14:14:56.068Z,2026-11-24T20:42:14.987Z,8.7,JPMorgan Chase,"Branch Operations Lead - Norristown, PA",complete_scan
+orc:jpmc:210800695,2026-12-03T14:14:56.068Z,2026-12-03T01:01:20.817Z,0.6,JPMorgan Chase,U.S. Private Bank – Investment Professional,complete_scan
+orc:jpmc:210813423,2026-12-03T14:14:56.068Z,2026-12-03T01:01:20.817Z,0.6,JPMorgan Chase,Asset Management Recruiting - Analyst,complete_scan
+orc:jpmc:210812854,2026-12-03T14:14:56.068Z,2026-12-03T01:01:20.817Z,0.6,JPMorgan Chase,"Associate- Business Administration-Brooklyn, NY",complete_scan
+orc:jpmc:210753385,2026-12-03T14:14:56.068Z,2026-11-24T20:42:14.987Z,8.7,JPMorgan Chase,External Reporting Controller - CCAR FR Y-14A Reporting – Senior Associate,complete_scan
+orc:jpmc:210732192,2026-12-03T14:14:56.068Z,2026-11-21T20:30:03.357Z,11.7,JPMorgan Chase,"Quantitative Trading & Research – Securities Services, Payments and CIB Treasury - Associate",complete_scan
+wd:nvidia:JR2028784-1,2026-12-03T14:14:56.068Z,2026-11-21T21:58:58.541Z,11.7,NVIDIA,Senior Account Manager – Medtech,complete_search
+wd:gartner:115623,2026-12-03T14:14:56.068Z,2026-11-30T23:27:16.922Z,2.6,Gartner,"Director, Targeted Seller Development (SLD)",complete_search
+wd:gartner:115384-1,2026-12-03T14:14:56.068Z,2026-11-24T16:04:32.972Z,8.9,Gartner,"Specialist, CES",complete_search
+wd:gartner:115713,2026-12-03T14:14:56.068Z,2026-11-22T02:50:32.012Z,11.5,Gartner,"Business Development Executive, LE/GE, GTS",complete_search
+wd:gartner:115178-1,2026-12-03T14:14:56.068Z,2026-11-22T02:50:32.012Z,11.5,Gartner,"Account Executive, LE/GE, GTS",complete_search
+wd:gartner:88221-1,2026-12-03T14:14:56.068Z,2026-11-21T23:36:19.243Z,11.6,Gartner,Client Success Manager,complete_search

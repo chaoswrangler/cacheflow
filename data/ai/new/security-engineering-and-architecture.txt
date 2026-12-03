@@ -1,5 +1,5 @@
 # Cache Flow: Security engineering & architecture (Security practitioners)
-# 18 open roles first found 24 hours before 2026-12-03 12:57 (UTC). Updated after each collection, about 4 times a day.
+# 18 open roles first found 24 hours before 2026-12-03 14:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Security Engineer II - AMZ27364.1 | Amazon / AWS | Austin, Texas, USA | onsite | pay $159,300–$202,400 | category: Security engineering & architecture | level: Mid | posted 2026-12-01 | found 2026-12-03 | req 10618124 | skills: Red team / penetration testing, Threat modeling, Scripting (Python / PowerShell), Cybersecurity (general), AppSec / DevSecOps, GRC & compliance, Webinars & events | https://www.amazon.jobs/en/jobs/10618124/security-engineer-ii-amz27364-1
