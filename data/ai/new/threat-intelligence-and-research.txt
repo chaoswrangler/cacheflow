@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 3 open roles first found 24 hours before 2026-12-05 02:07 (UTC). Updated after each collection, about 4 times a day.
+# 3 open roles first found 24 hours before 2026-12-05 17:50 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Threat Intelligence / Reverse Engineering Investigator | Adobe | San Jose, California, United States of Americ; Denver, Colorado, United States of America +6 more | onsite | pay $180,200–$260,900 | category: Threat intelligence & research | level: Mid | posted 2026-12-04 | found 2026-12-05 | req R173230 | skills: Threat intelligence, Incident response, Malware analysis & reverse engineering, Threat actor tracking, Fraud & trust and safety, SPL / Splunk, SQL, Cybersecurity (general) | https://careers.adobe.com/us/en/job/R173230
