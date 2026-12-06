@@ -716,7 +716,7 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-23,Legal tech,people,1,1,2,2,5,1,103000,155000,0,0,1
 2026-11-23,Legal tech,product,1,1,0,0,,0,,,1,0,1
 2026-11-30,AI,ai,11,11,16,16,12,10,202000,320000,0,1,7
-2026-11-30,AI,all,262,262,322,322,12,220,230000,295000,11,28,34
+2026-11-30,AI,all,262,262,323,323,12,220,230000,295000,11,28,34
 2026-11-30,AI,ci,2,2,1,1,14.2,1,400000,400000,0,0,2
 2026-11-30,AI,consulting,2,2,2,2,8,2,315000,360000,0,1,1
 2026-11-30,AI,cos,0,0,2,2,13,0,,,0,0,0
@@ -733,7 +733,7 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,AI,legal,6,6,13,13,13.8,6,247500,343500,0,0,3
 2026-11-30,AI,marketing,25,25,24,24,11,19,200000,247000,0,4,13
 2026-11-30,AI,mleng,11,11,12,12,12,8,250500,370000,0,0,5
-2026-11-30,AI,other,52,52,77,77,12,46,206500,268000,2,8,18
+2026-11-30,AI,other,52,52,78,78,12,46,206500,268000,2,8,18
 2026-11-30,AI,partner,18,18,13,13,12,15,266000,310000,1,3,7
 2026-11-30,AI,people,20,20,8,8,12,20,140000,192500,0,2,5
 2026-11-30,AI,pmm,5,5,4,4,8,3,284000,320000,0,1,5
@@ -747,49 +747,49 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,AI,threat,5,5,2,2,14,5,198000,320000,0,0,1
 2026-11-30,AI,tpm,8,8,18,18,11,7,251000,295000,0,1,4
 2026-11-30,AI,uncategorized,0,0,1,1,12,0,,,0,0,0
-2026-11-30,all,ai,203,203,207,207,12.2,148,148848,232000,4,46,54
-2026-11-30,all,all,7223,7223,5876,5876,12,3174,147000,207800,146,761,313
+2026-11-30,all,ai,203,203,210,210,12,148,148848,232000,4,46,54
+2026-11-30,all,all,7336,7336,5948,5948,12,3183,147000,207700,146,763,315
 2026-11-30,all,ci,13,13,5,5,9.9,10,150800,212900,1,6,12
-2026-11-30,all,consulting,230,230,41,41,7.9,178,101250,202000,9,39,37
+2026-11-30,all,consulting,231,231,45,45,7.9,179,100500,202000,9,39,37
 2026-11-30,all,cos,0,0,14,14,13,0,,,0,0,0
-2026-11-30,all,cs,131,131,148,148,12,77,122000,175000,13,37,65
-2026-11-30,all,data,155,155,221,221,12,83,143700,209100,1,13,38
+2026-11-30,all,cs,132,132,152,152,12,78,121000,169000,13,37,65
+2026-11-30,all,data,155,155,222,222,12,83,143700,209100,1,13,38
 2026-11-30,all,demand,78,78,109,109,11.6,58,148500,205000,7,20,48
-2026-11-30,all,design,87,87,80,80,13,58,159000,230000,0,10,41
+2026-11-30,all,design,87,87,81,81,12.2,58,159000,230000,0,10,41
 2026-11-30,all,enable,58,58,49,49,12.8,43,160000,227400,1,11,38
-2026-11-30,all,eng,952,952,866,866,13,445,168100,230000,2,86,125
-2026-11-30,all,finance,287,287,273,273,12,162,110320,172350,3,23,74
-2026-11-30,all,grc,153,153,161,161,12,103,139000,213300,0,22,55
-2026-11-30,all,gtm,72,72,126,126,13,54,147450,199300,1,26,44
+2026-11-30,all,eng,954,954,877,877,12.8,445,168100,230000,2,86,125
+2026-11-30,all,finance,287,287,277,277,12,162,110320,172350,3,23,74
+2026-11-30,all,grc,153,153,162,162,12,103,139000,213300,0,22,55
+2026-11-30,all,gtm,72,72,127,127,13.2,54,147450,199300,1,26,44
 2026-11-30,all,learning,17,17,2,2,7,14,134100,190500,0,2,13
-2026-11-30,all,legal,94,94,86,86,13,62,156850,214525,0,17,38
-2026-11-30,all,marketing,241,241,282,282,12,164,145474,205000,5,55,92
-2026-11-30,all,mleng,259,259,287,287,12.9,134,172400,246010,2,16,56
-2026-11-30,all,other,2965,2965,1647,1647,11.1,531,142000,196000,22,105,167
-2026-11-30,all,partner,144,144,200,200,13,93,152000,221000,13,56,68
-2026-11-30,all,people,132,132,129,129,12.8,92,120000,172200,0,19,52
-2026-11-30,all,pmm,43,43,48,48,12,35,162000,215000,0,19,30
-2026-11-30,all,product,226,226,240,240,13,171,163000,235000,1,29,67
-2026-11-30,all,sales,509,509,606,606,13,309,136800,200000,68,159,127
-2026-11-30,all,se,285,285,258,258,13,224,164750,224250,20,63,72
+2026-11-30,all,legal,94,94,87,87,13.2,62,156850,214525,0,17,38
+2026-11-30,all,marketing,241,241,283,283,11.6,164,145474,205000,5,55,92
+2026-11-30,all,mleng,259,259,288,288,13,134,172400,246010,2,16,56
+2026-11-30,all,other,3064,3064,1663,1663,11.2,532,141800,196000,22,105,168
+2026-11-30,all,partner,144,144,201,201,13,93,152000,221000,13,56,68
+2026-11-30,all,people,133,133,131,131,12.8,93,120000,172100,0,19,52
+2026-11-30,all,pmm,43,43,49,49,12.3,35,162000,215000,0,19,30
+2026-11-30,all,product,226,226,244,244,13,171,163000,235000,1,29,67
+2026-11-30,all,sales,510,510,612,612,13,310,136800,200000,68,160,127
+2026-11-30,all,se,286,286,259,259,13.1,225,165000,224500,20,63,72
 2026-11-30,all,seceng,73,73,89,89,12.8,56,159300,232050,0,15,28
-2026-11-30,all,secops,42,42,50,50,13,26,144500,225300,0,11,29
-2026-11-30,all,strategy,289,289,286,286,11,208,136000,202000,2,25,57
-2026-11-30,all,support,98,98,207,207,12.8,59,95600,160000,3,8,27
-2026-11-30,all,threat,17,17,18,18,11,15,180200,260900,0,5,9
-2026-11-30,all,tpm,410,410,261,261,12.8,282,144500,209500,1,20,50
-2026-11-30,all,uncategorized,10,10,33,33,12,10,129200,174800,0,0,2
+2026-11-30,all,secops,43,43,52,52,13,27,144500,223900,0,11,30
+2026-11-30,all,strategy,290,290,293,293,11.4,209,136000,202000,2,26,58
+2026-11-30,all,support,98,98,213,213,12.8,59,95600,160000,3,8,27
+2026-11-30,all,threat,17,17,19,19,11.2,15,180200,260900,0,5,9
+2026-11-30,all,tpm,415,415,262,262,13,283,145000,209500,1,20,50
+2026-11-30,all,uncategorized,10,10,35,35,12.2,10,129200,174800,0,0,2
 2026-11-30,"Cloud, data & dev tools",ai,8,8,15,15,12.3,8,153000,201950,0,2,4
-2026-11-30,"Cloud, data & dev tools",all,205,205,307,307,12.8,163,149000,200000,14,85,40
+2026-11-30,"Cloud, data & dev tools",all,205,205,312,312,13,163,149000,200000,14,85,40
 2026-11-30,"Cloud, data & dev tools",ci,1,1,0,0,,0,,,1,1,1
 2026-11-30,"Cloud, data & dev tools",consulting,2,2,0,0,,2,143000,200600,0,1,2
 2026-11-30,"Cloud, data & dev tools",cos,0,0,4,4,13,0,,,0,0,0
 2026-11-30,"Cloud, data & dev tools",cs,7,7,12,12,14,6,139000,171000,0,2,6
 2026-11-30,"Cloud, data & dev tools",data,5,5,12,12,12,3,145495,181869,1,1,5
 2026-11-30,"Cloud, data & dev tools",demand,5,5,19,19,12,5,136500,181869,0,2,5
-2026-11-30,"Cloud, data & dev tools",design,10,10,2,2,7,9,161600,225000,0,3,9
+2026-11-30,"Cloud, data & dev tools",design,10,10,3,3,3.7,9,161600,225000,0,3,9
 2026-11-30,"Cloud, data & dev tools",enable,0,0,2,2,10,0,,,0,0,0
-2026-11-30,"Cloud, data & dev tools",eng,35,35,43,43,11.6,28,168300,242521,0,18,17
+2026-11-30,"Cloud, data & dev tools",eng,35,35,46,46,12,28,168300,242521,0,18,17
 2026-11-30,"Cloud, data & dev tools",finance,11,11,13,13,12,9,131000,192858,0,3,7
 2026-11-30,"Cloud, data & dev tools",grc,4,4,9,9,13.2,4,185610,242500,0,1,4
 2026-11-30,"Cloud, data & dev tools",gtm,4,4,19,19,13.2,4,117000,180700,0,2,4
@@ -807,43 +807,43 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,"Cloud, data & dev tools",seceng,6,6,5,5,12.8,4,181220,217464,0,2,4
 2026-11-30,"Cloud, data & dev tools",secops,2,2,4,4,13,1,208000,312000,0,2,2
 2026-11-30,"Cloud, data & dev tools",strategy,6,6,22,22,13,6,135365,163841,0,1,4
-2026-11-30,"Cloud, data & dev tools",support,0,0,2,2,13,0,,,0,0,0
+2026-11-30,"Cloud, data & dev tools",support,0,0,3,3,15,0,,,0,0,0
 2026-11-30,"Cloud, data & dev tools",threat,2,2,1,1,1.8,2,175900,278200,0,0,1
 2026-11-30,"Cloud, data & dev tools",tpm,5,5,6,6,11,5,156000,214500,0,3,4
 2026-11-30,"Cloud, data & dev tools",uncategorized,0,0,2,2,11,0,,,0,0,0
-2026-11-30,Consulting & analyst,ai,28,28,15,15,11.9,23,100500,245000,0,3,6
-2026-11-30,Consulting & analyst,all,537,537,336,336,11,185,100500,232000,0,49,9
+2026-11-30,Consulting & analyst,ai,28,28,16,16,12,23,100500,245000,0,3,6
+2026-11-30,Consulting & analyst,all,537,537,367,367,11.1,185,100500,232000,0,49,9
 2026-11-30,Consulting & analyst,ci,2,2,0,0,,2,115675,234400,0,1,2
-2026-11-30,Consulting & analyst,consulting,109,109,16,16,9,89,98000,205800,0,15,6
+2026-11-30,Consulting & analyst,consulting,109,109,20,20,9,89,98000,205800,0,15,6
 2026-11-30,Consulting & analyst,cs,9,9,8,8,11,3,89000,202000,0,1,3
 2026-11-30,Consulting & analyst,data,39,39,28,28,11,10,99000,218900,0,3,5
 2026-11-30,Consulting & analyst,demand,4,4,1,1,7,2,100500,257650,0,1,2
 2026-11-30,Consulting & analyst,design,1,1,0,0,,0,,,0,0,1
 2026-11-30,Consulting & analyst,enable,1,1,3,3,9.7,1,74000,124000,0,0,1
-2026-11-30,Consulting & analyst,eng,37,37,30,30,11,7,100500,205800,0,2,6
-2026-11-30,Consulting & analyst,finance,73,73,38,38,11,22,88000,218900,0,1,7
-2026-11-30,Consulting & analyst,grc,16,16,14,14,11,9,99000,216000,0,0,5
-2026-11-30,Consulting & analyst,gtm,2,2,5,5,11.4,1,100500,270300,0,0,2
+2026-11-30,Consulting & analyst,eng,37,37,32,32,11,7,100500,205800,0,2,6
+2026-11-30,Consulting & analyst,finance,73,73,42,42,11,22,88000,218900,0,1,7
+2026-11-30,Consulting & analyst,grc,16,16,15,15,10.9,9,99000,216000,0,0,5
+2026-11-30,Consulting & analyst,gtm,2,2,6,6,12,1,100500,270300,0,0,2
 2026-11-30,Consulting & analyst,learning,1,1,0,0,,0,,,0,0,1
 2026-11-30,Consulting & analyst,legal,2,2,1,1,8.9,0,,,0,0,2
 2026-11-30,Consulting & analyst,marketing,10,10,9,9,9.7,5,100500,206700,0,2,5
-2026-11-30,Consulting & analyst,mleng,19,19,11,11,11.4,1,134500,224100,0,0,5
-2026-11-30,Consulting & analyst,other,168,168,94,94,11,1,300000,325000,0,7,9
-2026-11-30,Consulting & analyst,partner,10,10,9,9,9,2,157300,329350,0,7,2
+2026-11-30,Consulting & analyst,mleng,19,19,12,12,12,1,134500,224100,0,0,5
+2026-11-30,Consulting & analyst,other,168,168,106,106,11,1,300000,325000,0,7,9
+2026-11-30,Consulting & analyst,partner,10,10,10,10,10,2,157300,329350,0,7,2
 2026-11-30,Consulting & analyst,people,10,10,3,3,8.9,2,105725,258500,0,1,3
 2026-11-30,Consulting & analyst,pmm,1,1,1,1,11.6,1,70350,205800,0,1,1
 2026-11-30,Consulting & analyst,product,7,7,3,3,7,6,115750,255500,0,0,3
-2026-11-30,Consulting & analyst,sales,43,43,40,40,11,25,136800,237600,0,11,4
+2026-11-30,Consulting & analyst,sales,43,43,41,41,10.9,25,136800,237600,0,11,4
 2026-11-30,Consulting & analyst,se,22,22,7,7,11.9,17,124000,271320,0,1,5
 2026-11-30,Consulting & analyst,seceng,3,3,3,3,9.7,2,112550,249900,0,0,2
-2026-11-30,Consulting & analyst,secops,5,5,4,4,11,4,88000,215750,0,0,3
-2026-11-30,Consulting & analyst,strategy,48,48,30,30,12,38,99000,232000,0,3,4
-2026-11-30,Consulting & analyst,support,6,6,45,45,11.1,0,,,0,2,3
+2026-11-30,Consulting & analyst,secops,5,5,5,5,11.7,4,88000,215750,0,0,3
+2026-11-30,Consulting & analyst,strategy,48,48,35,35,11.9,38,99000,232000,0,3,4
+2026-11-30,Consulting & analyst,support,6,6,49,49,11.4,0,,,0,2,3
 2026-11-30,Consulting & analyst,threat,0,0,3,3,9.9,0,,,0,0,0
 2026-11-30,Consulting & analyst,tpm,11,11,5,5,12.1,6,107250,204350,0,0,5
-2026-11-30,Consulting & analyst,uncategorized,0,0,1,1,13.1,0,,,0,0,0
+2026-11-30,Consulting & analyst,uncategorized,0,0,2,2,14,0,,,0,0,0
 2026-11-30,Consumer & marketplaces,ai,4,4,3,3,11.6,4,180400,234900,0,1,3
-2026-11-30,Consumer & marketplaces,all,128,128,144,144,13,108,152307,211000,0,39,10
+2026-11-30,Consumer & marketplaces,all,129,129,144,144,13,108,152307,211000,0,39,10
 2026-11-30,Consumer & marketplaces,cos,0,0,1,1,12,0,,,0,0,0
 2026-11-30,Consumer & marketplaces,cs,2,2,2,2,11,1,74800,110000,0,1,2
 2026-11-30,Consumer & marketplaces,data,4,4,5,5,13.8,4,182348,332289,0,4,3
@@ -858,7 +858,7 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,Consumer & marketplaces,legal,9,9,3,3,13.2,6,187000,239000,0,1,4
 2026-11-30,Consumer & marketplaces,marketing,6,6,6,6,12,6,144274,255034,0,3,3
 2026-11-30,Consumer & marketplaces,mleng,7,7,9,9,12.8,5,196000,262928,0,1,5
-2026-11-30,Consumer & marketplaces,other,30,30,50,50,13,22,139200,183975,0,4,9
+2026-11-30,Consumer & marketplaces,other,31,31,50,50,13,22,139200,183975,0,4,9
 2026-11-30,Consumer & marketplaces,partner,3,3,2,2,12,2,153700,220200,0,1,3
 2026-11-30,Consumer & marketplaces,pmm,1,1,1,1,11.6,1,145747,300067,0,1,1
 2026-11-30,Consumer & marketplaces,product,5,5,6,6,13,5,164695,247300,0,1,4
@@ -872,7 +872,7 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,Consumer & marketplaces,tpm,4,4,6,6,11,4,137000,159750,0,1,3
 2026-11-30,Consumer & marketplaces,uncategorized,0,0,1,1,14.6,0,,,0,0,0
 2026-11-30,Cybersecurity,ai,18,18,15,15,12,14,207590,254925,0,9,10
-2026-11-30,Cybersecurity,all,622,622,690,690,13,340,159750,220000,44,225,93
+2026-11-30,Cybersecurity,all,623,623,692,692,13,341,160000,220000,44,226,93
 2026-11-30,Cybersecurity,ci,4,4,0,0,,3,130000,205000,0,3,3
 2026-11-30,Cybersecurity,consulting,34,34,2,2,5,20,166900,240150,0,8,12
 2026-11-30,Cybersecurity,cs,38,38,35,35,13.1,22,123000,162500,6,16,25
@@ -893,7 +893,7 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,Cybersecurity,people,11,11,16,16,12,5,140000,170000,0,4,11
 2026-11-30,Cybersecurity,pmm,17,17,7,7,11.2,15,187000,230000,0,10,10
 2026-11-30,Cybersecurity,product,14,14,20,20,13,11,179000,240000,0,4,9
-2026-11-30,Cybersecurity,sales,155,155,152,152,13,76,171250,239150,30,65,45
+2026-11-30,Cybersecurity,sales,156,156,153,153,13.1,77,166000,238300,30,66,45
 2026-11-30,Cybersecurity,se,56,56,52,52,13,32,202700,282700,5,20,25
 2026-11-30,Cybersecurity,seceng,13,13,11,11,13,7,160000,260000,0,9,9
 2026-11-30,Cybersecurity,secops,14,14,16,16,13,7,153000,220000,0,7,11
@@ -901,8 +901,9 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,Cybersecurity,support,9,9,48,48,13,2,101500,135000,0,2,9
 2026-11-30,Cybersecurity,threat,7,7,9,9,10.8,6,116500,163500,0,5,4
 2026-11-30,Cybersecurity,tpm,12,12,10,10,11,12,150050,214500,0,4,9
+2026-11-30,Cybersecurity,uncategorized,0,0,1,1,16.1,0,,,0,0,0
 2026-11-30,Enterprise SaaS,ai,10,10,35,35,14.2,8,148348,198565,1,5,5
-2026-11-30,Enterprise SaaS,all,1530,1530,902,902,14,205,147600,198170,29,125,44
+2026-11-30,Enterprise SaaS,all,1631,1631,905,905,13.9,206,147500,198170,29,125,44
 2026-11-30,Enterprise SaaS,ci,1,1,2,2,6,1,156600,204450,0,1,1
 2026-11-30,Enterprise SaaS,consulting,12,12,5,5,1.8,5,105000,140000,4,5,6
 2026-11-30,Enterprise SaaS,cos,0,0,1,1,14.2,0,,,0,0,0
@@ -918,22 +919,22 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,Enterprise SaaS,legal,7,7,11,11,12.9,5,170000,240000,0,2,5
 2026-11-30,Enterprise SaaS,marketing,12,12,39,39,13,11,185100,250000,1,5,7
 2026-11-30,Enterprise SaaS,mleng,13,13,78,78,14,4,165900,232500,1,4,6
-2026-11-30,Enterprise SaaS,other,1182,1182,117,117,13,20,124500,157846,6,11,22
+2026-11-30,Enterprise SaaS,other,1278,1278,118,118,13,20,124500,157846,6,11,22
 2026-11-30,Enterprise SaaS,partner,20,20,50,50,14,15,159300,239700,2,11,11
-2026-11-30,Enterprise SaaS,people,28,28,26,26,13,21,75000,90000,0,6,13
+2026-11-30,Enterprise SaaS,people,29,29,26,26,13,22,75000,90000,0,6,13
 2026-11-30,Enterprise SaaS,pmm,2,2,19,19,13.8,2,147000,196338,0,1,2
-2026-11-30,Enterprise SaaS,product,19,19,56,56,14,16,159300,222400,0,9,10
+2026-11-30,Enterprise SaaS,product,19,19,57,57,14.2,16,159300,222400,0,9,10
 2026-11-30,Enterprise SaaS,sales,56,56,185,185,13.2,31,117000,159500,11,32,24
 2026-11-30,Enterprise SaaS,se,17,17,63,63,13.8,11,168300,231980,4,8,5
 2026-11-30,Enterprise SaaS,seceng,0,0,25,25,14.2,0,,,0,0,0
 2026-11-30,Enterprise SaaS,secops,2,2,10,10,14,2,138750,208950,0,0,2
-2026-11-30,Enterprise SaaS,strategy,14,14,30,30,13,12,150200,199525,1,7,6
+2026-11-30,Enterprise SaaS,strategy,14,14,31,31,13.2,12,150200,199525,1,7,6
 2026-11-30,Enterprise SaaS,support,6,6,36,36,14,1,182500,246900,2,4,5
 2026-11-30,Enterprise SaaS,threat,1,1,0,0,,1,180200,260900,0,0,1
-2026-11-30,Enterprise SaaS,tpm,70,70,17,17,13.2,7,135400,183200,1,4,8
+2026-11-30,Enterprise SaaS,tpm,74,74,17,17,13.2,7,135400,183200,1,4,8
 2026-11-30,Enterprise SaaS,uncategorized,1,1,0,0,,1,150000,180000,0,0,1
 2026-11-30,Fintech & financial services,ai,20,20,23,23,8.2,0,,,0,0,2
-2026-11-30,Fintech & financial services,all,888,888,989,989,5.2,104,142310,194115,21,57,26
+2026-11-30,Fintech & financial services,all,889,889,989,989,5.2,105,140120,193230,21,57,27
 2026-11-30,Fintech & financial services,ci,0,0,2,2,8,0,,,0,0,0
 2026-11-30,Fintech & financial services,consulting,13,13,7,7,2.4,2,172080,262900,5,6,3
 2026-11-30,Fintech & financial services,cos,0,0,3,3,15.3,0,,,0,0,0
@@ -949,7 +950,7 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,Fintech & financial services,legal,15,15,17,17,13.2,4,140000,203750,0,2,5
 2026-11-30,Fintech & financial services,marketing,43,43,53,53,7.1,9,140120,175150,0,5,8
 2026-11-30,Fintech & financial services,mleng,16,16,17,17,8.8,3,166000,200000,0,0,7
-2026-11-30,Fintech & financial services,other,465,465,506,506,3,30,130000,162500,5,7,17
+2026-11-30,Fintech & financial services,other,466,466,506,506,3,31,120000,150000,5,7,18
 2026-11-30,Fintech & financial services,partner,12,12,19,19,12,1,100000,170000,1,2,4
 2026-11-30,Fintech & financial services,people,9,9,9,9,11.2,4,130000,180000,0,2,4
 2026-11-30,Fintech & financial services,pmm,3,3,3,3,12,1,140080,164800,0,1,2
@@ -963,7 +964,7 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,Fintech & financial services,threat,1,1,1,1,14.7,0,,,0,0,1
 2026-11-30,Fintech & financial services,tpm,26,26,25,25,7.1,1,212330,249800,0,3,3
 2026-11-30,Healthcare & life sciences,ai,7,7,1,1,11.2,5,221000,260000,0,2,6
-2026-11-30,Healthcare & life sciences,all,121,121,143,143,12.2,78,143825,173800,5,66,25
+2026-11-30,Healthcare & life sciences,all,123,123,144,144,12,80,143825,172550,5,67,26
 2026-11-30,Healthcare & life sciences,consulting,3,3,0,0,,3,125000,145000,0,2,2
 2026-11-30,Healthcare & life sciences,cs,2,2,2,2,14,1,135000,159500,1,2,1
 2026-11-30,Healthcare & life sciences,data,1,1,8,8,12,0,,,0,0,1
@@ -985,45 +986,45 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,Healthcare & life sciences,sales,4,4,7,7,13.2,3,175000,229000,1,2,4
 2026-11-30,Healthcare & life sciences,se,2,2,3,3,11.1,2,160000,200000,0,2,1
 2026-11-30,Healthcare & life sciences,seceng,0,0,2,2,11,0,,,0,0,0
-2026-11-30,Healthcare & life sciences,secops,0,0,1,1,8.1,0,,,0,0,0
-2026-11-30,Healthcare & life sciences,strategy,3,3,2,2,14,3,169600,242000,0,1,2
-2026-11-30,Healthcare & life sciences,support,0,0,3,3,15,0,,,0,0,0
+2026-11-30,Healthcare & life sciences,secops,1,1,1,1,8.1,1,80000,115000,0,0,1
+2026-11-30,Healthcare & life sciences,strategy,4,4,2,2,14,4,159800,222000,0,2,3
+2026-11-30,Healthcare & life sciences,support,0,0,4,4,15,0,,,0,0,0
 2026-11-30,Healthcare & life sciences,tpm,2,2,2,2,13,2,154860,191575,0,2,2
 2026-11-30,Healthcare & life sciences,uncategorized,0,0,1,1,14.2,0,,,0,0,0
-2026-11-30,Hyperscaler & big tech,ai,65,65,77,77,12.8,51,169000,236000,0,2,7
-2026-11-30,Hyperscaler & big tech,all,2019,2019,1389,1389,12.7,1214,143700,205000,0,22,8
+2026-11-30,Hyperscaler & big tech,ai,65,65,79,79,12.8,51,169000,236000,0,2,7
+2026-11-30,Hyperscaler & big tech,all,2026,2026,1416,1416,13,1218,143700,204800,0,22,8
 2026-11-30,Hyperscaler & big tech,ci,3,3,0,0,,3,159000,230000,0,0,3
-2026-11-30,Hyperscaler & big tech,consulting,54,54,9,9,9.2,54,114600,186992,0,0,4
+2026-11-30,Hyperscaler & big tech,consulting,55,55,9,9,9.2,55,114600,186992,0,0,4
 2026-11-30,Hyperscaler & big tech,cos,0,0,1,1,15.9,0,,,0,0,0
-2026-11-30,Hyperscaler & big tech,cs,29,29,33,33,11.2,26,92800,144150,0,0,5
-2026-11-30,Hyperscaler & big tech,data,56,56,62,62,13,44,143700,195500,0,0,7
+2026-11-30,Hyperscaler & big tech,cs,30,30,37,37,11.2,27,91400,140000,0,0,5
+2026-11-30,Hyperscaler & big tech,data,56,56,63,63,12.8,44,143700,195500,0,0,7
 2026-11-30,Hyperscaler & big tech,demand,15,15,19,19,11.1,14,131550,177950,0,0,3
 2026-11-30,Hyperscaler & big tech,design,44,44,29,29,10.2,30,159000,230000,0,0,8
 2026-11-30,Hyperscaler & big tech,enable,8,8,11,11,12.9,7,163000,236000,0,0,5
-2026-11-30,Hyperscaler & big tech,eng,457,457,266,266,13,138,163000,222300,0,2,8
+2026-11-30,Hyperscaler & big tech,eng,459,459,272,272,13,138,163000,222300,0,2,8
 2026-11-30,Hyperscaler & big tech,finance,84,84,75,75,12.8,69,104900,163200,0,0,6
 2026-11-30,Hyperscaler & big tech,grc,50,50,29,29,12.9,41,128000,194400,0,0,8
 2026-11-30,Hyperscaler & big tech,gtm,19,19,17,17,12.8,15,147300,199300,0,1,5
 2026-11-30,Hyperscaler & big tech,learning,7,7,1,1,7.1,7,141000,205000,0,0,3
-2026-11-30,Hyperscaler & big tech,legal,29,29,13,13,12.8,23,153900,208200,0,0,5
-2026-11-30,Hyperscaler & big tech,marketing,55,55,49,49,11.1,44,141000,205000,0,3,7
+2026-11-30,Hyperscaler & big tech,legal,29,29,14,14,13,23,153900,208200,0,0,5
+2026-11-30,Hyperscaler & big tech,marketing,55,55,50,50,11,44,141000,205000,0,3,7
 2026-11-30,Hyperscaler & big tech,mleng,156,156,118,118,13,87,168100,226100,0,0,8
-2026-11-30,Hyperscaler & big tech,other,402,402,246,246,11,107,159000,230000,0,3,7
+2026-11-30,Hyperscaler & big tech,other,403,403,248,248,11,107,159000,230000,0,3,7
 2026-11-30,Hyperscaler & big tech,partner,38,38,33,33,12.9,33,143700,195400,0,2,6
 2026-11-30,Hyperscaler & big tech,people,19,19,24,24,13,18,121750,172200,0,0,4
-2026-11-30,Hyperscaler & big tech,pmm,10,10,10,10,11,8,141000,205000,0,2,5
-2026-11-30,Hyperscaler & big tech,product,103,103,75,75,12.8,85,161900,235200,0,2,8
-2026-11-30,Hyperscaler & big tech,sales,105,105,78,78,13,91,124400,194400,0,6,8
-2026-11-30,Hyperscaler & big tech,se,107,107,60,60,13,98,153600,207800,0,2,7
+2026-11-30,Hyperscaler & big tech,pmm,10,10,11,11,11.6,8,141000,205000,0,2,5
+2026-11-30,Hyperscaler & big tech,product,103,103,78,78,13,85,161900,235200,0,2,8
+2026-11-30,Hyperscaler & big tech,sales,105,105,82,82,12,91,124400,194400,0,6,8
+2026-11-30,Hyperscaler & big tech,se,108,108,61,61,12.8,99,153600,207800,0,2,7
 2026-11-30,Hyperscaler & big tech,seceng,29,29,25,25,12.8,26,161150,235300,0,1,6
-2026-11-30,Hyperscaler & big tech,secops,8,8,7,7,13.2,5,178400,252000,0,0,5
-2026-11-30,Hyperscaler & big tech,strategy,104,104,88,88,12,93,135000,185000,0,2,7
+2026-11-30,Hyperscaler & big tech,secops,8,8,8,8,13,5,178400,252000,0,0,5
+2026-11-30,Hyperscaler & big tech,strategy,104,104,89,89,11.9,93,135000,185000,0,2,7
 2026-11-30,Hyperscaler & big tech,support,65,65,45,45,12.9,56,95600,160000,0,0,3
-2026-11-30,Hyperscaler & big tech,threat,1,1,1,1,14.7,1,161400,241100,0,0,1
-2026-11-30,Hyperscaler & big tech,tpm,255,255,148,148,13,225,138000,209500,0,2,7
+2026-11-30,Hyperscaler & big tech,threat,1,1,2,2,9,1,161400,241100,0,0,1
+2026-11-30,Hyperscaler & big tech,tpm,256,256,149,149,12.9,226,138000,209500,0,2,7
 2026-11-30,Hyperscaler & big tech,uncategorized,9,9,25,25,11.6,9,129200,174800,0,0,1
 2026-11-30,"Industrial, mobility & govtech",ai,32,32,7,7,2.4,25,93600,156000,3,21,4
-2026-11-30,"Industrial, mobility & govtech",all,881,881,632,632,13,535,146000,200000,22,65,21
+2026-11-30,"Industrial, mobility & govtech",all,881,881,634,634,13,535,146000,200000,22,65,21
 2026-11-30,"Industrial, mobility & govtech",consulting,1,1,0,0,,1,66261,100227,0,1,1
 2026-11-30,"Industrial, mobility & govtech",cos,0,0,2,2,14,0,,,0,0,0
 2026-11-30,"Industrial, mobility & govtech",cs,5,5,7,7,10.8,1,250000,300000,4,3,4
@@ -1041,7 +1042,7 @@ week,sector,category,new_postings,new_same_store,closed,closed_verified,median_d
 2026-11-30,"Industrial, mobility & govtech",mleng,15,15,21,21,11.6,12,180000,330000,1,1,6
 2026-11-30,"Industrial, mobility & govtech",other,456,456,314,314,13,205,135000,190000,4,7,17
 2026-11-30,"Industrial, mobility & govtech",partner,7,7,10,10,11,2,117500,150000,3,5,5
-2026-11-30,"Industrial, mobility & govtech",people,23,23,29,29,12.8,11,120000,175000,0,0,4
+2026-11-30,"Industrial, mobility & govtech",people,23,23,31,31,12.8,11,120000,175000,0,0,4
 2026-11-30,"Industrial, mobility & govtech",pmm,1,1,1,1,13.2,1,153000,205000,0,0,1
 2026-11-30,"Industrial, mobility & govtech",product,15,15,12,12,12,12,155500,217000,1,1,7
 2026-11-30,"Industrial, mobility & govtech",sales,46,46,35,35,11.1,27,125000,154000,6,16,10

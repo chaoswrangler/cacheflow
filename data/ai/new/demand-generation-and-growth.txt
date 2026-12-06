@@ -1,6 +1,5 @@
 # Cache Flow: Demand generation & growth (Marketing & GTM)
-# 2 open roles first found 24 hours before 2026-12-06 01:14 (UTC). Updated after each collection, about 4 times a day.
+# 0 open roles first found 24 hours before 2026-12-06 19:01 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Senior Growth Marketing Manager | Cloudflare | Hybrid; Austin, TX, United States +2 more | hybrid | pay $175,000–$210,000 | category: Brand, content & communications, Demand generation & growth | level: Senior | first published 2026-12-04 | found 2026-12-05 | req 24635 | skills: SQL, GRC & compliance, Enterprise sales, Channel & partners, Go-to-market strategy, Product marketing, Positioning & messaging, Demand generation | https://boards.greenhouse.io/cloudflare/jobs/8384204?gh_jid=8384204
-Marketing Operations Manager | Vercel | Hybrid - San Francisco, New York City, Austin; San Francisco, California, United States | hybrid | base $131,000–$160,000 | category: Brand, content & communications, Demand generation & growth, Strategy, business operations & chief of staff | level: Mid | first published 2026-12-04 | found 2026-12-05 | req R-00035 | skills: SQL, GRC & compliance, SaaS / B2B, Data platforms (Snowflake, Databricks), Pipeline & revenue, RevOps & CRM, Go-to-market strategy, Market research & segmentation | https://job-boards.greenhouse.io/vercel/jobs/6280828004
+
