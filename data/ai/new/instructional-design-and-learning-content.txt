@@ -1,5 +1,5 @@
 # Cache Flow: Instructional design & learning content (Learning & enablement)
-# 9 open roles first found 24 hours before 2026-12-07 20:47 (UTC). Updated after each collection, about 4 times a day.
+# 9 open roles first found 24 hours before 2026-12-07 22:45 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Lead Technical Writer, Maritime & Undersea Systems | Anduril | Costa Mesa, California, United States; Santa Ana, California, United States | onsite | pay $147,000–$196,000 | category: Instructional design & learning content | level: Lead/principal | first published 2026-12-07 | found 2026-12-07 | req 9499 | skills: Email security, Privacy, GRC & compliance, Security clearance, Customer success & adoption, Product strategy & roadmap, Product operations, Agile delivery | https://boards.greenhouse.io/andurilindustries/jobs/5318967007?gh_jid=5318967007
