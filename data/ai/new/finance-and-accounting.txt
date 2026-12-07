@@ -1,5 +1,8 @@
 # Cache Flow: Finance & accounting (Corporate functions)
-# 1 open roles first found 24 hours before 2026-12-07 01:37 (UTC). Updated after each collection, about 4 times a day.
+# 4 open roles first found 24 hours before 2026-12-07 05:39 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 SR. Mgr, Tax | Adobe | San Jose, California, United States of Americ | onsite | pay not stated | category: Finance & accounting | level: Senior | posted 2026-12-07 | found 2026-12-07 | req R171570 | https://careers.adobe.com/us/en/job/R171570
+Sr. Financial Analyst, Amazon Ads, Amazon Ads | Amazon / AWS | New York, New York, USA | onsite | base $73,600–$128,800 | category: Finance & accounting | level: Senior | posted 2026-12-07 | found 2026-12-07 | req 10620435 | skills: SQL, New logo acquisition, Forecasting & deal desk, Customer success & adoption, 0→1 incubation, Agents & agentic workflows, Automation, Financial services | https://www.amazon.jobs/en/jobs/10620435/sr-financial-analyst-amazon-ads-amazon-ads
+Financial Operations Analyst - Associate | JPMorgan Chase | Tempe, AZ, United States | onsite | pay not stated | category: Finance & accounting | level: Entry/associate | posted 2026-12-07 | found 2026-12-07 | req 210811669 | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811669
+Senior Finance Manager | Microsoft | Redmond, WA, US; United States, Washington, Redmond | onsite | pay not stated | category: Finance & accounting | level: Senior | posted 2026-11-24 | found 2026-12-07 | req 200067722 | https://apply.careers.microsoft.com/careers/job/1970393557074955

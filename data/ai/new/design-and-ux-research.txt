@@ -1,5 +1,6 @@
 # Cache Flow: Design & UX research (AI, engineering & data)
-# 1 open roles first found 24 hours before 2026-12-07 01:37 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-07 05:39 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
+Senior Tooling and Ground Support Equipment Designer, Amazon Leo Tooling and GSE | Amazon / AWS | Redmond, Washington, USA | onsite | base $137,300–$185,700 | category: Design & UX research | level: Senior | posted 2026-12-06 | found 2026-12-07 | req 10621653 | skills: Customer success & adoption, 0→1 incubation, Financial services, Cross-functional leadership | https://www.amazon.jobs/en/jobs/10621653/senior-tooling-and-ground-support-equipment-designer-amazon-leo-tooling-and-gse
 System Product Design Engineer - Interconnect | Apple | location not stated | unknown | pay not stated | category: Design & UX research | level: Mid | post date unknown | found 2026-12-07 | skills: GRC & compliance | https://jobs.apple.com/en-us/details/200698087-0836/system-product-design-engineer-interconnect?team=HRDWR

@@ -1,5 +1,5 @@
 # Cache Flow: Consulting & advisory (Consulting & advisory)
-# 2 open roles first found 24 hours before 2026-12-07 01:37 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-07 05:39 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Consultant, Clinical Imaging Team | Oracle | United States | onsite | pay $59,700–$132,400 | category: Consulting & advisory | level: Senior | posted 2026-11-09 | found 2026-12-06 | req 350064 | skills: Security clearance, Field & event marketing, Customer success & adoption, Professional services & delivery, Financial services, Healthcare, HIPAA & health data, Webinars & events | https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/350064
