@@ -1,5 +1,5 @@
 # Cache Flow: Security engineering & architecture (Security practitioners)
-# 1 open roles first found 24 hours before 2026-12-06 19:01 (UTC). Updated after each collection, about 4 times a day.
+# 1 open roles first found 24 hours before 2026-12-07 01:37 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Information Security Engineer – Atlassian Cloud | Cisco | Richfield, Ohio, United States of America | onsite | pay $142,600–$213,300 | category: Security engineering & architecture | level: Mid | posted 2026-12-05 | found 2026-12-06 | req 2032662 | skills: SOC operations, Cybersecurity (general), Identity & access, GRC & compliance, ISO 27001 / SOC 2 / ISO 42001, Audit, Microsoft Entra / Purview / Intune, Okta / CyberArk | https://careers.cisco.com/global/en/job/2032662
+Senior Product Security Engineer | Harvey | New York | onsite | base $188,000–$282,000 | category: Security engineering & architecture | level: Senior | posted 2026-12-06 | found 2026-12-07 | skills: Red team / penetration testing, AppSec / DevSecOps, Security program & strategy, Security metrics & board reporting, AWS, Azure, GCP, Kubernetes / cloud native | https://jobs.ashbyhq.com/harvey/e791e8a0-10dc-4f6e-bcbd-8945c6884ed3

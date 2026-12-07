@@ -1,5 +1,6 @@
 # Cache Flow: Customer success (Sales & customer success)
-# 1 open roles first found 24 hours before 2026-12-06 19:01 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-07 01:37 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Retail Lead Associate (Reduced-Time), Customer Experience Operations | Amazon / AWS | Danbury, Connecticut, USA | onsite | base $42,640/hour | category: Customer success | level: Lead/principal | posted 2026-10-01 | found 2026-12-06 | req 10567034 | skills: Escalation management | https://www.amazon.jobs/en/jobs/10567034/retail-lead-associate-reduced-time-customer-experience-operations
+Client Success Manager III | BlueVoyant | Remote, United States | remote | pay not stated | category: Customer success | level: Senior | posted 2026-09-24 | found 2026-12-06 | skills: MDR / managed security, Vulnerability & exposure mgmt, GRC & compliance, Microsoft Defender / Sentinel, Cybersecurity (general), SaaS / B2B, Enterprise sales, Customer success & adoption | https://bluevoyant.applytojob.com/apply/wqf1ssHuun/Client-Success-Manager-III
