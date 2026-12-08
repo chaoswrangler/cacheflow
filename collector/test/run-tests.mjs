@@ -198,6 +198,7 @@ try {
   const J2 = Object.fromEntries(r2.jobsOut.jobs.map(j => [j.uid, j]));
   t('failed refresh preserves roles', () => { assert.ok(J2['gh:acme:1']); assert.equal(J2['gh:acme:1'].stale, true); });
   t('first_observed preserved', () => assert.equal(J2['lever:beta:lv1'].first_observed, J['lever:beta:lv1'].first_observed));
+
   t('5xx retried with backoff', () => assert.ok(r2.statusOut.run.http.retries >= 2));
   const S2 = Object.fromEntries(r2.statusOut.sources.map(s => [s.id, s]));
   t('consecutive failures counted', () => assert.equal(S2['gh:acme'].consecutive_failures, 1));
@@ -1207,5 +1208,19 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
     assert.equal(row('2026-11-02', 'all', 'all').new_same_store, '0');
     assert.equal(row('2026-11-09', 'Cybersecurity', 'pmm').new_postings, '1');
   });
+}
+{ // aggregator searches include AI terms within the capped search count
+  const cfg = JSON.parse(await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', 'config.json'), 'utf8'));
+  t('config: no location filter on what the collector stores', () => assert.equal(cfg.location_scope, undefined));
+  t('config: AI searches are in the aggregator list', () => assert.ok(cfg.aggregators.queries.slice(0, cfg.aggregators.serpMaxQueries).some(q => /^AI /.test(q))));
+}
+{ // registry: AI employers added 2026-12-08 carry evidence, and nothing unconfirmed is collected
+  const reg = JSON.parse(await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'data', 'sources.json'), 'utf8'));
+  const added = reg.employers.filter(e => (e.notes || []).some(n => n.startsWith('Added 2026-12-08')));
+  t('registry: AI expansion present', () => assert.ok(added.length >= 20));
+  t('registry: every added board cites the posting it was found from', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.match(s.verification.method, /https:\/\/(job-boards(\.eu)?\.greenhouse\.io|jobs\.ashbyhq\.com)\/[a-z0-9-]+\//, e.employer); });
+  t('registry: board ids match the posting URL they cite', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.ok(s.verification.method.includes(`/${s.slug}/`), e.employer); });
+  t('registry: unconfirmed employers carry no guessed board name', () => { for (const e of added) for (const s of e.sources) if (s.ats === 'unresolved') { assert.deepEqual(s.candidates, []); assert.equal(s.verification.status, 'needs_confirmation'); } });
+  t('registry: no duplicate employers or source ids', () => { const n = reg.employers.map(e => e.employer.toLowerCase()), ids = reg.employers.flatMap(e => e.sources.map(s => s.id)); assert.equal(new Set(n).size, n.length); assert.equal(new Set(ids).size, ids.length); });
 }
 console.log(`${pass} tests passed${process.exitCode ? ' (with failures)' : ''}`);
