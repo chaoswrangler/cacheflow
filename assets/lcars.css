@@ -793,3 +793,16 @@ main,.hud-top{z-index:5}
 @media (max-width:860px){.tp-drow,.tp-dhead{grid-template-columns:100px 1fr 58px 0}.tp-drow .raw,.tp-dhead span:nth-child(4){display:none}.tp-dhead em{font-size:10px}}
 
 #view-trends .tr-chg{font-family:var(--sans);font-size:inherit;font-weight:600}
+
+.tp-take .so{font:14px/1.5 var(--sans);color:var(--t1);margin-top:8px;padding-top:8px;border-top:1px dashed rgba(139,163,208,.25)}
+.tp-take .so span{font:600 11px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-right:10px}
+.tp-yours{display:block}
+.tp-yours .lab{margin-bottom:8px}
+.tp-yours ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.tp-yours li b{color:var(--t1)}
+.tp-chart .tp-wk{fill:var(--t2);font:13px var(--sans)}
+.tp-chart .tp-ai{fill:var(--warn);font:600 13px var(--sans)}
+.tp-chart .tp-ailab{fill:var(--t3);font:12px var(--sans)}
+.tp-legend .sw.part{background:none;border:1px dashed var(--t3);box-sizing:border-box}
+.tp-legend .ai{color:var(--warn)}
+.tp-take li>div{grid-column:2}

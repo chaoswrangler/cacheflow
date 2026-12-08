@@ -126,6 +126,31 @@ export function buildTrends({ postings, closed, sources, openJobs = [], registry
   const aiTitles = new Map(); for (const p of recent) if (isAiTitle(p)) aiTitles.set(p.employer, (aiTitles.get(p.employer) || 0) + 1);
   const ai_employers = [...aiTitles.entries()].sort((a, b) => b[1] - a[1]).slice(0, 10).map(([employer, n]) => ({ employer, sector: sectorOf.get(employer) || null, ai_titled_roles_30d: n }));
 
+  // pace: the week in progress against the last full week at the same point (same sources), so "so far" is comparable
+  let pace = null;
+  if (last) {
+    const startOf = w => Date.parse(w + 'T00:00:00Z'), elapsed = nowMs - startOf(thisWeek);
+    let soFar = 0, samePoint = 0;
+    for (const p of keep) { if (!sameStore(p)) continue; const w = weekOf(p.first_seen), t = Date.parse(p.first_seen);
+      if (w === thisWeek) soFar++; else if (w === last.week && t - startOf(last.week) <= elapsed) samePoint++; }
+    pace = { week: thisWeek, so_far: soFar, last_week_same_point: samePoint, change_pct: samePoint >= 50 ? pct(soFar, samePoint) : null, days_elapsed: Math.round(elapsed / 864e5 * 10) / 10 };
+  }
+  // AI pay premium: median stated base for roles that involve AI against those that don't (last 30 days)
+  const payOf = list => { const mins = [], maxs = []; for (const p of list) if (p.pay_kind === 'base' && p.base_min) { mins.push(+p.base_min); maxs.push(+(p.base_max || p.base_min)); } return { n: mins.length, median_base_min: median(mins), median_base_max: median(maxs) }; };
+  const aiPay = payOf(recent.filter(isAiAny)), otherPay = payOf(recent.filter(p => !isAiAny(p))), aiTitlePay = payOf(recent.filter(isAiTitle));
+  const mid = x => x.median_base_min != null ? (x.median_base_min + x.median_base_max) / 2 : null;
+  const ai_pay = aiPay.n >= 30 && otherPay.n >= 30 ? { ai: aiPay, ai_title: aiTitlePay.n >= 30 ? aiTitlePay : null, other: otherPay, premium_pct: pct(mid(aiPay), mid(otherPay)),
+    title_premium_pct: aiTitlePay.n >= 30 ? pct(mid(aiTitlePay), mid(otherPay)) : null } : null;
+  // AI share by job category (last 30 days)
+  const aiCat = new Map(); for (const p of recent) for (const c of (p.categories ? p.categories.split('|') : [])) { if (!aiCat.has(c)) aiCat.set(c, { n: 0, ai: 0 }); const x = aiCat.get(c); x.n++; if (isAiAny(p)) x.ai++; }
+  const ai_by_category = [...aiCat.entries()].filter(([, x]) => x.n >= 30).map(([category, x]) => ({ category, roles_30d: x.n, ai_any_share: share(x.ai, x.n) })).sort((a, b) => b.ai_any_share - a.ai_any_share);
+  // concentration: how much of the hiring the biggest employers account for
+  const sortedEmp = [...empNow.values()].sort((a, b) => b - a);
+  const concentration = recent.length ? { roles_30d: recent.length, employers_30d: empNow.size, top10_share: share(sortedEmp.slice(0, 10).reduce((a, n) => a + n, 0), recent.length),
+    top50_share: share(sortedEmp.slice(0, 50).reduce((a, n) => a + n, 0), recent.length) } : null;
+  // remote: share of new roles that are remote in the US, last full week against the weeks before
+  const remote = last ? { last_week: last.remote_share, prior_avg: prior.length ? Math.round(avg(prior, s => s.remote_share || 0) * 10) / 10 : null } : null;
+
   // open roles right now (the stock), from the current dataset
   const open = openJobs.filter(j => j.status !== 'closed' && j.us !== false && !j.dup_of);
   const stock = (key) => { const m = new Map(); for (const j of open) for (const k of key(j)) m.set(k, (m.get(k) || 0) + 1); return [...m.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ key: k, open: n, share: share(n, open.length) })); };
@@ -146,7 +171,7 @@ export function buildTrends({ postings, closed, sources, openJobs = [], registry
       closed_verified: last.closed_verified, median_days_open: last.median_days_open } : null,
     weekly: series, hiring_index: index,
     sectors: movers(bySector, 'sector'), categories: movers(byCat, 'category'),
-    ai_by_sector, ai_employers, pay_by_category: pay, skills, top_employers: employers,
+    ai_by_sector, ai_by_category, ai_employers, ai_pay, pay_by_category: pay, skills, top_employers: employers, pace, concentration, remote,
     open_now: { total: open.length, ai_titled: openAi, ai_titled_share: share(openAi, open.length), by_sector: stock(empSector).slice(0, 20),
       by_category: stock(j => (j.functions && j.functions.length ? j.functions : ['uncategorized'])).slice(0, 25), remote_share: share(open.filter(j => j.remote_us).length, open.length) },
     coverage: { sources_collecting: sources.length, added_by_week: [...covByWeek.entries()].sort().slice(-(WEEKS + 2)).map(([week, added]) => ({ week, added })) },
