@@ -842,3 +842,6 @@ main,.hud-top{z-index:5}
 #view-trends .linkbtn{font:600 13px var(--sans);letter-spacing:0;text-transform:none;border:1px solid var(--line2);border-radius:999px;padding:6px 14px;background:rgba(4,10,22,.6);color:var(--b3);cursor:pointer}
 #view-trends .linkbtn:hover{color:var(--t1);border-color:var(--acc)}
 .tp-take .st small{font-family:var(--sans)!important;letter-spacing:0}
+
+#view-trends .tr-tbl th{font-family:var(--sans)!important;letter-spacing:.04em}
+.tp-pending{font:14px/1.5 var(--sans);color:var(--t2);margin:4px 0 0;padding:14px 16px;border:1px dashed var(--line2)}
