@@ -1,7 +1,7 @@
 import * as C from './shared/core.mjs?v=20261122m';
 import { CROSS, UNIVERSE } from './discovery.mjs?v=20261122m';
 import { extractResume, suggestFunctions } from './shared/resume.mjs?v=20261122m';
-import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=20261208g';
+import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=20261208h';
 
 /* ============================================================ state */
 const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || C.TZ;
@@ -118,6 +118,7 @@ async function renderTrends() {
   const box = $('#trendsBody'); if (!box) return;
   const g = S.jobsMeta?.generated_at || '';
   if (!S.trends || S.trendsFor !== g) { S.trends = await loadJSON('data/trends.json' + (g ? '?g=' + encodeURIComponent(g) : ''), null, 'default'); S.trendsFor = g; }
+  if (!S.signals || S.signalsFor !== g) { S.signals = await loadJSON('data/signals.json' + (g ? '?g=' + encodeURIComponent(g) : ''), null, 'default'); S.signalsFor = g; }
   const t = S.trends;
   if (!t || !t.weekly) { box.innerHTML = `<div class="empty-state"><b>TRENDS ARE ON THE WAY</b>The next collection builds them from the market archive.</div>`; return; }
   const num = n => n == null ? '—' : Number(n).toLocaleString('en-US');
@@ -214,7 +215,7 @@ async function renderTrends() {
 
   // ---- sections
   const nonAi = (t.ai_by_sector || []).filter(r => r.sector !== 'AI' && r.roles_30d >= 100);
-  const tabs = [['summary', 'Summary'], ['industries', 'Industries'], ['roles', 'Job categories'], ['ai', 'AI'], ['employers', 'Employers'], ['pay', 'Pay & skills'], ['method', 'Method']];
+  const tabs = [['summary', 'Summary'], ['signals', 'Signals'], ['industries', 'Industries'], ['roles', 'Job categories'], ['ai', 'AI'], ['employers', 'Employers'], ['pay', 'Pay & skills'], ['method', 'Method']];
 
   const summary = section('summary', `Week of ${h ? wk(h.week) : '—'}: the brief`, '',
     (take.length ? `<div class="tp-tools"><button type="button" class="linkbtn" data-copytp="1">Copy talking points</button><span class="tp-copied" hidden>Copied</span></div><ol class="tp-take">${take.slice(0, 6).map(x => `<li><div class="st"><b>${esc(x.stat || '')}</b><small>${esc(x.sl || '')}</small></div><div class="a">${esc(x.a)}</div><div class="b">${esc(x.b)}</div>${x.so ? `<div class="so"><span>So what</span>${esc(x.so)}</div>` : ''}</li>`).join('')}</ol>` : '') + yours +
@@ -270,12 +271,93 @@ async function renderTrends() {
     `<div class="tp-card tp-prose"><p>${esc(t.method)}</p><p>Weekly counts use ${num(t.panel_sources)} employer boards collected since before ${wk(t.panel_start)}, so adding new employers never looks like hiring growth. Thirty-day views use every source. AI involvement is a keyword match, not a judgment of the role. Nothing here is a forecast.</p>` +
     `<p>Raw data: <a href="data/trends.json" target="_blank" rel="noopener">trends.json</a> · <a href="data/archive/weekly.csv" download>weekly rollup (CSV)</a> · <a href="data/archive/README.md" target="_blank" rel="noopener">archive column guide</a></p></div>`);
 
+  // ---- Signals: what employers are asking for, 16 weeks back, from each posting's own publish date
+  function signalsSec() {
+    const sg = S.signals;
+    if (!sg?.cats?.all) return section('signals', 'Signals', '', pending('Signals'));
+    const opts = Object.keys(sg.cats).filter(k => k !== 'all');
+    const mine = new Set((S.crit?.functions || []));
+    let key = S.sgKey && sg.cats[S.sgKey] ? S.sgKey : 'all';
+    const raw = !!S.sgRaw, c = sg.cats[key], E = sg.edge_weeks || 4, n = sg.weeks.length;
+    const label = k => k === 'all' ? 'All roles' : sg.cohorts?.[k] || fnLabel(k);
+    const base = raw ? c.n : c.est, series = f => (raw && c.raw?.[f] ? c.raw[f] : c[f]);
+    const sum = (a, i0, i1) => a.slice(i0, i1).reduce((x, y) => x + (y || 0), 0);
+    const shareP = (a, i0, i1) => { const d = sum(base, i0, i1); return d ? Math.round(sum(a, i0, i1) / d * 1000) / 10 : null; };
+    const weekly = a => a.map((v, i) => base[i] ? Math.round(v / base[i] * 1000) / 10 : null);
+    const pair = f => ({ e: shareP(series(f), 0, E), r: shareP(series(f), n - E, n) });
+    const ai = pair('ai'), ait = pair('ai_title'), en = pair('entry'), sr = pair('senior');
+    const d = x => x.e == null || x.r == null ? null : Math.round((x.r - x.e) * 10) / 10;
+    const ptsTxt = v => v == null ? '—' : `${v > 0 ? '+' : v < 0 ? '−' : '±'}${Math.abs(v).toFixed(1)} pts`;
+    const ptsChg = v => `<span class="tr-chg ${dir(v)}">${ptsTxt(v)}</span>`;
+    // skills: weighted share early vs recent; only skills with real volume
+    const skRows = sg.skills.map((name, j) => { const col = c.skills.map(w => w[j]); const e = sum(col, 0, E), r = sum(col, n - E, n);
+      return { name, e: shareP(col, 0, E), r: shareP(col, n - E, n), vol: e + r, wk: weekly(col) }; }).filter(x => x.vol >= 15 && x.e != null && x.r != null).map(x => ({ ...x, c: Math.round((x.r - x.e) * 10) / 10 }));
+    const rising = skRows.filter(x => x.c > 0).sort((a, b) => b.c - a.c).slice(0, 10), falling = skRows.filter(x => x.c < 0).sort((a, b) => a.c - b.c).slice(0, 8);
+    const spark = (vals, cls = '') => { const v = vals.map(x => x ?? null), ok = v.filter(x => x != null); if (ok.length < 3) return ''; const mn = Math.min(...ok), mx = Math.max(...ok), W = 110, H = 26;
+      const pts = v.map((x, i) => x == null ? null : `${(i / (v.length - 1) * W).toFixed(1)},${(H - 2 - (mx > mn ? (x - mn) / (mx - mn) : .5) * (H - 4)).toFixed(1)}`).filter(Boolean).join(' ');
+      return `<svg class="tp-spark ${cls}" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><rect x="0" y="0" width="${(E / v.length * W).toFixed(1)}" height="${H}" class="band"/><rect x="${((v.length - E) / v.length * W).toFixed(1)}" y="0" width="${(E / v.length * W).toFixed(1)}" height="${H}" class="band"/><polyline points="${pts}"/></svg>`; };
+    const skTbl = (list, title) => `<div class="tp-card"><div class="tp-ch">${title}</div>${list.length ? `<div class="tbl-wrap"><table class="tr-tbl"><thead><tr><th>Requirement</th><th class="r">First ${E} wks</th><th class="r">Last ${E} wks</th><th class="r">Change</th><th>16 weeks</th></tr></thead><tbody>` +
+      list.map(x => `<tr><td>${esc(x.name)}</td><td class="r">${x.e}%</td><td class="r">${x.r}%</td><td class="r">${ptsChg(x.c)}</td><td>${spark(x.wk)}</td></tr>`).join('') + `</tbody></table></div>` : '<p class="tp-note">Nothing moved enough to report.</p>'}</div>`;
+    // line chart: weekly series with the early and recent periods shaded
+    const line = (vals, { title, fmt = v => v + '%', note = '' }) => { const W = 340, H = 150, pL = 44, pR = 10, pT = 14, pB = 24; const ok = vals.filter(v => v != null); if (ok.length < 3) return '';
+      const mx = Math.max(...ok) * 1.15 || 1, x = i => pL + i / (n - 1) * (W - pL - pR), y = v => pT + (H - pT - pB) * (1 - v / mx);
+      const thin = i => c.n[i] < 30;
+      const pts = vals.map((v, i) => v == null ? null : `${x(i).toFixed(1)},${y(v).toFixed(1)}`).filter(Boolean).join(' ');
+      const dots = vals.map((v, i) => v == null ? '' : `<circle cx="${x(i).toFixed(1)}" cy="${y(v).toFixed(1)}" r="2.6" class="${thin(i) ? 'thin' : ''}"><title>Week of ${wk(sg.weeks[i])}: ${fmt(v)} (${num(c.n[i])} dated roles${thin(i) ? ', thin week' : ''})</title></circle>`).join('');
+      const bw = (W - pL - pR) / (n - 1) * (E - 0.5);
+      return `<div class="tp-card tp-mini"><div class="tp-ch">${title}</div><svg viewBox="0 0 ${W} ${H}" class="tp-line"><rect x="${pL - 4}" y="${pT}" width="${bw.toFixed(1)}" height="${H - pT - pB}" class="band"/><rect x="${(W - pR - bw + 4).toFixed(1)}" y="${pT}" width="${bw.toFixed(1)}" height="${H - pT - pB}" class="band"/>` +
+        `<line x1="${pL}" x2="${W - pR}" y1="${H - pB}" y2="${H - pB}" class="base"/><text x="${pL - 6}" y="${(y(mx / 1.15) + 4).toFixed(1)}" text-anchor="end" class="ax">${fmt(Math.round(mx / 1.15 * 10) / 10)}</text><text x="${pL - 6}" y="${H - pB + 4}" text-anchor="end" class="ax">0</text>` +
+        `<text x="${pL}" y="${H - 6}" class="ax">${wk(sg.weeks[0])}</text><text x="${W - pR}" y="${H - 6}" text-anchor="end" class="ax">${wk(sg.weeks[n - 1])}</text><polyline points="${pts}"/>${dots}</svg>${note ? `<p class="tp-note">${note}</p>` : ''}</div>`; };
+    const ph = (c.phrases || []).slice(0, 10);
+    const leadTxt = [ai.e != null && `In ${B(esc(label(key)))}, ${B(ai.r + '%')} of roles posted in the last ${E} weeks involve AI, ${Math.abs(d(ai)) < 1 ? 'about the same as' : d(ai) > 0 ? `up ${d(ai).toFixed(1)} points from` : `down ${Math.abs(d(ai)).toFixed(1)} points from`} ${ai.e}% twelve weeks earlier.`,
+      en.e != null && `Entry-level roles are ${en.r}% of postings (${ptsTxt(d(en))}).`,
+      rising[0] && `Fastest-rising requirement: ${B(esc(rising[0].name))} (${ptsTxt(rising[0].c)}).`, falling[0] && `Fastest-fading: ${B(esc(falling[0].name))} (${ptsTxt(falling[0].c)}).`].filter(Boolean).join(' ');
+    const chip = (k, l) => sg.cats[k] ? `<button type="button" class="tp-chip${key === k ? ' on' : ''}" data-sgk="${k}">${esc(l)}</button>` : '';
+    const select = `<select id="sgPick" aria-label="Group to analyse"><option value="all"${key === 'all' ? ' selected' : ''}>All roles (${num(sg.cats.all.total)})</option>` +
+      [['Cohorts', opts.filter(k => k.startsWith('_'))], ['Your categories', opts.filter(k => !k.startsWith('_') && mine.has(k))], ['Other job categories', opts.filter(k => !k.startsWith('_') && !mine.has(k))]].filter(([, l]) => l.length)
+        .map(([g, l]) => `<optgroup label="${g}">${l.sort((a, b) => label(a).localeCompare(label(b))).map(k => `<option value="${k}"${k === key ? ' selected' : ''}>${esc(label(k))} (${num(sg.cats[k].total)})</option>`).join('')}</optgroup>`).join('') + `</select>`;
+    const cov = sg.coverage || {};
+    return section('signals', 'Signals: what employers are asking for', leadTxt,
+      `<div class="tp-ctl">${select}${chip('_sme', 'Security research skills')}${chip('_sec', 'All security roles')}${chip('all', 'All roles')}` +
+      `<label class="tp-tog"><input type="checkbox" id="sgRaw"${raw ? ' checked' : ''}> Show uncorrected</label><button type="button" class="linkbtn" data-sgcsv="1">Download CSV</button></div>` +
+      `<div class="tp-kpis">` +
+        kpi(`${ai.r ?? '—'}%`, 'Involve AI, last 4 weeks', `${ptsChg(d(ai))} vs first 4 weeks`) +
+        kpi(`${ait.r ?? '—'}%`, 'AI in the job title', `${ptsChg(d(ait))} vs first 4 weeks`) +
+        kpi(`${en.r ?? '—'}%`, 'Entry-level roles', `${ptsChg(d(en))} vs first 4 weeks`) +
+        kpi(`${sr.r ?? '—'}%`, 'Lead, principal and above', `${ptsChg(d(sr))} vs first 4 weeks`) + `</div>` +
+      `<div class="tp-grid3">` + line(weekly(series('ai')), { title: 'Share involving AI, by week posted' }) + line(weekly(series('entry')), { title: 'Entry-level share, by week posted', note: raw ? '' : 'Entry-level roles fill fastest, so older weeks are the hardest to reconstruct. Treat a rising line here with caution.' }) +
+        line((raw ? c.n : c.est).map(v => Math.round(v)), { title: raw ? 'Dated roles found, by week posted' : 'Estimated roles posted per week', fmt: v => num(v), note: raw ? 'Uncorrected: older weeks look small because roles that filled before collection began are missing.' : '' }) + `</div>` +
+      `<p class="tp-note tp-legend2"><i class="band"></i>Shaded: the first and last ${E} weeks, which the comparisons use. Hollow points are weeks with fewer than 30 dated roles in this group.</p>` +
+      skTbl(rising, 'Rising requirements') + skTbl(falling, 'Fading requirements') +
+      (ph.length ? `<div class="tp-card" style="margin-top:16px"><div class="tp-ch">New and growing title language <span class="tp-sub">per 1,000 roles; used by several employers, not one</span></div><div class="tbl-wrap"><table class="tr-tbl"><thead><tr><th>In the title</th><th class="r">First ${E} wks</th><th class="r">Last ${E} wks</th><th class="r">Employers using it</th></tr></thead><tbody>` +
+        ph.map(x => `<tr><td>“${esc(x.phrase)}”</td><td class="r">${x.early_per_k}</td><td class="r">${x.recent_per_k}</td><td class="r">${num(x.employers)}</td></tr>`).join('') + `</tbody></table></div></div>` : '') +
+      def(`<b>How this looks back 16 weeks on day one:</b> most job boards report when a posting was first published, so every role Cache Flow has collected is placed in the week its employer posted it. Only real publish dates count; "updated" timestamps and "posted 30+ days ago" text are left out. ` +
+        `<b>The catch, and the correction:</b> a role posted in September is only here if it was still open when collection began, and entry-level and non-AI roles fill faster, so older weeks are left holding the hard-to-fill roles. Each role is weighted by how unlikely it was to survive that long, using ${num(cov.closures_used)} closures Cache Flow has actually watched happen, by the role's age, level and whether it involves AI. Tick <b>Show uncorrected</b> to see the raw figures and the size of the correction. ` +
+        `<b>Coverage:</b> ${num(cov.dated_in_window)} dated roles from ${num(cov.boards_used)} employer boards. ${num(cov.boards_left_out)} boards only show recent postings, so they are left out rather than read as a recent surge. ` +
+        `<b>Reading it:</b> compare the first and last ${E} weeks rather than single weeks; holiday weeks (Thanksgiving) dip. Requirements are skills Cache Flow detects in the posting text. Estimates firm up as the archive grows, and the live archive replaces this reconstruction week by week.`) +
+      src(`${num(cov.dated_in_window)} roles dated by their own publish date, weeks of ${wk(sg.weeks[0])} to ${wk(sg.weeks[n - 1])}`));
+  }
+
   box.innerHTML =
     `<div class="tp-top"><div class="meta">Updated ${esc(built)} · ${full.length} full week${full.length === 1 ? '' : 's'} of history${part ? ` · this week so far: ${num(part.new_roles)} roles` : ''}</div>` +
     (early ? `<div class="tp-early" title="The archive began ${wk(t.archive_start.slice(0, 10))}. Week-to-week changes this early partly reflect collection timing; directions firm up after 6–8 weeks.">Early data: read directions, not exact sizes</div>` : '') + `</div>` +
     `<nav class="tp-tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tpt="${k}" class="${(S.trTab || 'summary') === k ? 'on' : ''}">${l}</button>`).join('')}</nav>` +
-    summary + industries + roles + aiSec + emps + pay + method;
+    summary + signalsSec() + industries + roles + aiSec + emps + pay + method;
+  box.onchange = e => {
+    if (e.target.id === 'sgPick') { S.sgKey = e.target.value; renderTrends(); }
+    if (e.target.id === 'sgRaw') { S.sgRaw = e.target.checked; renderTrends(); }
+  };
   box.onclick = e => {
+    const sk = e.target.closest('[data-sgk]'); if (sk) { S.sgKey = sk.dataset.sgk; renderTrends(); return; }
+    if (e.target.closest('[data-sgcsv]')) {
+      const sg = S.signals, k = S.sgKey && sg.cats[S.sgKey] ? S.sgKey : 'all', c = sg.cats[k], raw = !!S.sgRaw, base = raw ? c.n : c.est;
+      const sh = (v, i) => base[i] ? (v / base[i] * 100).toFixed(1) : '';
+      const pick = f => raw && c.raw?.[f] ? c.raw[f] : c[f];
+      const head = ['week_posted', 'dated_roles', 'estimated_roles', 'ai_share_pct', 'ai_title_share_pct', 'entry_share_pct', 'lead_plus_share_pct', 'remote_share_pct', ...sg.skills.map(x => `skill: ${x}`)];
+      const q = x => /[",\n]/.test(String(x)) ? `"${String(x).replace(/"/g, '""')}"` : x;
+      const lines = [head.map(q).join(','), ...sg.weeks.map((w, i) => [w, c.n[i], Math.round(c.est[i]), sh(pick('ai')[i], i), sh(pick('ai_title')[i], i), sh(pick('entry')[i], i), sh(pick('senior')[i], i), sh(c.remote[i], i), ...c.skills[i].map(v => sh(v, i))].map(q).join(','))];
+      const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lines.join('\n')], { type: 'text/csv' })); a.download = `cache-flow-signals-${k.replace(/^_/, '')}${raw ? '-uncorrected' : ''}-${sg.weeks[sg.weeks.length - 1]}.csv`; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); return;
+    }
     const em = e.target.closest('[data-emp]');
     if (em) { S.empOnly = em.dataset.emp; S.empFromFinds = false; S.showN = 200; S.tierSel = 'all'; location.hash = '#matches'; scrollTo({ top: 0 }); return; }
     const k = e.target.closest('[data-sck]');

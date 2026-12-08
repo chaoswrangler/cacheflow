@@ -95,6 +95,15 @@ The Trends tab reads `data/trends.json`, which `collector/trends.mjs` rebuilds f
 - **AI.** "AI in the title" is a word-bounded title match. "Involves AI" also counts the AI job category, AI skills and AI terms in the summary. Both are keyword matches, not judgments of the role.
 - **Early data.** The hiring index and week-over-week changes need about 4 full weeks before they mean much; the page says so until then.
 
+### Signals (Trends → Signals)
+
+`collector/signals.mjs` writes `data/signals.json` after each collection. It looks back 16 weeks on day one by placing every collected role in the week its employer first published it (the publish date the job board reports; "updated" dates and "posted 30+ days ago" text are left out).
+
+- **Survivor correction.** A role posted in September is only in the data if it was still open when collection began, and entry-level and non-AI roles fill faster. Each role is weighted by how unlikely it was to still be open, using closure rates Cache Flow has observed for roles of the same age, level and AI involvement (a life-table reweighting, capped at 8x). The page can show uncorrected figures for comparison.
+- **Boards with full history only.** Boards that list only recent postings are left out, so they can't read as a recent surge.
+- **What it shows.** For any job category or cohort (all security roles; roles asking for hands-on security research skills): AI involvement, AI in the title, entry-level and lead-plus shares, estimated roles posted per week, rising and fading requirements, and new title language used by several employers. Comparisons use the first and last 4 weeks. Download CSV exports the weekly series.
+- **Limits.** Entry-level is the hardest series to reconstruct. Holiday weeks dip. The live archive replaces the reconstruction week by week.
+
 ## Collection rules
 
 - **Workday has its own client.** One active request per Workday tenant, 8–12 s apart, sent with Node's built-in `https.request` (same honest user agent as every other request). Plain 429s honor `Retry-After` with bounded backoff.

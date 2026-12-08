@@ -324,7 +324,7 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
   try { const a = await archiveRun({ dataDir, jobs: merged, nowIso, registry, sources: allStatus, prevById: new Map(prevJobs.jobs.map(j => [j.uid, j])) }); log(`archive: ${a.added} new, ${a.closed} closed, ${a.changes} changes${a.backfilled ? `, backfilled ${a.backfilled}` : ''}${a.rolled ? `, compressed ${a.rolled}` : ''}; weekly rollup ${a.weeks} week(s)`); }
   catch (err) { log(`archive failed (collection still saved): ${err?.message || err}`); }
   // market trends for the Trends page (data/trends.json); a failure here never blocks saving the collection
-  try { const t = await writeTrends({ dataDir, nowIso, openJobs: merged, registry }); log(`trends: ${t.weeks} full week(s) from ${t.postings} archived postings`); }
+  try { const t = await writeTrends({ dataDir, nowIso, openJobs: merged, registry }); log(`trends: ${t.weeks} full week(s) from ${t.postings} archived postings; signals from ${t.signals ?? 0} dated roles`); }
   catch (err) { log(`trends failed (collection still saved): ${err?.message || err}`); }
   for (const j of merged) delete j._blurb;
   await writeJobs(dataDir, jobsOut); // data/jobs.json (metadata + shard list) and data/jobs/jobs-<n>.json

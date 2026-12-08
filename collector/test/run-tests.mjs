@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { homeFit, parseSalaries, chooseSalary, salaryTier, classifyLocation, classifyFunctions, weekWindow, relativePosted, htmlToText, extractSkills } from '../../assets/shared/core.mjs';
 import { run } from '../collect.mjs';
 import { buildTrends, isAiTitle, isAiAny } from '../trends.mjs';
+import { buildSignals } from '../signals.mjs';
 import { runDigest } from '../digest.mjs';
 import { extractResume } from '../../assets/shared/resume.mjs';
 
@@ -1258,5 +1259,18 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   t('trends: AI share counts AI titles', () => assert.equal(wk['2026-11-23'].ai_title_share, 50));
   t('trends: AI title match is word-bounded', () => { assert.ok(isAiTitle({ title: 'Senior ML Engineer' })); assert.ok(!isAiTitle({ title: 'Email Marketing Manager' })); assert.ok(!isAiTitle({ title: 'Retail Sales' })); });
   t('trends: the AI category counts as AI involvement', () => assert.ok(isAiAny({ title: 'Sales Engineer', categories: 'sales|ai' })));
+}
+{
+  // Signals: postings grouped by their own publish date, reweighted by observed closures
+  const now = '2026-12-08T15:00:00Z';
+  const mk = (uid, posted, extra = {}) => ({ uid, first_seen: '2026-11-19T10:00:00Z', posted_at: posted, employer: 'Acme', source_id: 'gh:acme', ats: 'greenhouse', title: 'Security Researcher', categories: 'threat', seniority: '2', us: 'true', skills: 'Threat intelligence', ...extra });
+  const postings = [mk('e1', '2026-08-18T00:00:00Z'), mk('e2', '2026-08-19T00:00:00Z', { title: 'AI Security Researcher' }), mk('r1', '2026-11-24T00:00:00Z'), mk('r1', '2026-11-24T00:00:00Z'),
+    mk('x1', '2026-11-25T00:00:00Z', { ats: 'google_careers' }), mk('n1', '2026-11-26T00:00:00Z', { source_id: 'gh:new' }), mk('u1', '2026-11-24T00:00:00Z', { us: 'false' })];
+  const sg = buildSignals({ postings, closed: [{ uid: 'q', closed_at: '2026-11-25T00:00:00Z' }], openJobs: [{ uid: 'x1', posted_kind: 'updated_only' }], nowIso: now });
+  const a = sg.cats.all, i = sg.weeks.indexOf('2026-11-23');
+  t('signals: 16 weeks ending with the last full week', () => { assert.equal(sg.weeks.length, 16); assert.equal(sg.weeks[15], '2026-11-30'); });
+  t('signals: a role lands in the week it was published, counted once', () => { assert.equal(a.n[sg.weeks.indexOf('2026-08-17')], 2); assert.equal(a.n[i], 1); });
+  t('signals: "updated" dates, non-US roles and boards with no early history are left out', () => { assert.equal(sg.coverage.boards_left_out, 1); assert.equal(a.n.reduce((x, y) => x + y, 0), 3); });
+  t('signals: older roles get more weight once closures are observed', () => assert.ok(a.est[sg.weeks.indexOf('2026-08-17')] >= a.n[sg.weeks.indexOf('2026-08-17')]));
 }
 console.log(`${pass} tests passed${process.exitCode ? ' (with failures)' : ''}`);

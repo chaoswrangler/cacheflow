@@ -11,6 +11,7 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
 import { parseCsv, weekOf } from './archive.mjs';
+import { buildSignals } from './signals.mjs';
 
 const VERIFIED = new Set(['complete_scan', 'complete_pass', 'complete_search', '']);
 const WEEKS = 12;                  // trend window (full weeks)
@@ -202,7 +203,11 @@ export async function writeTrends({ dataDir, nowIso, openJobs, registry }) {
   const sources = parseCsv(await readFile(join(dir, 'sources.csv'), 'utf8').catch(() => ''));
   const t = buildTrends({ postings, closed, sources, openJobs, registry, nowIso });
   await writeFile(join(dataDir, 'trends.json'), JSON.stringify(t));
-  return { weeks: t.full_weeks, postings: postings.length };
+  // signals are a separate file so a problem there never costs the trends page
+  let signals = null;
+  try { const sg = buildSignals({ postings, closed, openJobs, nowIso }); await writeFile(join(dataDir, 'signals.json'), JSON.stringify(sg)); signals = sg.coverage.dated_in_window; }
+  catch (err) { console.error(`signals failed (trends still saved): ${err.message}`); }
+  return { weeks: t.full_weeks, postings: postings.length, signals };
 }
 
 // `node collector/trends.mjs [dataDir]` rebuilds data/trends.json from the archive and the current dataset
@@ -212,5 +217,5 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const jobs = idx.shards ? (await Promise.all(idx.shards.map(async f => JSON.parse(await readFile(join(dataDir, '..', f), 'utf8')).jobs))).flat() : idx.jobs || [];
   const registry = JSON.parse(await readFile(join(dataDir, 'sources.json'), 'utf8'));
   const r = await writeTrends({ dataDir, nowIso: process.env.NOW || idx.generated_at || new Date().toISOString(), openJobs: jobs, registry });
-  console.log(`trends: ${r.weeks} full week(s) from ${r.postings} archived postings`);
+  console.log(`trends: ${r.weeks} full week(s) from ${r.postings} archived postings; signals from ${r.signals} dated roles`);
 }
