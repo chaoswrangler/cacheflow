@@ -2,6 +2,7 @@
 // Everything that decides "is this base pay", "is NY eligible", "which function" lives in one place
 // so the collector and the live browser check can never disagree.
 
+export const BUILD_ID = 'cf-f6342b655bb2dd28'; // release identifier, stamped into every data file the collector writes
 export const TZ = 'America/New_York'; // collector default; the app passes the viewer's own time zone
 
 /* ------------------------------------------------------------------ dates */

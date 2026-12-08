@@ -15,7 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Http } from './lib/http.mjs';
 import { ADAPTERS, AGGREGATORS, atsLinks } from './lib/adapters-server.mjs';
-import { enrichJob, weekWindow, relativePosted, norm, classifyFunctions, roleBlurb } from '../assets/shared/core.mjs';
+import { enrichJob, weekWindow, relativePosted, norm, classifyFunctions, roleBlurb, BUILD_ID } from '../assets/shared/core.mjs';
 import { archiveRun } from './archive.mjs';
 import { writeTrends } from './trends.mjs';
 import { seedProbe } from './lib/seeds.mjs';
@@ -313,8 +313,8 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
 
   const summary = allStatus.reduce((acc, s) => { acc[s.result] = (acc[s.result] || 0) + 1; return acc; }, {});
   const finishedAt = new Date().toISOString();
-  const jobsOut = { schema: 1, generated_at: finishedAt, window: win, counts: { open: merged.filter(j => j.status === 'open').length, closed_recent: merged.filter(j => j.status === 'closed').length, stale: merged.filter(j => j.stale).length }, jobs: merged };
-  const statusOut = { schema: 1, generated_at: finishedAt, run: { seq: runSeq, started_at: startedAt, finished_at: finishedAt, sources_run: tasks.length, http: http.stats,
+  const jobsOut = { schema: 1, build: BUILD_ID, generated_at: finishedAt, window: win, counts: { open: merged.filter(j => j.status === 'open').length, closed_recent: merged.filter(j => j.status === 'closed').length, stale: merged.filter(j => j.stale).length }, jobs: merged };
+  const statusOut = { schema: 1, build: BUILD_ID, generated_at: finishedAt, run: { seq: runSeq, started_at: startedAt, finished_at: finishedAt, sources_run: tasks.length, http: http.stats,
     // selection_limited: this run was asked to collect only some sources (command-line flags).
     // incomplete_sources: sources that ran but did not finish (partial, refused, failed, deferred).
     selection_limited: !!(only || atsOnly || argv.tier || argv.limit),

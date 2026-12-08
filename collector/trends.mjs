@@ -12,6 +12,7 @@ import { gunzipSync } from 'node:zlib';
 import { join } from 'node:path';
 import { parseCsv, weekOf } from './archive.mjs';
 import { buildSignals } from './signals.mjs';
+import { BUILD_ID } from '../assets/shared/core.mjs';
 
 const VERIFIED = new Set(['complete_scan', 'complete_pass', 'complete_search', '']);
 const WEEKS = 12;                  // trend window (full weeks)
@@ -179,7 +180,7 @@ export function buildTrends({ postings, closed, sources, openJobs = [], registry
   const covByWeek = new Map(); for (const s of sources) { const w = weekOf(s.first_collected); if (w) covByWeek.set(w, (covByWeek.get(w) || 0) + 1); }
 
   return {
-    schema: 1, generated_at: nowIso, archive_start: archiveStart, backfill_week: backfillWeek, panel_start: panelStart, panel_sources: sources.filter(s => weekOf(s.first_collected) < panelStart).length, full_weeks: full.length,
+    schema: 1, build: BUILD_ID, generated_at: nowIso, archive_start: archiveStart, backfill_week: backfillWeek, panel_start: panelStart, panel_sources: sources.filter(s => weekOf(s.first_collected) < panelStart).length, full_weeks: full.length,
     method: 'US roles, each counted once across boards. Weekly new roles count one fixed set of sources, those collected before the first week shown, so added coverage is not read as growth. The archive’s first week is a backfill and the current week is partial; neither is compared. Closures are postings that came down on a verified scan, not hires.',
     headline: last ? {
       week: last.week, new_roles: last.new_roles, change_vs_prior_avg_pct: prior.length ? pct(last.new_roles, avg(prior, s => s.new_roles)) : null,

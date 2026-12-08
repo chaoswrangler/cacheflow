@@ -16,6 +16,7 @@
 //  - Only trustworthy publish dates are used: "updated" timestamps and "posted 30+ days ago" text are left out.
 import { isAiAny, isAiTitle } from './trends.mjs';
 import { weekOf } from './archive.mjs';
+import { BUILD_ID } from '../assets/shared/core.mjs';
 
 export const SIGNAL_WEEKS = 16;
 const EDGE = 4;                         // early and recent periods compared: the first and last 4 weeks
@@ -132,7 +133,7 @@ export function buildSignals({ postings, closed = [], openJobs = [], nowIso }) {
       pay_n: g.mins.map(a => a.length), base_min: g.mins.map(a => a.length >= 8 ? median(a) : null), base_max: g.maxs.map(a => a.length >= 8 ? median(a) : null), phrases };
   }
   return {
-    schema: 1, generated_at: nowIso, weeks, edge_weeks: EDGE, skills, cohorts: COHORTS,
+    schema: 1, build: BUILD_ID, generated_at: nowIso, weeks, edge_weeks: EDGE, skills, cohorts: COHORTS,
     coverage: { postings_considered: considered, dated_in_window: rows.length, by_date_kind: kinds, closures_used: closed.length, reweighted: !!S, boards_used: deep.size, boards_left_out: shallow.size },
     method: `Each role is placed in the week its employer first published it, using the publish date the job board reports. ` +
       `Postings with only an "updated" date or a vague "posted 30+ days ago" are left out. Weekly counts fall off in older weeks because roles that ` +

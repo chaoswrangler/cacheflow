@@ -1,7 +1,7 @@
 // Cache Flow LCARS widgets for the Matches page: intro chips, THIS WEEK summary, Target Array (category bands,
 // fit rings, targets, leader cards, telemetry, key, signal log), Hunt command palette (Ctrl/⌘ K or /) and keyboard
 // tracking (J/K, Enter, T/A/D, Esc). Fed by app.js with live matches; the array's filters also filter the results table.
-import * as C from './shared/core.mjs?v=20261122m';
+import * as C from './shared/core.mjs?v=20261208i';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
