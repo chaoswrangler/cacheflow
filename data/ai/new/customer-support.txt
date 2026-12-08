@@ -1,5 +1,5 @@
 # Cache Flow: Customer support (Corporate functions)
-# 58 open roles first found 24 hours before 2026-12-08 14:10 (UTC). Updated after each collection, about 4 times a day.
+# 58 open roles first found 24 hours before 2026-12-08 15:36 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 L1 Technical Support Engineer (Spanish-Speaking) | Abnormal AI | Las Vegas - Nevada | onsite | pay not stated | category: Customer support | level: Mid | posted 2026-11-10 | found 2026-12-08 | skills: SIEM / SOAR, Dark web & cybercrime, SPL / Splunk, Cybersecurity (general), SaaS security (SSPM), Email security, AI security, CrowdStrike | https://jobs.ashbyhq.com/Abnormal.ai/c72e7f54-f788-4ea6-a7db-cc1a5db7234c
