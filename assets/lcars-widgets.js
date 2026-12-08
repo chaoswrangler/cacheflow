@@ -209,9 +209,10 @@ export function updateWidgets(ctx) {
   $('#sumh').textContent = (ctx.windowLabel || 'THIS WEEK').toUpperCase();
   $('#lcwCode').textContent = `SEC-02 · ${String(ctx.funnelSum || '').replace(/\?.*$/, '?').toUpperCase()}`;
   countTo($('#lcwBig'), all.length);
+  { const lab = $('#lcwBig')?.nextElementSibling; if (lab) lab.textContent = ctx.lens ? `${ctx.lens.toUpperCase()} MATCHES IN WINDOW` : 'MATCHES IN WINDOW'; }
   $('#lcwSplit').innerHTML = [[tier('starts'), 'var(--cy)'], [tier('reaches'), 'var(--L1)'], [none, '#3A5A97']].filter(([n]) => n).map(([n, c]) => `<div style="flex:${n};background:${c}"></div>`).join('') || '<div style="flex:1;background:var(--line)"></div>';
   $('#lcwLegend').innerHTML = `<span><i style="background:var(--cy)"></i><b>${tier('starts')}</b> base starts ≥ ${esc(min)}</span><span><i style="background:var(--L1)"></i><b>${tier('reaches')}</b> base reaches ${esc(min)}</span><span><i style="background:#3A5A97"></i><b>${none}</b> no base stated</span>`;
-  const stats = [[new Set(all.map(m => m.j.employer)).size, 'employers'], [all.filter(freshOf).length, 'new in the last 24h'], [ctx.openCount, 'open roles in dataset'], [all.filter(m => m.loc === 'remote_yes').length, 'remote · home state OK']];
+  const stats = [[new Set(all.map(m => m.j.employer)).size, 'employers'], [all.filter(freshOf).length, 'new in the last 24h'], [ctx.openCount, 'open US roles in dataset'], [all.filter(m => m.loc === 'remote_yes').length, 'remote · home state OK']];
   $('#lcwStats').innerHTML = stats.map(([n, l]) => `<div class="stat"><strong data-n="${n}">${Number(n).toLocaleString('en-US')}</strong><span>${esc(l)}</span></div>`).join('');
   const tr = Object.values(ctx.track || {});
   $('#pTodo').textContent = tr.filter(x => x.s === 'todo').length; $('#pApplied').textContent = tr.filter(x => x.s === 'applied').length; $('#pNo').textContent = tr.filter(x => x.s === 'no').length;
