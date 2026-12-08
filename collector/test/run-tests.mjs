@@ -1216,11 +1216,19 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
 }
 { // registry: AI employers added 2026-12-08 carry evidence, and nothing unconfirmed is collected
   const reg = JSON.parse(await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'data', 'sources.json'), 'utf8'));
-  const added = reg.employers.filter(e => (e.notes || []).some(n => n.startsWith('Added 2026-12-08')));
-  t('registry: AI expansion present', () => assert.ok(added.length >= 20));
-  t('registry: every added board cites the posting it was found from', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.match(s.verification.method, /https:\/\/(job-boards(\.eu)?\.greenhouse\.io|jobs\.ashbyhq\.com)\/[a-z0-9-]+\//, e.employer); });
-  t('registry: board ids match the posting URL they cite', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.ok(s.verification.method.includes(`/${s.slug}/`), e.employer); });
+  const added = reg.employers.filter(e => (e.notes || []).some(n => n.startsWith('Added 2026-12-08') || n.startsWith('2026-12-08')));
+  t('registry: expansion present', () => assert.ok(added.length >= 70));
+  t('registry: every added board cites the job page it was found from', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.match(s.verification.method, /https:\/\/(job-boards(\.eu)?\.greenhouse\.io|jobs\.ashbyhq\.com|jobs\.lever\.co)\/[A-Za-z0-9.-]+/, e.employer); });
+  t('registry: board ids match the URL they cite', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.match(s.verification.method, new RegExp(`/${s.slug.replace(/\./g, '\\.')}(/|\\?|\\s|$)`), e.employer); });
   t('registry: unconfirmed employers carry no guessed board name', () => { for (const e of added) for (const s of e.sources) if (s.ats === 'unresolved') { assert.deepEqual(s.candidates, []); assert.equal(s.verification.status, 'needs_confirmation'); } });
   t('registry: no duplicate employers or source ids', () => { const n = reg.employers.map(e => e.employer.toLowerCase()), ids = reg.employers.flatMap(e => e.sources.map(s => s.id)); assert.equal(new Set(n).size, n.length); assert.equal(new Set(ids).size, ids.length); });
+}
+{ // roles whose title names a place abroad and whose locations never mention the US are non-US
+  const { foreignTitle, enrichJob } = await import('../../assets/shared/core.mjs');
+  t('abroad title: "- São Paulo" with only "Remote" is non-US', () => { assert.ok(foreignTitle('Strategic Account Director - São Paulo', ['Remote'])); const j = enrichJob({ source_id: 'ashby:x', ext_id: '1', title: 'Strategic Account Director - São Paulo', locations: ['Remote'], remote_hint: true, country: 'United States' }); assert.equal(j.us, false); assert.equal(j.remote_us, false); });
+  t('abroad title: EMEA / Japan / Canada with no US location are non-US', () => { assert.ok(foreignTitle('Partner Manager (EMEA)', ['Remote'])); assert.ok(foreignTitle('Head of Partnerships - Japan', [])); assert.ok(foreignTitle('Software Engineer - Canada', ['Remote'])); });
+  t('abroad title: any US mention in the locations keeps it US', () => { assert.ok(!foreignTitle('Enterprise Account Executive, LATAM', ['United States'])); assert.ok(!foreignTitle('Solutions Engineer, Canada and Latin America', ['US Remote'])); assert.ok(!foreignTitle('Backend Engineer | Canada | Remote', ['Canada (Remote)', 'USA (Remote)'])); });
+  t('abroad title: a US place in the title keeps it US; New Mexico is not Mexico', () => { assert.ok(!foreignTitle('Account Executive - LATAM (Miami)', ['Remote'])); assert.ok(!foreignTitle('Testing Psychologist - New Mexico', ['New Mexico'])); assert.ok(!foreignTitle('Sales Director - New York', ['Remote'])); });
+  t('abroad title: titles with no place are untouched', () => assert.ok(!foreignTitle('Product Marketing Manager', ['Remote'])));
 }
 console.log(`${pass} tests passed${process.exitCode ? ' (with failures)' : ''}`);

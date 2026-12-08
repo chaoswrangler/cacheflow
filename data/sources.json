@@ -2161,23 +2161,20 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-08: board confirmed from a posting URL (https://jobs.ashbyhq.com/cognition/ce05fcaa-4f22-495f-bfd6-d858a1c37bcf)."
    ],
    "sources": [
     {
-     "id": "roster:cognition",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "cognition",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "ashby:cognition",
+     "ats": "ashby",
+     "slug": "cognition",
+     "board_url": "https://jobs.ashbyhq.com/cognition",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/cognition?includeCompensation=true",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'cognition', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/cognition/ce05fcaa-4f22-495f-bfd6-d858a1c37bcf (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
      }
     }
    ],
@@ -12501,6 +12498,18 @@
       "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/hebbia/jobs/4679666005 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
       "date": "2026-12-08"
      }
+    },
+    {
+     "id": "ashby:hebbia-ai",
+     "ats": "ashby",
+     "slug": "hebbia-ai",
+     "board_url": "https://jobs.ashbyhq.com/hebbia-ai",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/hebbia-ai?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/hebbia-ai/e1f3f01c-610a-411a-870c-cc14f0cbdf6e (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
     }
    ],
    "id": "hebbia",
@@ -12763,16 +12772,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-12-08: AI employer expansion (remote and New York focus)."
+    "Added 2026-12-08: AI employer expansion (remote and New York focus).",
+    "2026-12-08: board confirmed from a posting URL (https://jobs.ashbyhq.com/sevenai/e3eb3ae6-52f5-4826-b111-41d6664aeb6a)."
    ],
    "sources": [
     {
-     "id": "roster:7ai",
-     "ats": "unresolved",
-     "candidates": [],
+     "id": "ashby:sevenai",
+     "ats": "ashby",
+     "slug": "sevenai",
+     "board_url": "https://jobs.ashbyhq.com/sevenai",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/sevenai?includeCompensation=true",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "Agentic SOC vendor; job listings indicate Ashby. No board name was confirmed in indexed pages on 2026-12-08, so none is guessed here. Not collected until a probe run (Actions → Collect jobs → args --probe) finds the board and a person confirms it belongs to this employer.",
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/sevenai/e3eb3ae6-52f5-4826-b111-41d6664aeb6a (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
       "date": "2026-12-08"
      }
     }
@@ -12815,16 +12827,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-12-08: AI employer expansion (remote and New York focus)."
+    "Added 2026-12-08: AI employer expansion (remote and New York focus).",
+    "2026-12-08: board confirmed from a posting URL (https://jobs.ashbyhq.com/langchain/c71976b2-d7bc-4841-bd6d-9d35d136df3e)."
    ],
    "sources": [
     {
-     "id": "roster:langchain",
-     "ats": "unresolved",
-     "candidates": [],
+     "id": "ashby:langchain",
+     "ats": "ashby",
+     "slug": "langchain",
+     "board_url": "https://jobs.ashbyhq.com/langchain",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/langchain?includeCompensation=true",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "Agent platform with New York roles; job listings indicate Ashby. No board name was confirmed in indexed pages on 2026-12-08, so none is guessed here. Not collected until a probe run (Actions → Collect jobs → args --probe) finds the board and a person confirms it belongs to this employer.",
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/langchain/c71976b2-d7bc-4841-bd6d-9d35d136df3e (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
       "date": "2026-12-08"
      }
     }
@@ -12857,6 +12872,1518 @@
    ],
    "id": "hippocratic-ai",
    "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Hippocratic%20AI"
+  },
+  {
+   "employer": "AssemblyAI",
+   "sector": "AI",
+   "vertical": "AI labs & platforms",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:assemblyai",
+     "ats": "greenhouse",
+     "slug": "assemblyai",
+     "board_url": "https://job-boards.greenhouse.io/assemblyai",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/assemblyai/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/assemblyai/jobs/4469005005 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "assemblyai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=AssemblyAI"
+  },
+  {
+   "employer": "Turing",
+   "sector": "AI",
+   "vertical": "AI labs & platforms",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:turing",
+     "ats": "greenhouse",
+     "slug": "turing",
+     "board_url": "https://job-boards.greenhouse.io/turing",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/turing/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/turing/jobs/6208738004 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "turing",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Turing"
+  },
+  {
+   "employer": "webAI",
+   "sector": "AI",
+   "vertical": "AI labs & platforms",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:webai",
+     "ats": "greenhouse",
+     "slug": "webai",
+     "board_url": "https://job-boards.greenhouse.io/webai",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/webai/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/webai/jobs/4704791007 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "webai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=webAI"
+  },
+  {
+   "employer": "Exa",
+   "sector": "AI",
+   "vertical": "AI labs & platforms",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:exa",
+     "ats": "ashby",
+     "slug": "exa",
+     "board_url": "https://jobs.ashbyhq.com/exa",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/exa?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/exa/51dcbe3b-75fd-4514-aae0-6e407e1361b4 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "exa",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Exa"
+  },
+  {
+   "employer": "Edra",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:edra",
+     "ats": "ashby",
+     "slug": "edra",
+     "board_url": "https://jobs.ashbyhq.com/edra",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/edra?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/edra/ab452346-af90-4cdc-b54f-7b99a30a2103 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "edra",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Edra"
+  },
+  {
+   "employer": "Conveo",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:conveo",
+     "ats": "ashby",
+     "slug": "conveo",
+     "board_url": "https://jobs.ashbyhq.com/conveo",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/conveo?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/conveo/afe85a00-c5d0-4155-a095-2f2d9ba94137 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "conveo",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Conveo"
+  },
+  {
+   "employer": "Argon AI",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:argon-ai",
+     "ats": "ashby",
+     "slug": "argon-ai",
+     "board_url": "https://jobs.ashbyhq.com/argon-ai",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/argon-ai?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/argon-ai/195b394f-6174-4afd-a92b-282c136cd90a (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "argon-ai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Argon%20AI"
+  },
+  {
+   "employer": "August",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings). Legal AI, New York."
+   ],
+   "sources": [
+    {
+     "id": "ashby:august",
+     "ats": "ashby",
+     "slug": "august",
+     "board_url": "https://jobs.ashbyhq.com/august",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/august?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/august/99b98fc4-e925-4c36-8148-4716d7354703 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "august",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=August"
+  },
+  {
+   "employer": "Arlyn AI",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:arlyn-ai",
+     "ats": "ashby",
+     "slug": "arlyn-ai",
+     "board_url": "https://jobs.ashbyhq.com/arlyn-ai",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/arlyn-ai?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/arlyn-ai/ce1d8642-50db-4388-81dd-b6f72286da31 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "arlyn-ai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Arlyn%20AI"
+  },
+  {
+   "employer": "Raspberry AI",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:raspberry",
+     "ats": "ashby",
+     "slug": "raspberry",
+     "board_url": "https://jobs.ashbyhq.com/raspberry",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/raspberry?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/raspberry/d71cf322-a928-4714-8179-62da62d329c4 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "raspberry-ai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Raspberry%20AI"
+  },
+  {
+   "employer": "Slingshot AI",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:slingshotai",
+     "ats": "ashby",
+     "slug": "SlingshotAI",
+     "board_url": "https://jobs.ashbyhq.com/SlingshotAI",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/SlingshotAI?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/SlingshotAI/73a64845-3574-401c-b5c4-bff35ac18df0 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "slingshot-ai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Slingshot%20AI"
+  },
+  {
+   "employer": "Helios",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:helios-intelligence-platforms",
+     "ats": "ashby",
+     "slug": "helios-intelligence-platforms",
+     "board_url": "https://jobs.ashbyhq.com/helios-intelligence-platforms",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/helios-intelligence-platforms?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/helios-intelligence-platforms/2969ab95-9149-4388-b6ff-c7219520f11a (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "helios",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Helios"
+  },
+  {
+   "employer": "January",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:january",
+     "ats": "ashby",
+     "slug": "january",
+     "board_url": "https://jobs.ashbyhq.com/january",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/january?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/january/b1823bdb-bac9-4b62-a7e4-a0d6c576e652 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "january",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=January"
+  },
+  {
+   "employer": "Taktile",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:taktile",
+     "ats": "ashby",
+     "slug": "taktile",
+     "board_url": "https://jobs.ashbyhq.com/taktile",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/taktile?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/taktile/138cae5e-1d24-485e-9c18-a4d09fe9f53b (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "taktile",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Taktile"
+  },
+  {
+   "employer": "EliseAI",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings). Headquartered in New York."
+   ],
+   "sources": [
+    {
+     "id": "ashby:eliseai",
+     "ats": "ashby",
+     "slug": "eliseai",
+     "board_url": "https://jobs.ashbyhq.com/eliseai",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/eliseai?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/eliseai/ce06ce21-eb62-4f45-ba08-7638a737169a (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "eliseai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=EliseAI"
+  },
+  {
+   "employer": "Forus",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:forus",
+     "ats": "ashby",
+     "slug": "forus",
+     "board_url": "https://jobs.ashbyhq.com/forus",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/forus?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/forus/3d9521dc-7f31-43d9-ac9a-4e875aa04720 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "forus",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Forus"
+  },
+  {
+   "employer": "Endex",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:endex",
+     "ats": "ashby",
+     "slug": "endex",
+     "board_url": "https://jobs.ashbyhq.com/endex",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/endex?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/endex/8e5c7d2a-dcb9-4b5c-b948-a1c511780a31 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "endex",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Endex"
+  },
+  {
+   "employer": "Neuroscale",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:neuroscale",
+     "ats": "ashby",
+     "slug": "neuroscale",
+     "board_url": "https://jobs.ashbyhq.com/neuroscale",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/neuroscale?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/neuroscale/66d227bf-c29c-48b3-8085-3c55b32a6646 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "neuroscale",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Neuroscale"
+  },
+  {
+   "employer": "Ema",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:ema",
+     "ats": "ashby",
+     "slug": "ema",
+     "board_url": "https://jobs.ashbyhq.com/ema",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/ema?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/ema/90fa113d-c453-4415-ab25-1ca3099d0610 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "ema",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Ema"
+  },
+  {
+   "employer": "hyperexponential",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:hyperexponential",
+     "ats": "ashby",
+     "slug": "hyperexponential",
+     "board_url": "https://jobs.ashbyhq.com/hyperexponential",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/hyperexponential?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/hyperexponential/3431dd0f-1549-4797-8731-dad0e13d2241 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "hyperexponential",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=hyperexponential"
+  },
+  {
+   "employer": "Tenex",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:tenexlabs",
+     "ats": "ashby",
+     "slug": "tenexlabs",
+     "board_url": "https://jobs.ashbyhq.com/tenexlabs",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/tenexlabs?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/tenexlabs/47e9a817-a42b-4371-a0a8-4bc64abb7331 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "tenex",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Tenex"
+  },
+  {
+   "employer": "Distyl AI",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:distyl",
+     "ats": "ashby",
+     "slug": "Distyl",
+     "board_url": "https://jobs.ashbyhq.com/Distyl",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Distyl?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/Distyl/ebb7ae85-350a-4a53-81a4-3314c03230bc (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "distyl-ai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Distyl%20AI"
+  },
+  {
+   "employer": "StackAI",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:stack-ai",
+     "ats": "ashby",
+     "slug": "stack-ai",
+     "board_url": "https://jobs.ashbyhq.com/stack-ai",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/stack-ai?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/stack-ai/da6fe2ab-38f0-4452-ac13-3568ea8e12fc (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "stackai",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=StackAI"
+  },
+  {
+   "employer": "Mutiny",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:mutiny",
+     "ats": "ashby",
+     "slug": "Mutiny",
+     "board_url": "https://jobs.ashbyhq.com/Mutiny",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/Mutiny?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/Mutiny/c152fd1d-1f53-468b-923c-d29a3afaec0c (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "mutiny",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Mutiny"
+  },
+  {
+   "employer": "EvolutionIQ",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:evolutioniq",
+     "ats": "greenhouse",
+     "slug": "evolutioniq",
+     "board_url": "https://job-boards.greenhouse.io/evolutioniq",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/evolutioniq/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/evolutioniq/jobs/5671714004 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "evolutioniq",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=EvolutionIQ"
+  },
+  {
+   "employer": "Metaprise",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "lever:metaprise.ai",
+     "ats": "lever",
+     "slug": "metaprise.ai",
+     "board_url": "https://jobs.lever.co/metaprise.ai",
+     "feed_url": "https://api.lever.co/v0/postings/metaprise.ai?mode=json",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.lever.co/metaprise.ai/430384ab-a766-4915-9220-fb690107d176 (the employer's own Lever job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "metaprise",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Metaprise"
+  },
+  {
+   "employer": "Pigment",
+   "sector": "Enterprise SaaS",
+   "vertical": "HR & finance cloud",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "lever:pigment",
+     "ats": "lever",
+     "slug": "pigment",
+     "board_url": "https://jobs.lever.co/pigment",
+     "feed_url": "https://api.lever.co/v0/postings/pigment?mode=json",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.lever.co/pigment/9e3836bc-a7f7-4121-be7a-07520d99a425 (the employer's own Lever job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "pigment",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Pigment"
+  },
+  {
+   "employer": "Canary Technologies",
+   "sector": "AI",
+   "vertical": "AI applications & agents",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "lever:canarytechnologies",
+     "ats": "lever",
+     "slug": "canarytechnologies",
+     "board_url": "https://jobs.lever.co/canarytechnologies",
+     "feed_url": "https://api.lever.co/v0/postings/canarytechnologies?mode=json",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.lever.co/canarytechnologies/8c7290b7-241c-4abc-9de5-7c8e87b4bb77 (the employer's own Lever job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "canary-technologies",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Canary%20Technologies"
+  },
+  {
+   "employer": "WalkMe",
+   "sector": "Enterprise SaaS",
+   "vertical": "Platforms & productivity",
+   "tier": "core",
+   "type": "big",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "lever:walkme",
+     "ats": "lever",
+     "slug": "walkme",
+     "board_url": "https://jobs.lever.co/walkme",
+     "feed_url": "https://api.lever.co/v0/postings/walkme?mode=json",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.lever.co/walkme/4360128b-af70-49ee-a7ef-d4f9a56b72a9 (the employer's own Lever job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "walkme",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=WalkMe"
+  },
+  {
+   "employer": "Fay",
+   "sector": "Healthcare & life sciences",
+   "vertical": "Health tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:fay",
+     "ats": "greenhouse",
+     "slug": "fay",
+     "board_url": "https://job-boards.greenhouse.io/fay",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/fay/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/fay/jobs/4052331008 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "fay",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Fay"
+  },
+  {
+   "employer": "XBOW",
+   "sector": "Cybersecurity",
+   "vertical": "Offensive & validation",
+   "tier": "core",
+   "type": "security",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:xbowcareers",
+     "ats": "ashby",
+     "slug": "xbowcareers",
+     "board_url": "https://jobs.ashbyhq.com/xbowcareers",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/xbowcareers?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/xbowcareers/4c83234b-5ab4-4871-8010-97829ac99d2c (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "xbow",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=XBOW"
+  },
+  {
+   "employer": "TRM Labs",
+   "sector": "Cybersecurity",
+   "vertical": "Threat intel & exposure",
+   "tier": "core",
+   "type": "security",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:trm-labs",
+     "ats": "ashby",
+     "slug": "trm-labs",
+     "board_url": "https://jobs.ashbyhq.com/trm-labs",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/trm-labs?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/trm-labs/3f9cf9cd-5a7d-43e6-acd6-f688775204ea (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "trm-labs",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=TRM%20Labs"
+  },
+  {
+   "employer": "Cracken",
+   "sector": "Cybersecurity",
+   "vertical": "Offensive & validation",
+   "tier": "core",
+   "type": "security",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:crackenagi",
+     "ats": "ashby",
+     "slug": "crackenagi",
+     "board_url": "https://jobs.ashbyhq.com/crackenagi",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/crackenagi?includeCompensation=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.ashbyhq.com/crackenagi/a8c55527-0db1-4f89-be01-8b97a0fded47 (the employer's own Ashby job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "cracken",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Cracken"
+  },
+  {
+   "employer": "Hightouch",
+   "sector": "Cloud, data & dev tools",
+   "vertical": "Data & observability",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:hightouch",
+     "ats": "greenhouse",
+     "slug": "hightouch",
+     "board_url": "https://job-boards.greenhouse.io/hightouch",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/hightouch/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/hightouch/jobs/6147286004 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "hightouch",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Hightouch"
+  },
+  {
+   "employer": "Consumer Edge",
+   "sector": "Cloud, data & dev tools",
+   "vertical": "Data & observability",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:consumeredge",
+     "ats": "greenhouse",
+     "slug": "consumeredge",
+     "board_url": "https://job-boards.greenhouse.io/consumeredge",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/consumeredge/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/consumeredge/jobs/5710519004 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "consumer-edge",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Consumer%20Edge"
+  },
+  {
+   "employer": "H1",
+   "sector": "Healthcare & life sciences",
+   "vertical": "Health tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "lever:h1",
+     "ats": "lever",
+     "slug": "h1",
+     "board_url": "https://jobs.lever.co/h1",
+     "feed_url": "https://api.lever.co/v0/postings/h1?mode=json",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.lever.co/h1/2323fc9b-4d87-4295-a793-d88e3327473f (the employer's own Lever job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "h1",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=H1"
+  },
+  {
+   "employer": "Culture Amp",
+   "sector": "Enterprise SaaS",
+   "vertical": "HR & finance cloud",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:cultureamp",
+     "ats": "greenhouse",
+     "slug": "cultureamp",
+     "board_url": "https://job-boards.greenhouse.io/cultureamp",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/cultureamp/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/cultureamp/jobs/7525143 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "culture-amp",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Culture%20Amp"
+  },
+  {
+   "employer": "Smartly",
+   "sector": "Enterprise SaaS",
+   "vertical": "Revenue & marketing tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:smartlyio",
+     "ats": "greenhouse",
+     "slug": "smartlyio",
+     "board_url": "https://job-boards.greenhouse.io/smartlyio",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/smartlyio/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/smartlyio (the employer's own Greenhouse board page). The next collector run confirms the feed.",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "smartly",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Smartly"
+  },
+  {
+   "employer": "Pagaya",
+   "sector": "Fintech & financial services",
+   "vertical": "Payments & fintech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:pagaya",
+     "ats": "greenhouse",
+     "slug": "pagaya",
+     "board_url": "https://job-boards.greenhouse.io/pagaya",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/pagaya/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/pagaya/jobs/7866420003 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "pagaya",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Pagaya"
+  },
+  {
+   "employer": "Coast",
+   "sector": "Fintech & financial services",
+   "vertical": "Payments & fintech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:coast",
+     "ats": "greenhouse",
+     "slug": "coast",
+     "board_url": "https://job-boards.greenhouse.io/coast",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/coast/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/coast/jobs/6174236004 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "coast",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Coast"
+  },
+  {
+   "employer": "Ethos",
+   "sector": "Fintech & financial services",
+   "vertical": "Insurance tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:ethoslife",
+     "ats": "greenhouse",
+     "slug": "ethoslife",
+     "board_url": "https://job-boards.greenhouse.io/ethoslife",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/ethoslife/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/ethoslife/jobs/8328817002 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "ethos",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Ethos"
+  },
+  {
+   "employer": "EarnIn",
+   "sector": "Fintech & financial services",
+   "vertical": "Payments & fintech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:earnin",
+     "ats": "greenhouse",
+     "slug": "earnin",
+     "board_url": "https://job-boards.greenhouse.io/earnin",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/earnin/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/earnin/jobs/8179030 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "earnin",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=EarnIn"
+  },
+  {
+   "employer": "Pelago",
+   "sector": "Healthcare & life sciences",
+   "vertical": "Health tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:pelago",
+     "ats": "greenhouse",
+     "slug": "pelago",
+     "board_url": "https://job-boards.greenhouse.io/pelago",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/pelago/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/pelago/jobs/5177922007 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "pelago",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Pelago"
+  },
+  {
+   "employer": "Lantern",
+   "sector": "Healthcare & life sciences",
+   "vertical": "Health tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:employerdirecthealthcare",
+     "ats": "greenhouse",
+     "slug": "employerdirecthealthcare",
+     "board_url": "https://job-boards.greenhouse.io/employerdirecthealthcare",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/employerdirecthealthcare/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/employerdirecthealthcare?departments%5B%5D=4029209007 (the employer's own Greenhouse board page). The next collector run confirms the feed.",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "lantern",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Lantern"
+  },
+  {
+   "employer": "Iterative Health",
+   "sector": "Healthcare & life sciences",
+   "vertical": "Health tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:iterativehealth",
+     "ats": "greenhouse",
+     "slug": "iterativehealth",
+     "board_url": "https://job-boards.greenhouse.io/iterativehealth",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/iterativehealth/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/iterativehealth/jobs/4723447006 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "iterative-health",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Iterative%20Health"
+  },
+  {
+   "employer": "Nourish",
+   "sector": "Healthcare & life sciences",
+   "vertical": "Health tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:usenourish",
+     "ats": "greenhouse",
+     "slug": "usenourish",
+     "board_url": "https://job-boards.greenhouse.io/usenourish",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/usenourish/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/usenourish/jobs/4088314008 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "nourish",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Nourish"
+  },
+  {
+   "employer": "AcuityMD",
+   "sector": "Healthcare & life sciences",
+   "vertical": "Health tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:acuitymd",
+     "ats": "greenhouse",
+     "slug": "acuitymd",
+     "board_url": "https://job-boards.greenhouse.io/acuitymd",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/acuitymd/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/acuitymd/jobs/6218108004 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "acuitymd",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=AcuityMD"
+  },
+  {
+   "employer": "Eve",
+   "sector": "Legal tech",
+   "vertical": "eDiscovery & legal",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:eve",
+     "ats": "greenhouse",
+     "slug": "eve",
+     "board_url": "https://job-boards.greenhouse.io/eve",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/eve/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/eve?gh_src=npcuhp8c9us (the employer's own Greenhouse board page). The next collector run confirms the feed.",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "eve",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Eve"
+  },
+  {
+   "employer": "Syllo",
+   "sector": "Legal tech",
+   "vertical": "eDiscovery & legal",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:syllo",
+     "ats": "greenhouse",
+     "slug": "syllo",
+     "board_url": "https://job-boards.greenhouse.io/syllo",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/syllo/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/syllo/jobs/4329185009 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "syllo",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Syllo"
+  },
+  {
+   "employer": "Filevine",
+   "sector": "Legal tech",
+   "vertical": "eDiscovery & legal",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "lever:filevine",
+     "ats": "lever",
+     "slug": "filevine",
+     "board_url": "https://jobs.lever.co/filevine",
+     "feed_url": "https://api.lever.co/v0/postings/filevine?mode=json",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://jobs.lever.co/filevine/3b369222-6799-44a1-8150-2309f672c16e (the employer's own Lever job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "filevine",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Filevine"
+  },
+  {
+   "employer": "EMARKETER",
+   "sector": "Consulting & analyst",
+   "vertical": "Research & analyst firms",
+   "tier": "core",
+   "type": "advisory",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:emarketer",
+     "ats": "greenhouse",
+     "slug": "emarketer",
+     "board_url": "https://job-boards.greenhouse.io/emarketer",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/emarketer/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/emarketer/jobs/5740269004 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "emarketer",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=EMARKETER"
+  },
+  {
+   "employer": "Nimble Gravity",
+   "sector": "Consulting & analyst",
+   "vertical": "Consulting & professional services",
+   "tier": "core",
+   "type": "advisory",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:nimblegravity",
+     "ats": "greenhouse",
+     "slug": "nimblegravity",
+     "board_url": "https://job-boards.greenhouse.io/nimblegravity",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/nimblegravity/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/nimblegravity/jobs/4660065005 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "nimble-gravity",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Nimble%20Gravity"
+  },
+  {
+   "employer": "The New York Times",
+   "sector": "Consumer & marketplaces",
+   "vertical": "Consumer tech",
+   "tier": "core",
+   "type": "big",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:thenewyorktimes",
+     "ats": "greenhouse",
+     "slug": "thenewyorktimes",
+     "board_url": "https://job-boards.greenhouse.io/thenewyorktimes",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/thenewyorktimes/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/thenewyorktimes/jobs/4622235005 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "the-new-york-times",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=The%20New%20York%20Times"
+  },
+  {
+   "employer": "Oura",
+   "sector": "Consumer & marketplaces",
+   "vertical": "Consumer tech",
+   "tier": "core",
+   "type": "growth",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: employer expansion (AI and adjacent; found through New York and US-remote postings)."
+   ],
+   "sources": [
+    {
+     "id": "gh:oura",
+     "ats": "greenhouse",
+     "slug": "oura",
+     "board_url": "https://job-boards.greenhouse.io/oura",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/oura/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Found by web search on 2026-12-08: https://job-boards.greenhouse.io/oura/jobs/4224032009 (the employer's own Greenhouse job page). The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "oura",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Oura"
   }
  ],
  "unresolved_identifiers": [

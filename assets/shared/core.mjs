@@ -591,6 +591,15 @@ export function abroadFirst(locations = []) {
   if (!locations.length || classifyWorkplace({ locations: [locations[0]] }).us !== false) return false;
   return !locations.slice(1).some(l => !BARE_US.test(l) && classifyWorkplace({ locations: [l] }).us === true);
 }
+// The title names a place abroad ("Strategic Account Director - São Paulo", "Partner Manager (EMEA)") and no listed
+// location mentions the US at all (only "Remote", "Worldwide", places abroad, or nothing): a non-US role, whatever country the
+// ATS defaults to. A title that also names a US place ("LATAM (Miami)") stays US.
+export function foreignTitle(title = '', locations = []) {
+  const segs = String(title).split(/\s[-–—|]\s|[(),/]|:\s/).slice(1).join(' | ').replace(/\bnew mexico\b/gi, ' ');
+  if (!segs.trim() || !FOREIGN_RE.test(segs) || US_MARK.test(segs) || classifyWorkplace({ locations: [segs] }).us === true) return false;
+  // any US mention among the locations ("US Remote", "USA (Remote)", "United States", a US city) keeps it a US role
+  return !splitLocs(locations).some(l => US_MARK.test(l) || classifyWorkplace({ locations: [l] }).us === true);
+}
 export function foreignOnly(locations = [], text = '', usdSalary = null) {
   if (!locations.length || usdSalary) return false;
   if (!abroadFirst(locations)) return false;
@@ -630,7 +639,7 @@ export function enrichJob(raw) {
   const text = raw.desc_text || '';
   const loc0 = classifyWorkplace(raw);
   const sal = chooseSalary(parseSalaries(text), raw.salary_struct || null);
-  const loc = foreignOnly(raw.locations, text, sal && sal.min != null ? sal : null) ? { ...loc0, us: false, remote_us: false } : loc0;
+  const loc = foreignOnly(raw.locations, text, sal && sal.min != null ? sal : null) || foreignTitle(raw.title, raw.locations) ? { ...loc0, us: false, remote_us: false } : loc0;
   const fn = classifyFunctions(raw.title, text);
   const kw = jobSkills(raw.employer, raw.title + '\n' + text);
   const relevant = fn.functions.some(f => !FUNCTIONS[f].broad) || fn.eng_review;
