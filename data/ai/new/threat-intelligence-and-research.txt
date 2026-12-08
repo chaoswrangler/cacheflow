@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 4 open roles first found 24 hours before 2026-12-07 22:45 (UTC). Updated after each collection, about 4 times a day.
+# 4 open roles first found 24 hours before 2026-12-08 00:06 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Platform Security Engineering — Robotics Security Researcher | Anthropic | San Francisco, CA; Seattle, WA; US +1 more | onsite | base $320,000–$405,000 | category: Threat intelligence & research, Security engineering & architecture | level: Mid | first published 2026-12-07 | found 2026-12-07 | req REQ-26-2180-01 | skills: Malware analysis & reverse engineering, Vulnerability research, Threat modeling, Security research, Scripting (Python / PowerShell), Security architecture, AppSec / DevSecOps, Supply chain & SBOM | https://job-boards.greenhouse.io/anthropic/jobs/5502405008
