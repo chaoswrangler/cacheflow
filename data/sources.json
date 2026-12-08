@@ -14398,7 +14398,8 @@
    "careers_url": "https://careers.cybersecuritymarketingsociety.com/",
    "careers_url_verified": true,
    "notes": [
-    "Added 2026-12-08 at the user's request: cross-employer board for cybersecurity marketing roles (employers include DataDome, SentinelOne, VulnCheck). Runs on Niceboard, which builds its job list in the browser; no public feed was found, so it is a link for now."
+    "Added 2026-12-08 at the user's request: cross-employer board for cybersecurity marketing roles (employers include DataDome, SentinelOne, VulnCheck). Runs on Niceboard, which builds its job list in the browser; no public feed was found, so it is a link for now. Its featured employers (DataDome, SentinelOne, VulnCheck) are collected directly from their own job boards.",
+    "2026-12-08: Niceboard's jobs API requires the board owner's private key, so the board itself can only be collected with the Society's permission."
    ],
    "sources": [
     {
@@ -14412,6 +14413,62 @@
    ],
    "id": "cybersecurity-marketing-society",
    "linkedin_jobs_url": "https://www.linkedin.com/company/cybersecurity-marketing-society/jobs/"
+  },
+  {
+   "employer": "DataDome",
+   "sector": "Cybersecurity",
+   "vertical": "Fraud & identity verification",
+   "tier": "core",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: featured employer on the Cybersecurity Marketing Society job board. Bot and fraud protection; US office in New York."
+   ],
+   "sources": [
+    {
+     "id": "gh:ddome",
+     "ats": "greenhouse",
+     "slug": "ddome",
+     "board_url": "https://job-boards.greenhouse.io/ddome",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/ddome/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-08 found a job on the employer's own Greenhouse board: https://job-boards.greenhouse.io/ddome/jobs/8408040002. The next collector run confirms the feed.",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "datadome",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=DataDome",
+   "type": "growth"
+  },
+  {
+   "employer": "VulnCheck",
+   "sector": "Cybersecurity",
+   "vertical": "Threat intel & exposure",
+   "tier": "core",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "Added 2026-12-08: featured employer on the Cybersecurity Marketing Society job board. Exploit and vulnerability intelligence."
+   ],
+   "sources": [
+    {
+     "id": "gh:vulncheck",
+     "ats": "greenhouse",
+     "slug": "vulncheck",
+     "board_url": "https://job-boards.greenhouse.io/vulncheck",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/vulncheck/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-08 found a job on the employer's own Greenhouse board: https://job-boards.greenhouse.io/vulncheck/jobs/4332408009. The next collector run confirms the feed.",
+      "date": "2026-12-08"
+     }
+    }
+   ],
+   "id": "vulncheck",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=VulnCheck",
+   "type": "growth"
   }
  ],
  "unresolved_identifiers": [

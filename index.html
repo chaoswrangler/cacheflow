@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Antonio:wght@400;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css?v=20261122m">
-<link rel="stylesheet" href="assets/lcars.css?v=20261122m">
+<link rel="stylesheet" href="assets/lcars.css?v=20261208d">
 </head>
 <body class="intro">
 <div class="bootov" id="bootov" role="status" aria-label="Hunt systems coming online">
@@ -70,10 +70,11 @@
     <nav class="nav" id="nav" aria-label="Sections">
       <button data-view="profile"><span>01</span>Profile</button>
       <button data-view="matches"><span>02</span>Matches</button>
-      <button data-view="sources"><span>03</span>Sources</button>
-      <button data-view="discover"><span>04</span>Discover</button>
-      <button data-view="about"><span>05</span>About</button>
-      <button data-view="setup"><span>06</span>Setup</button>
+      <button data-view="trends"><span>03</span>Trends</button>
+      <button data-view="sources"><span>04</span>Sources</button>
+      <button data-view="discover"><span>05</span>Discover</button>
+      <button data-view="about"><span>06</span>About</button>
+      <button data-view="setup"><span>07</span>Setup</button>
     </nav>
     <div class="lc-fill" aria-hidden="true"><svg viewBox="0 0 200 600" preserveAspectRatio="none"><g fill="none" stroke="#2B4F9E" stroke-width="1.2"><path d="M40 0V600M150 0V140L120 200V600M170 0V600"/><path class="pulse-slow" pathLength="1" stroke="#5FD0FF" d="M150 0V140L120 200V600"/></g></svg><span id="railStats"></span></div>
     <div class="lc-elbow lc-bot-elbow" aria-hidden="true"><b>BUILD 2.0</b></div>
@@ -388,9 +389,16 @@
     </div>
   </section>
 
+  <!-- ===================== TRENDS ===================== -->
+  <section class="view" id="view-trends">
+    <div class="sec-head"><div class="sec-idx"><i>03</i>Trends</div><h2>Market Pulse</h2><span class="rule"></span>
+      <div class="sub">Hiring trends from Cache Flow’s archive of every US role it collects: where hiring is rising or cooling, how fast AI is showing up in roles, pay and skills. Rebuilt on every collection.</div></div>
+    <div id="trendsBody"><p class="hint">Loading trends…</p></div>
+  </section>
+
   <!-- ===================== SOURCES ===================== -->
   <section class="view" id="view-sources">
-    <div class="sec-head"><div class="sec-idx"><i>03</i>Sources</div><h2>Source Directory</h2><span class="rule"></span>
+    <div class="sec-head"><div class="sec-idx"><i>04</i>Sources</div><h2>Source Directory</h2><span class="rule"></span>
       <div class="sub">Every employer and feed, with how it was verified and the last collection result. A 403 means the request was refused, not that the employer has no jobs.</div></div>
     <div class="tiles" id="covTiles"></div>
     <div class="panel" style="padding:14px 18px;margin-bottom:12px">
@@ -415,7 +423,7 @@
 
   <!-- ===================== DISCOVER ===================== -->
   <section class="view" id="view-discover">
-    <div class="sec-head"><div class="sec-idx"><i>04</i>Discover</div><h2>Discovery</h2><span class="rule"></span>
+    <div class="sec-head"><div class="sec-idx"><i>05</i>Discover</div><h2>Discovery</h2><span class="rule"></span>
       <div class="sub">Search links built from your criteria, plus cross-employer boards and employer-universe directories. Aggregators cover the gaps; the official posting remains the evidence.</div></div>
     <div class="panel" id="aiAlerts" style="margin-bottom:18px"><h3>AI job alerts <small>your own assistant, on your own schedule</small></h3>
       <p class="ai-lead">Have Claude, ChatGPT, Gemini or another AI assistant check Cache Flow for new roles every day and send you the ones that fit. Cache Flow publishes the roles it found in the last 24 hours as plain-text lists, including roles from Workday, Microsoft, Google and other career sites that assistants can't read themselves. Your filters and résumé stay in your own assistant.</p>
@@ -440,7 +448,7 @@
     <div class="about-card">
       <div class="about-wolf" aria-hidden="true"><svg viewBox="0 0 500 520" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="miter" stroke-linecap="round"><path d="M250 150 L200 140 L118 18 L98 172 L38 160 L74 214 L12 242 L70 272 L24 326 L92 322 L64 392 L142 372 L150 436 L206 448 L250 505 L294 448 L350 436 L358 372 L436 392 L408 322 L476 326 L430 272 L488 242 L426 214 L462 160 L402 172 L382 18 L300 140 L250 150 Z"/><path d="M130 62 L172 150"/><path d="M370 62 L328 150"/><path d="M200 140 L214 248"/><path d="M300 140 L286 248"/><path d="M250 150 L250 226"/><path d="M250 150 L250 226"/><path d="M104 212 L214 248 L250 226"/><path d="M396 212 L286 248 L250 226"/><path d="M98 172 L140 238"/><path d="M402 172 L360 238"/><path d="M70 272 L168 272"/><path d="M430 272 L332 272"/><path d="M92 322 L220 334"/><path d="M408 322 L280 334"/><path d="M142 372 L222 402"/><path d="M358 372 L278 402"/><path d="M214 248 L222 402"/><path d="M286 248 L278 402"/><path d="M222 402 L206 448"/><path d="M278 402 L294 448"/><path d="M140 240 L214 262 L170 272 Z" fill="currentColor"/><path d="M360 240 L286 262 L330 272 Z" fill="currentColor"/><path d="M226 392 L274 392 L250 420 Z" fill="currentColor"/><path d="M214 418 L224 456 L232 424 Z" fill="currentColor"/><path d="M286 418 L276 456 L268 424 Z" fill="currentColor"/></svg></div>
       <div class="about-txt">
-        <div class="sec-idx"><i>05</i>About the developer</div>
+        <div class="sec-idx"><i>06</i>About the developer</div>
         <h2 class="about-name">Raae Wolfram</h2>
         <div class="about-say">Raae is pronounced “Ray”</div>
         <p class="about-lead">Security strategy, go-to-market, and AI leader. I connect what technology can do with what a business needs.</p>
@@ -457,7 +465,7 @@
 
   <!-- ===================== SETUP ===================== -->
   <section class="view" id="view-setup">
-    <div class="sec-head"><div class="sec-idx"><i>06</i>Setup</div><h2>Setup &amp; Method</h2><span class="rule"></span></div>
+    <div class="sec-head"><div class="sec-idx"><i>07</i>Setup</div><h2>Setup &amp; Method</h2><span class="rule"></span></div>
     <div class="grid g2">
       <div class="panel md" id="setupLeft"></div>
       <div class="panel md mag" id="setupRight"></div>
@@ -483,7 +491,7 @@
   setTimeout(function () { show('the app did not finish loading within 20 seconds (a file may be missing or out of date)'); }, 20000);
 })();
 </script>
-<script type="module" src="assets/app.js?v=20261208c"></script>
+<script type="module" src="assets/app.js?v=20261208d"></script>
 <div id="tagPop" class="tagpop" role="tooltip" hidden></div>
 </body>
 </html>

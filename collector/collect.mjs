@@ -17,6 +17,7 @@ import { Http } from './lib/http.mjs';
 import { ADAPTERS, AGGREGATORS, atsLinks } from './lib/adapters-server.mjs';
 import { enrichJob, weekWindow, relativePosted, norm, classifyFunctions, roleBlurb } from '../assets/shared/core.mjs';
 import { archiveRun } from './archive.mjs';
+import { writeTrends } from './trends.mjs';
 import { seedProbe } from './lib/seeds.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -322,6 +323,9 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
   // market archive: one row per posting when first seen, one when it closes (data/archive/, append-only)
   try { const a = await archiveRun({ dataDir, jobs: merged, nowIso, registry, sources: allStatus, prevById: new Map(prevJobs.jobs.map(j => [j.uid, j])) }); log(`archive: ${a.added} new, ${a.closed} closed, ${a.changes} changes${a.backfilled ? `, backfilled ${a.backfilled}` : ''}${a.rolled ? `, compressed ${a.rolled}` : ''}; weekly rollup ${a.weeks} week(s)`); }
   catch (err) { log(`archive failed (collection still saved): ${err?.message || err}`); }
+  // market trends for the Trends page (data/trends.json); a failure here never blocks saving the collection
+  try { const t = await writeTrends({ dataDir, nowIso, openJobs: merged, registry }); log(`trends: ${t.weeks} full week(s) from ${t.postings} archived postings`); }
+  catch (err) { log(`trends failed (collection still saved): ${err?.message || err}`); }
   for (const j of merged) delete j._blurb;
   await writeJobs(dataDir, jobsOut); // data/jobs.json (metadata + shard list) and data/jobs/jobs-<n>.json
   // new-roles files for AI assistants (data/ai/); a failure here never blocks saving the collection

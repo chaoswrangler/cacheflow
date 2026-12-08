@@ -6,6 +6,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { homeFit, parseSalaries, chooseSalary, salaryTier, classifyLocation, classifyFunctions, weekWindow, relativePosted, htmlToText, extractSkills } from '../../assets/shared/core.mjs';
 import { run } from '../collect.mjs';
+import { buildTrends, isAiTitle, isAiAny } from '../trends.mjs';
 import { runDigest } from '../digest.mjs';
 import { extractResume } from '../../assets/shared/resume.mjs';
 
@@ -1236,5 +1237,26 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   t('abroad title: any US mention in the locations keeps it US', () => { assert.ok(!foreignTitle('Enterprise Account Executive, LATAM', ['United States'])); assert.ok(!foreignTitle('Solutions Engineer, Canada and Latin America', ['US Remote'])); assert.ok(!foreignTitle('Backend Engineer | Canada | Remote', ['Canada (Remote)', 'USA (Remote)'])); });
   t('abroad title: a US place in the title keeps it US; New Mexico is not Mexico', () => { assert.ok(!foreignTitle('Account Executive - LATAM (Miami)', ['Remote'])); assert.ok(!foreignTitle('Testing Psychologist - New Mexico', ['New Mexico'])); assert.ok(!foreignTitle('Sales Director - New York', ['Remote'])); });
   t('abroad title: titles with no place are untouched', () => assert.ok(!foreignTitle('Product Marketing Manager', ['Remote'])));
+}
+{
+  // Trends: synthetic archive. Nov 16 = backfill week, Nov 23 / Nov 30 full weeks, Dec 7 partial (now = Dec 8).
+  const P = (uid, src, seen, extra = {}) => ({ uid, source_id: src, employer: src.toUpperCase(), sector: 'Cybersecurity', title: 'Product Marketing Manager', categories: 'marketing', first_seen: seen, us: 'true', remote_us: 'false', ...extra });
+  const sources = [{ source_id: 'a', first_collected: '2026-11-19T10:00:00Z' }, { source_id: 'b', first_collected: '2026-11-19T10:00:00Z' }, { source_id: 'late', first_collected: '2026-12-01T10:00:00Z' }];
+  const postings = [
+    P('a0', 'a', '2026-11-19T10:00:00Z'), P('b0', 'b', '2026-11-19T10:00:00Z'),
+    P('a1', 'a', '2026-11-24T10:00:00Z'), P('a2', 'a', '2026-11-25T10:00:00Z', { title: 'AI Product Marketing Lead' }),
+    P('a3', 'a', '2026-12-01T10:00:00Z'), P('a3', 'a', '2026-12-02T10:00:00Z'), P('b1', 'b', '2026-12-01T10:00:00Z', { us: 'false' }),
+    P('b2', 'b', '2026-12-02T10:00:00Z', { duplicate_of: 'a3' }), P('l1', 'late', '2026-12-02T10:00:00Z'), P('l2', 'late', '2026-12-03T10:00:00Z'),
+    P('a4', 'a', '2026-12-08T10:00:00Z')];
+  const tr = buildTrends({ postings, closed: [], sources, openJobs: [], nowIso: '2026-12-08T15:00:00Z' });
+  const wk = Object.fromEntries(tr.weekly.map(w => [w.week, w]));
+  t('trends: the backfill week is left out of the series', () => assert.ok(!wk['2026-11-16']));
+  t('trends: the current week is marked partial', () => { assert.equal(wk['2026-12-07'].partial, true); assert.equal(wk['2026-11-30'].partial, false); });
+  t('trends: a uid archived twice counts once', () => assert.equal(wk['2026-11-30'].new_roles, 1));
+  t('trends: non-US roles and duplicates are not counted', () => assert.equal(wk['2026-11-30'].new_incl_new_sources, 3));
+  t('trends: sources added after the panel start stay out of the trend line', () => { assert.equal(wk['2026-11-30'].new_roles, 1); assert.equal(wk['2026-11-30'].new_incl_new_sources, 3); });
+  t('trends: AI share counts AI titles', () => assert.equal(wk['2026-11-23'].ai_title_share, 50));
+  t('trends: AI title match is word-bounded', () => { assert.ok(isAiTitle({ title: 'Senior ML Engineer' })); assert.ok(!isAiTitle({ title: 'Email Marketing Manager' })); assert.ok(!isAiTitle({ title: 'Retail Sales' })); });
+  t('trends: the AI category counts as AI involvement', () => assert.ok(isAiAny({ title: 'Sales Engineer', categories: 'sales|ai' })));
 }
 console.log(`${pass} tests passed${process.exitCode ? ' (with failures)' : ''}`);

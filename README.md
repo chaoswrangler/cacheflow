@@ -84,6 +84,17 @@ Every collection adds to `data/archive/`, a compact record of every posting Cach
 
 Also written: `YYYY-MM-changes.csv` (pay, title, repost and reopen events for known postings), `weekly.csv` (rollup by week × sector × job category with new and closed counts, a same-store count, median stated base, OTE-only and remote shares, employers hiring) and `README.md` (column guide). The Sources page links to them. Files are append-only, which keeps git history small. Finished months are compressed to `.csv.gz` (open with any spreadsheet after unzipping, or DuckDB/pandas directly). The first run backfills from the roles already in `jobs.json`. Like the rest of `data/`, the archive is published with the site.
 
+## Trends (Market Pulse)
+
+The Trends tab reads `data/trends.json`, which `collector/trends.mjs` rebuilds from the market archive after every collection (or by hand: `node collector/trends.mjs data`). If the build fails, the collection is still saved and the previous `trends.json` stays in place.
+
+- **Takeaways first.** The page opens with plain-language cards (hiring direction, AI share, fastest-growing and cooling industries, top employers, best-paying category, skills, and how your own search categories are moving). A card only appears when its group had at least 50 new roles last week, so a tiny group cannot headline with a large percentage.
+- **Same sources every week.** Weekly counts use a fixed panel: the sources collected before the window's first full week. A board added later appears in "including new sources" but never in the trend line, so added coverage is not read as hiring growth.
+- **Clean weeks.** The archive's first week (a backfill of everything already open) is left out, the current week is shown as partial, and weeks with unusually few collection runs are flagged.
+- **Counted once.** A posting is counted by its unique id, US roles only, and roles marked as duplicates of another posting are skipped.
+- **AI.** "AI in the title" is a word-bounded title match. "Involves AI" also counts the AI job category, AI skills and AI terms in the summary. Both are keyword matches, not judgments of the role.
+- **Early data.** The hiring index and week-over-week changes need about 4 full weeks before they mean much; the page says so until then.
+
 ## Collection rules
 
 - **Workday has its own client.** One active request per Workday tenant, 8–12 s apart, sent with Node's built-in `https.request` (same honest user agent as every other request). Plain 429s honor `Retry-After` with bounded backoff.

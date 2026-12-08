@@ -103,6 +103,7 @@ const median = a => { const v = a.filter(x => Number.isFinite(x)).sort((x, y) =>
 // new_same_store counts only postings from sources already collected before that week began, so growth in
 // Cache Flow's coverage doesn't read as market growth.
 export function weeklyRollup(postings, closed, sources) {
+  { const seen = new Set(); postings = postings.filter(p => !seen.has(p.uid) && seen.add(p.uid)); } // older ledger months hold some repeated rows
   const firstCollected = new Map(sources.map(s => [s.source_id, s.first_collected]));
   const byUid = new Map(postings.map(p => [p.uid, p]));
   const groups = new Map();
@@ -149,7 +150,9 @@ export async function archiveRun({ dataDir, jobs, nowIso, registry, sources = []
   const isNew = j => fresh ? !!j.first_observed : j.first_observed === nowIso;
   const isClosed = j => j.status === 'closed' && (fresh ? !!j.closed_at : j.closed_at === nowIso);
   const byMonth = (list, key) => list.reduce((m, r) => { const k = month(r[key]); (m[k] ||= []).push(r); return m; }, {});
-  const added = jobs.filter(isNew).sort((a, b) => a.first_observed.localeCompare(b.first_observed) || a.uid.localeCompare(b.uid))
+  // one row per posting: a board can list the same posting once per location, all under one id
+  const seenUid = new Set();
+  const added = jobs.filter(isNew).filter(j => !seenUid.has(j.uid) && seenUid.add(j.uid)).sort((a, b) => a.first_observed.localeCompare(b.first_observed) || a.uid.localeCompare(b.uid))
     .map(j => postingRow(j, empBySource.get(j.source_id)));
   const closed = jobs.filter(isClosed).map(j => ({ uid: j.uid, closed_at: j.closed_at, first_seen: j.first_observed,
     days_open: j.first_observed ? Math.round((new Date(j.closed_at) - new Date(j.first_observed)) / 864e5 * 10) / 10 : null, employer: j.employer, title: j.title, basis: j.closed_basis || '' }));
