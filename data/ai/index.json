@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-08T20:52:08.322Z",
+ "generated_at": "2026-12-08T22:40:18.500Z",
  "window_hours": 24,
  "files": [
   {
    "category": "product",
    "label": "Product management (Product & program management)",
    "file": "data/ai/new/product-management.txt",
-   "roles": 145,
+   "roles": 142,
    "part": 1,
    "parts": 1
   },
@@ -14,7 +14,7 @@
    "category": "tpm",
    "label": "Program & project management (Product & program management)",
    "file": "data/ai/new/program-and-project-management.txt",
-   "roles": 126,
+   "roles": 133,
    "part": 1,
    "parts": 1
   },
@@ -22,7 +22,7 @@
    "category": "pmm",
    "label": "Product marketing (Marketing & GTM)",
    "file": "data/ai/new/product-marketing.txt",
-   "roles": 41,
+   "roles": 45,
    "part": 1,
    "parts": 1
   },
@@ -30,7 +30,7 @@
    "category": "marketing",
    "label": "Brand, content & communications (Marketing & GTM)",
    "file": "data/ai/new/brand-content-and-communications.txt",
-   "roles": 204,
+   "roles": 212,
    "part": 1,
    "parts": 1
   },
@@ -46,7 +46,7 @@
    "category": "gtm",
    "label": "GTM strategy & revenue operations (Marketing & GTM)",
    "file": "data/ai/new/gtm-strategy-and-revenue-operations.txt",
-   "roles": 73,
+   "roles": 75,
    "part": 1,
    "parts": 1
   },
@@ -54,7 +54,7 @@
    "category": "ci",
    "label": "Competitive & market intelligence (Marketing & GTM)",
    "file": "data/ai/new/competitive-and-market-intelligence.txt",
-   "roles": 6,
+   "roles": 5,
    "part": 1,
    "parts": 1
   },
@@ -62,7 +62,7 @@
    "category": "sales",
    "label": "Sales & account management (Sales & customer success)",
    "file": "data/ai/new/sales-and-account-management.txt",
-   "roles": 327,
+   "roles": 325,
    "part": 1,
    "parts": 2
   },
@@ -70,7 +70,7 @@
    "category": "sales",
    "label": "Sales & account management (Sales & customer success)",
    "file": "data/ai/new/sales-and-account-management-2.txt",
-   "roles": 125,
+   "roles": 133,
    "part": 2,
    "parts": 2
   },
@@ -78,7 +78,7 @@
    "category": "se",
    "label": "Sales & solutions engineering (Sales & customer success)",
    "file": "data/ai/new/sales-and-solutions-engineering.txt",
-   "roles": 211,
+   "roles": 219,
    "part": 1,
    "parts": 1
   },
@@ -86,7 +86,7 @@
    "category": "partner",
    "label": "Partnerships, alliances & channel (Sales & customer success)",
    "file": "data/ai/new/partnerships-alliances-and-channel.txt",
-   "roles": 145,
+   "roles": 156,
    "part": 1,
    "parts": 1
   },
@@ -94,7 +94,7 @@
    "category": "cs",
    "label": "Customer success (Sales & customer success)",
    "file": "data/ai/new/customer-success.txt",
-   "roles": 67,
+   "roles": 73,
    "part": 1,
    "parts": 1
   },
@@ -102,7 +102,7 @@
    "category": "enable",
    "label": "Sales enablement & training (Learning & enablement)",
    "file": "data/ai/new/sales-enablement-and-training.txt",
-   "roles": 53,
+   "roles": 54,
    "part": 1,
    "parts": 1
   },
@@ -110,7 +110,7 @@
    "category": "learning",
    "label": "Instructional design & learning content (Learning & enablement)",
    "file": "data/ai/new/instructional-design-and-learning-content.txt",
-   "roles": 7,
+   "roles": 9,
    "part": 1,
    "parts": 1
   },
@@ -118,7 +118,7 @@
    "category": "strategy",
    "label": "Strategy, business operations & chief of staff (Strategy & business operations)",
    "file": "data/ai/new/strategy-business-operations-and-chief-of-staff.txt",
-   "roles": 157,
+   "roles": 163,
    "part": 1,
    "parts": 1
   },
@@ -126,7 +126,7 @@
    "category": "consulting",
    "label": "Consulting & advisory (Consulting & advisory)",
    "file": "data/ai/new/consulting-and-advisory.txt",
-   "roles": 81,
+   "roles": 85,
    "part": 1,
    "parts": 1
   },
@@ -134,7 +134,7 @@
    "category": "threat",
    "label": "Threat intelligence & research (Security practitioners)",
    "file": "data/ai/new/threat-intelligence-and-research.txt",
-   "roles": 15,
+   "roles": 17,
    "part": 1,
    "parts": 1
   },
@@ -142,7 +142,7 @@
    "category": "secops",
    "label": "SOC, detection & incident response (Security practitioners)",
    "file": "data/ai/new/soc-detection-and-incident-response.txt",
-   "roles": 29,
+   "roles": 34,
    "part": 1,
    "parts": 1
   },
@@ -150,7 +150,7 @@
    "category": "seceng",
    "label": "Security engineering & architecture (Security practitioners)",
    "file": "data/ai/new/security-engineering-and-architecture.txt",
-   "roles": 67,
+   "roles": 66,
    "part": 1,
    "parts": 1
   },
@@ -166,7 +166,7 @@
    "category": "ai",
    "label": "AI strategy & solutions (AI, engineering & data)",
    "file": "data/ai/new/ai-strategy-and-solutions.txt",
-   "roles": 159,
+   "roles": 171,
    "part": 1,
    "parts": 1
   },
@@ -174,7 +174,7 @@
    "category": "mleng",
    "label": "ML engineering & research (AI, engineering & data)",
    "file": "data/ai/new/ml-engineering-and-research.txt",
-   "roles": 179,
+   "roles": 185,
    "part": 1,
    "parts": 1
   },
@@ -182,7 +182,7 @@
    "category": "eng",
    "label": "Software & infrastructure engineering (AI, engineering & data)",
    "file": "data/ai/new/software-and-infrastructure-engineering.txt",
-   "roles": 322,
+   "roles": 320,
    "part": 1,
    "parts": 2
   },
@@ -190,7 +190,7 @@
    "category": "eng",
    "label": "Software & infrastructure engineering (AI, engineering & data)",
    "file": "data/ai/new/software-and-infrastructure-engineering-2.txt",
-   "roles": 199,
+   "roles": 225,
    "part": 2,
    "parts": 2
   },
@@ -206,7 +206,7 @@
    "category": "design",
    "label": "Design & UX research (AI, engineering & data)",
    "file": "data/ai/new/design-and-ux-research.txt",
-   "roles": 58,
+   "roles": 64,
    "part": 1,
    "parts": 1
   },
@@ -214,7 +214,7 @@
    "category": "support",
    "label": "Customer support (Corporate functions)",
    "file": "data/ai/new/customer-support.txt",
-   "roles": 41,
+   "roles": 44,
    "part": 1,
    "parts": 1
   },
@@ -222,7 +222,7 @@
    "category": "finance",
    "label": "Finance & accounting (Corporate functions)",
    "file": "data/ai/new/finance-and-accounting.txt",
-   "roles": 162,
+   "roles": 160,
    "part": 1,
    "parts": 1
   },
@@ -230,7 +230,7 @@
    "category": "people",
    "label": "People, HR & recruiting (Corporate functions)",
    "file": "data/ai/new/people-hr-and-recruiting.txt",
-   "roles": 127,
+   "roles": 121,
    "part": 1,
    "parts": 1
   },
@@ -238,7 +238,7 @@
    "category": "legal",
    "label": "Legal, policy & government affairs (Corporate functions)",
    "file": "data/ai/new/legal-policy-and-government-affairs.txt",
-   "roles": 101,
+   "roles": 106,
    "part": 1,
    "parts": 1
   },
@@ -246,7 +246,7 @@
    "category": "other",
    "label": "Other roles (Corporate functions)",
    "file": "data/ai/new/other-roles.txt",
-   "roles": 373,
+   "roles": 372,
    "part": 1,
    "parts": 3
   },
@@ -254,7 +254,7 @@
    "category": "other",
    "label": "Other roles (Corporate functions)",
    "file": "data/ai/new/other-roles-2.txt",
-   "roles": 436,
+   "roles": 437,
    "part": 2,
    "parts": 3
   },
@@ -262,7 +262,7 @@
    "category": "other",
    "label": "Other roles (Corporate functions)",
    "file": "data/ai/new/other-roles-3.txt",
-   "roles": 187,
+   "roles": 183,
    "part": 3,
    "parts": 3
   }
