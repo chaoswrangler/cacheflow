@@ -92,16 +92,18 @@
    "careers_url": "https://abnormal.ai/careers/open-roles",
    "careers_url_verified": true,
    "notes": [
-    "2026-12-08: moved from Greenhouse to Ashby; board name pending confirmation."
+    "2026-12-08: board confirmed on Ashby (id-based board address) after the Greenhouse board was removed."
    ],
    "sources": [
     {
-     "id": "roster:abnormal-ai",
-     "ats": "unresolved",
-     "candidates": [],
+     "id": "ashby:abnormal",
+     "ats": "ashby",
+     "slug": "d3b69a6c-b52e-4555-84d1-6d35dc02cdee",
+     "board_url": "https://jobs.ashbyhq.com/d3b69a6c-b52e-4555-84d1-6d35dc02cdee",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/d3b69a6c-b52e-4555-84d1-6d35dc02cdee?includeCompensation=true",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "Abnormal moved off its Greenhouse board (abnormalsecurity answered 404 from about 2026-12-05). A job link sent by the user on 2026-12-08 (abnormal.ai/careers/jobs/09ebf898-…?ashby_jid=…) shows the jobs are now on Ashby, embedded in abnormal.ai/careers/open-roles. The Ashby board name is not visible in indexed pages, so none is guessed here. Not collected until a probe run (Actions → Collect jobs → args --probe) finds it and a person confirms it.",
+      "status": "verified_from_posting_url",
+      "method": "Abnormal moved from Greenhouse (abnormalsecurity answered 404 from about 2026-12-05) to Ashby, embedded on abnormal.ai. Its Ashby board is addressed by an id, not a name. Confirmed 2026-12-08 from the application link of an abnormal.ai posting, sent by the user: https://jobs.ashbyhq.com/d3b69a6c-b52e-4555-84d1-6d35dc02cdee/09ebf898-5ec4-4d22-9bff-1531b75ac481/application (Customer Success Manager, Enterprise (Florida)). The next collector run confirms the feed (404 = the API needs a different board name).",
       "date": "2026-12-08"
      }
     }
