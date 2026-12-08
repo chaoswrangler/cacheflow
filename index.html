@@ -292,6 +292,7 @@
         <input type="search" id="q" placeholder="Search roles…" aria-label="Search titles, employers and keywords" style="max-width:360px">
         <select id="msort" aria-label="Sort by"><option value="score">Sort: match score</option><option value="base">Sort: base pay (start)</option><option value="top">Sort: top of range</option><option value="posted">Sort: newest</option><option value="employer">Sort: employer</option><option value="loc">Sort: location fit</option></select>
         <select id="typeFilter" aria-label="Filter by company type"></select>
+        <input type="search" id="empPick" list="empList" placeholder="Any employer…" aria-label="Show one employer's roles, including ones outside your filters" title="Pick any employer Cache Flow tracks to see all of its open US roles, even ones outside your filters or with no matches" style="max-width:220px" autocomplete="off"><datalist id="empList"></datalist>
         <select id="applyFilter" aria-label="Filter by application type"></select>
         <select id="groupBy" aria-label="Group roles">
           <option value="">No grouping</option>
@@ -482,7 +483,7 @@
   setTimeout(function () { show('the app did not finish loading within 20 seconds (a file may be missing or out of date)'); }, 20000);
 })();
 </script>
-<script type="module" src="assets/app.js?v=20261208b"></script>
+<script type="module" src="assets/app.js?v=20261208c"></script>
 <div id="tagPop" class="tagpop" role="tooltip" hidden></div>
 </body>
 </html>

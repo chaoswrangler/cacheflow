@@ -139,6 +139,7 @@ async function boot() {
     for (const j of S.jobs) if (j.dup_of) { if (!gs.has(j.dup_of)) gs.set(j.dup_of, [j.dup_of]); gs.get(j.dup_of).push(j.uid); }
     for (const g of gs.values()) for (const u of g) S.dupGroup.set(u, g); }
   for (const e of S.registry.employers) S.empByName.set(e.employer, e);
+  fillEmpList();
   applyOwnerMode(); wireNav(); wireProfile(); wirePlaces(); renderProfile(); renderCriteria(); wireCritLayout(); renderHud();
   initWidgets({
     stOf, rerender: () => { S.showN = 200; renderMatches(); },
@@ -898,6 +899,24 @@ function renderMatches() {
     : ms.filter(m => stOf(m.j.uid) === stSel);
   if (!$('#showDups').checked) ms = ms.filter(m => !m.j.dup_of);
   if (searchExtra.length) ms = ms.concat(S.empOnly ? searchExtra.filter(m => m.j.employer === S.empOnly) : searchExtra);
+  // One employer picked from "Any employer…": its whole collected board, not just the roles that pass your filters.
+  // Roles outside your filters follow, marked "outside filters"; an employer with nothing open says so and why.
+  let empNote = '';
+  if (S.empOnly && !S.empFromFinds) {
+    const have = new Set(ms.map(m => m.j.uid)), tz = LOCAL_TZ;
+    const open = S.jobs.filter(j => j.employer === S.empOnly && j.status !== 'closed' && j.us !== false && !j.dup_of);
+    const extra = open.filter(j => !have.has(j.uid) && stOf(j.uid) !== 'no').map(j => C.evaluateJob(j, { crit: S.crit, emp: empOf(j), skillsOn: S.profile.skillsOn, custom: S.profile.custom, win: null, excl: null, tz, force: true }))
+      .filter(Boolean).map(m => ({ ...m, inFilters: false, viaFinds: true }));
+    ms = ms.concat(extra);
+    const e = S.empByName.get(S.empOnly), runs = (e?.sources || []).map(x => S.status?.sources?.find(r => r.id === x.id)).filter(Boolean);
+    const total = runs.reduce((a, r) => a + (r.jobs_total || 0), 0), stored = runs.reduce((a, r) => a + (r.jobs_stored || 0), 0);
+    const inside = open.length - extra.length, last = runs.map(r => r.last_success_at).filter(Boolean).sort().pop();
+    const boards = [...(e?.sources || []).map(x => x.board_url), e?.careers_url].filter(Boolean);
+    empNote = `<div class="finds-note"><b>${esc(S.empOnly)}: ${open.length.toLocaleString()} open US role${open.length === 1 ? '' : 's'} collected, ${Math.max(0, inside).toLocaleString()} within your filters.</b> ${extra.length ? 'The rest are listed after them, marked “outside filters” (usually the date window, category or pay rule). ' : ''}` +
+      (total ? `Its board lists ${total.toLocaleString()} role${total === 1 ? '' : 's'} in all; ${Math.max(0, total - stored).toLocaleString()} outside the US aren't stored. ` : '') +
+      ((e?.sources || []).every(x => x.ats === 'link_only') ? 'Cache Flow lists this one as a link: it has no feed the collector can read. ' : runs.length ? (last ? `Last good scan ${esc(new Date(last).toLocaleString())}. ` : 'Not collected yet. ') + (runs.some(r => r.result && r.result !== 'ok' && r.result !== 'empty') ? `Latest result: ${esc(runs.map(r => r.result).join(', '))} (see Sources). ` : '') : 'No job board is connected for this employer yet (see Sources). ') +
+      (boards.length ? `<a href="${esc(boards[0])}" target="_blank" rel="noopener">Open its job board</a>` : '') + '</div>';
+  }
   // "Show in list" from High-pay finds: that panel uses its own pay floor and company types, so some of its roles
   // can fall outside the list's own filters. Show them anyway, marked, and say which filter keeps them out.
   let findsNote = '';
@@ -951,9 +970,10 @@ function renderMatches() {
   const limit = S.showN || 200;
   ms.slice(0, limit).forEach((m, i) => { m._n = i + 1; });
   const th = (k, l, cls = '') => `<th class="${cls} ${key === k ? 'sorted' : ''}" data-sort="${k}">${l}${key === k ? (dir < 0 ? ' ▾' : ' ▴') : ''}</th>`;
-  $('#jobGroups').innerHTML = searchNote + findsNote + (ms.length ? `<div class="mt-wrap"><table class="mt"><thead><tr><th class="c-num">#</th><th class="c-save"></th>${th('role', 'Company / Role')}${th('base', 'Base pay', 'c-base')}${th('loc', 'Location', 'c-loc')}${th('posted', 'Posted', 'c-date')}${th('source', 'Source', 'c-src')}${th('score', 'Score', 'c-score')}<th class="c-act"></th></tr></thead><tbody>` +
+  $('#jobGroups').innerHTML = searchNote + findsNote + empNote + (ms.length ? `<div class="mt-wrap"><table class="mt"><thead><tr><th class="c-num">#</th><th class="c-save"></th>${th('role', 'Company / Role')}${th('base', 'Base pay', 'c-base')}${th('loc', 'Location', 'c-loc')}${th('posted', 'Posted', 'c-date')}${th('source', 'Source', 'c-src')}${th('score', 'Score', 'c-score')}<th class="c-act"></th></tr></thead><tbody>` +
       (S.groupBy ? groupedRows(ms.slice(0, limit)) : ms.slice(0, limit).map(jobRow).join('')) + `</tbody></table></div>` + (ms.length > limit ? `<div class="row" style="justify-content:center;margin-top:14px"><button class="btn sec sm" id="moreRows">Show ${Math.min(200, ms.length - limit)} more of ${ms.length - limit}</button></div>` : '')
     : STATUS[stSel] ? `<div class="empty-state"><b>NOTHING MARKED “${esc(STATUS[stSel].label.toUpperCase())}”</b>Use the ○ button at the left of any row, or the buttons in a row's details, to set Applied, To do or Not interested.</div>`
+    : S.empOnly && !S.empFromFinds ? `<div class="empty-state"><b>NO OPEN US ROLES FROM ${esc(S.empOnly.toUpperCase())}</b>Nothing open in the US was collected for this employer. The note above says why; its job board link checks it directly.</div>`
     : `<div class="empty-state"><b>NO MATCHES IN THIS WINDOW</b>${S.jobs.length} roles in the dataset, none pass every filter. Try widening the posting window, the salary rule or the location options.</div>`);
   S.lastMatches = ms;
   updatePayCount();
@@ -987,6 +1007,12 @@ function wireBadgeInfo() {
 }
 // Keep your place: phones often reload a background tab after you open a posting in a new tab. The view, search,
 // open rows and scroll position are kept for this tab and put back after the reload.
+function fillEmpList() {
+  const dl = $('#empList'); if (!dl) return;
+  const n = new Map(); for (const j of S.jobs) if (j.status !== 'closed' && j.us !== false && !j.dup_of) n.set(j.employer, (n.get(j.employer) || 0) + 1);
+  dl.innerHTML = [...S.empByName.keys()].sort((a, b) => a.localeCompare(b)).map(k => `<option value="${esc(k)}" label="${(n.get(k) || 0).toLocaleString()} open US roles"></option>`).join('');
+  if ($('#empPick') && S.empOnly && !S.empFromFinds) $('#empPick').value = S.empOnly;
+}
 function saveView() {
   try { sessionStorage.setItem('cf:view', JSON.stringify({ at: Date.now(), hash: location.hash, y: scrollY, q: $('#q')?.value || '', empOnly: S.empOnly || null, empFromFinds: !!S.empFromFinds,
     showN: S.showN || 200, tierSel: S.tierSel || 'all', open: [...S.open].slice(-20), searchInOnly: !!S.searchInOnly })); } catch { /* storage off */ }
@@ -1015,13 +1041,19 @@ function wireMatches() {
   $('#typeFilter').innerHTML = '<option value="">All company types</option>' + Object.entries(EMP_TYPE).map(([k, v]) => `<option value="${k}">${esc(v.label)}</option>`).join('');
   $('#typeFilter').value = store.get('typeFilter', '');
   $('#typeFilter').addEventListener('change', e => { store.set('typeFilter', e.target.value); S.showN = 200; renderMatches(); });
+  fillEmpList();
+  $('#empPick')?.addEventListener('input', e => {
+    const v = e.target.value.trim(), hit = [...S.empByName.keys()].find(n => n.toLowerCase() === v.toLowerCase());
+    if (hit) { S.empOnly = hit; S.empFromFinds = false; S.showN = 200; renderMatches(); }
+    else if (!v && S.empOnly && !S.empFromFinds) { S.empOnly = null; S.showN = 200; renderMatches(); }
+  });
   $('#applyFilter').innerHTML = '<option value="">Any application type</option>' + Object.entries(APPLY).map(([k, v]) => `<option value="${k}" title="${esc(v.hint)}">${esc(v.label)}</option>`).join('');
   $('#applyFilter').value = store.get('applyFilter', '');
   $('#applyFilter').addEventListener('change', e => { store.set('applyFilter', e.target.value); S.showN = 200; renderMatches(); });
   $('#msort').addEventListener('change', e => { const k = e.target.value; S.sort = { key: k, dir: ['employer'].includes(k) ? 1 : -1 }; store.set('sort', S.sort); renderMatches(); });
   $('#mSortBar')?.addEventListener('click', e => { const b = e.target.closest('[data-msort]'); if (!b) return; const k = b.dataset.msort, cur = S.sort || { key: 'score', dir: -1 };
     S.sort = { key: k, dir: cur.key === k ? -cur.dir : -1 }; store.set('sort', S.sort); renderMatches(); });
-  $('#tierChips').addEventListener('click', e => { if (e.target.closest('[data-clearemp]')) { S.empOnly = null; S.empFromFinds = false; S.showN = 200; renderMatches(); return; } const c = e.target.closest('[data-tier]'); if (!c) return; S.tierSel = c.dataset.tier; S.showN = 200; renderMatches(); });
+  $('#tierChips').addEventListener('click', e => { if (e.target.closest('[data-clearemp]')) { S.empOnly = null; S.empFromFinds = false; if ($('#empPick')) $('#empPick').value = ''; S.showN = 200; renderMatches(); return; } const c = e.target.closest('[data-tier]'); if (!c) return; S.tierSel = c.dataset.tier; S.showN = 200; renderMatches(); });
   $('#jobGroups').addEventListener('click', e => {
     const h = e.target.closest('th[data-sort]');
     if (h) { const k = h.dataset.sort; const cur = S.sort || { key: 'score', dir: -1 }; S.sort = { key: k, dir: cur.key === k ? -cur.dir : (['role', 'employer', 'source'].includes(k) ? 1 : -1) }; store.set('sort', S.sort); renderMatches(); return; }

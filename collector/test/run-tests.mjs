@@ -1224,8 +1224,8 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   const reg = JSON.parse(await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'data', 'sources.json'), 'utf8'));
   const added = reg.employers.filter(e => (e.notes || []).some(n => n.startsWith('Added 2026-12-08') || n.startsWith('2026-12-08: board confirmed')));
   t('registry: expansion present', () => assert.ok(added.length >= 70));
-  t('registry: every added board cites the job page it was found from', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.match(s.verification.method, /https:\/\/(job-boards(\.eu)?\.greenhouse\.io|jobs\.ashbyhq\.com|jobs\.lever\.co)\/[A-Za-z0-9.-]+/, e.employer); });
-  t('registry: board ids match the URL they cite', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.match(s.verification.method, new RegExp(`/${s.slug.replace(/\./g, '\\.')}(/|\\?|\\s|$)`), e.employer); });
+  t('registry: every added board cites the job page it was found from', () => { for (const e of added) for (const s of e.sources) if (!['unresolved', 'link_only'].includes(s.ats)) assert.match(s.verification.method, /https:\/\/(job-boards(\.eu)?\.greenhouse\.io|jobs\.ashbyhq\.com|jobs\.lever\.co)\/[A-Za-z0-9.-]+/, e.employer); });
+  t('registry: board ids match the URL they cite', () => { for (const e of added) for (const s of e.sources) if (!['unresolved', 'link_only'].includes(s.ats)) assert.match(s.verification.method, new RegExp(`/${s.slug.replace(/\./g, '\\.')}(/|\\?|\\s|$)`), e.employer); });
   t('registry: unconfirmed employers carry no guessed board name', () => { for (const e of added) for (const s of e.sources) if (s.ats === 'unresolved') { assert.deepEqual(s.candidates, []); assert.equal(s.verification.status, 'needs_confirmation'); } });
   t('registry: no duplicate employers or source ids', () => { const n = reg.employers.map(e => e.employer.toLowerCase()), ids = reg.employers.flatMap(e => e.sources.map(s => s.id)); assert.equal(new Set(n).size, n.length); assert.equal(new Set(ids).size, ids.length); });
 }

@@ -14388,6 +14388,30 @@
    ],
    "id": "oura",
    "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Oura"
+  },
+  {
+   "employer": "Cybersecurity Marketing Society job board",
+   "sector": "Cybersecurity",
+   "vertical": "Job boards",
+   "tier": "named",
+   "type": "aggregator",
+   "careers_url": "https://careers.cybersecuritymarketingsociety.com/",
+   "careers_url_verified": true,
+   "notes": [
+    "Added 2026-12-08 at the user's request: cross-employer board for cybersecurity marketing roles (employers include DataDome, SentinelOne, VulnCheck). Runs on Niceboard, which builds its job list in the browser; no public feed was found, so it is a link for now."
+   ],
+   "sources": [
+    {
+     "id": "link:cybersecurity-marketing-society",
+     "ats": "link_only",
+     "verification": {
+      "status": "link_only",
+      "method": "Niceboard job board (footer: Powered by Niceboard). The page fills its list by script and shows no RSS or API link, so the collector cannot read it yet. Open it from Sources."
+     }
+    }
+   ],
+   "id": "cybersecurity-marketing-society",
+   "linkedin_jobs_url": "https://www.linkedin.com/company/cybersecurity-marketing-society/jobs/"
   }
  ],
  "unresolved_identifiers": [
