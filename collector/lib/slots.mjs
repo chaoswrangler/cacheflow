@@ -11,3 +11,13 @@ export function lastSlot(now = new Date()) {
   const slotH = Math.max(...due);
   return { at: new Date(now.getTime() - (((hour - slotH) * 60 + +p.minute) * 60 + +p.second) * 1000), hour: slotH };
 }
+// The next slot strictly after `now` (searches hour by hour, so DST changes are handled by lastSlot).
+export function nextSlot(now = new Date()) {
+  const cur = lastSlot(now)?.at?.getTime() ?? -1;
+  const t = new Date(now); t.setUTCMinutes(0, 0, 0);
+  for (let i = 1; i <= 48; i++) {
+    const s = lastSlot(new Date(t.getTime() + i * 3600e3));
+    if (s && s.at.getTime() > cur && s.at > now) return s;
+  }
+  return null;
+}

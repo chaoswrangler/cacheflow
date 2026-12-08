@@ -26,6 +26,17 @@ After each collection the collector writes `data/ai/`:
 
 On the Discover page, **AI job alerts** builds a prompt from the viewer's filters for a recurring task in their own assistant (Claude, ChatGPT, Gemini and so on). The prompt points at `index.txt`, so it keeps working as file parts change. Filters and résumé stay with the viewer.
 
+### Collector relay (backstop for GitHub's scheduler)
+
+GitHub's cron scheduler sometimes goes quiet for hours, which silences both the collector and the watchdog. `.github/workflows/relay.yml` keeps one relay run alive at all times, using only GitHub:
+
+- It sleeps until 12 minutes after the next slot (naps are capped at 5.5 hours, inside GitHub's 6-hour job limit), then starts a collection if that slot hasn't been collected and none is running.
+- It then starts the next relay run and exits. A newer relay run cancels the older one, so there is only ever one (cancelled relay runs in the Actions list are expected).
+- It restarts itself after every collection, and a cron entry every 6 hours restarts it if the chain ever stops.
+- It uses the workflow's own token; there is no outside service and no extra secret. The sleeping runner costs nothing on a public repository.
+
+`collect.yml` also wakes twice an hour (:17 and :41); the gate skips whichever is a duplicate.
+
 ### Collector watchdog
 
 `.github/workflows/watchdog.yml` runs at :47 past each hour (6am–7pm ET). It checks that the latest slot (6am, 10am, 2pm, 6pm ET) was collected:

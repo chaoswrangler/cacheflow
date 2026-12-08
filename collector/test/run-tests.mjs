@@ -727,6 +727,20 @@ try {
   t('ai feed: one line per role, pipes in titles flattened', () => assert.equal(line({ ...base, title: 'A | B\nC', first_observed: '2026-11-22' }).split('\n').length, 1));
 }
 
+{ // relay: wakes after the next slot and starts a collection only when that slot was missed
+  const { nextSlot } = await import('../lib/slots.mjs');
+  const { wakeAt, needsCollect } = await import('../relay.mjs');
+  const at = s => new Date(s);
+  t('slots: next slot after 8:30 ET Monday is 10:00 ET', () => assert.equal(nextSlot(at('2026-11-23T13:30:00Z')).at.toISOString(), '2026-11-23T15:00:00.000Z'));
+  t('slots: next slot after 7pm ET is 6am ET next day', () => assert.equal(nextSlot(at('2026-11-24T00:00:00Z')).at.toISOString(), '2026-11-24T11:00:00.000Z'));
+  t('relay: wakes 12 min after the next slot when that is within 5.5h', () => assert.equal(wakeAt(at('2026-11-23T13:30:00Z')).toISOString(), '2026-11-23T15:12:00.000Z'));
+  t('relay: overnight naps are capped at 5.5h', () => assert.equal(wakeAt(at('2026-11-24T00:00:00Z')).toISOString(), '2026-11-24T05:30:00.000Z'));
+  t('relay: missed slot with nothing running → collect', () => assert.equal(needsCollect({ now: at('2026-11-23T13:28:00Z'), lastCollected: at('2026-11-23T00:00:38Z') }).go, true));
+  t('relay: slot collected → nothing', () => assert.equal(needsCollect({ now: at('2026-11-23T13:28:00Z'), lastCollected: at('2026-11-23T11:40:00Z') }).go, false));
+  t('relay: collection running → nothing', () => assert.equal(needsCollect({ now: at('2026-11-23T13:28:00Z'), lastCollected: null, runs: [{ status: 'in_progress', html_url: 'u' }] }).go, false));
+  t('relay: right after the slot → let the schedule try first', () => assert.equal(needsCollect({ now: at('2026-11-23T11:05:00Z'), lastCollected: null }).go, false));
+}
+
 { // watchdog: alert and catch-up only when a slot was missed or a run failed
   const { decide } = await import('../watchdog.mjs');
   const at = s => new Date(s);

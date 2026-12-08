@@ -16,3 +16,6 @@ else {
 }
 console.log(`gate: ${run ? 'collect' : 'skip'} - ${why}`);
 if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `run=${run}\n`);
+// say plainly on the run's summary page whether this wake-up collected, so a green 16-second run reads as "skipped"
+if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
+  `### ${run ? 'Collecting' : 'Skipped: no collection needed'}\n${why}.\n`);
