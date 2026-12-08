@@ -1,0 +1,36 @@
+name: Collector relay
+
+# GitHub-only backstop for the cron scheduler: one relay run is always alive, sleeping until shortly after the next
+# collection slot (6am, 10am, 2pm, 6pm ET), starting a collection if that slot was missed, then starting the next relay.
+# The cron entries below only restart the chain if it ever stops; a newer relay run replaces the older one.
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Collect jobs']
+    types: [completed]
+  schedule:
+    - cron: '29 */6 * * *'
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: collector-relay
+  cancel-in-progress: true
+
+jobs:
+  relay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0 (Node 24)
+        with:
+          sparse-checkout: collector
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0 (Node 24)
+        with:
+          node-version: '22'
+      - name: Wait for the next slot, collect if it was missed, hand off
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node collector/relay.mjs

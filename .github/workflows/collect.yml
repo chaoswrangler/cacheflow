@@ -3,8 +3,11 @@ name: Collect jobs
 on:
   schedule:
     # GitHub drops and delays cron runs, so wake hourly (6am-7pm ET in either DST state) and let
-    # collector/gate.mjs collect only when a slot is due: weekdays 6am, 10am, 2pm, 6pm ET; weekends 10am ET.
+    # collector/gate.mjs collect only when a slot is due: 6am, 10am, 2pm and 6pm ET, every day. A slot missed by one
+    # wake-up is collected by the next one; manual runs skip the gate and always collect.
     - cron: '17 10-23 * * *'
+    # a second wake-up each hour: if GitHub drops one, the other usually runs (the gate skips the duplicate)
+    - cron: '41 10-23 * * *'
   workflow_dispatch:
     inputs:
       args:
