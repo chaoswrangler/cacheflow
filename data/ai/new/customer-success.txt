@@ -1,5 +1,5 @@
 # Cache Flow: Customer success (Sales & customer success)
-# 73 open roles first found 24 hours before 2026-12-08 22:40 (UTC). Updated after each collection, about 4 times a day.
+# 73 open roles first found 24 hours before 2026-12-08 23:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Customer Success Manager, Enterprise (Florida) | Abnormal AI | Las Vegas - Nevada | onsite | pay not stated | category: Customer success | level: Mid | posted 2026-11-03 | found 2026-12-08 | skills: Dark web & cybercrime, Email security, SaaS / B2B, RevOps & CRM, Market research & segmentation, Lifecycle & growth marketing, Value engineering & ROI, Customer success & adoption | https://jobs.ashbyhq.com/Abnormal.ai/09ebf898-5ec4-4d22-9bff-1531b75ac481

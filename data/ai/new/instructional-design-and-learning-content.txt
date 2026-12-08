@@ -1,5 +1,5 @@
 # Cache Flow: Instructional design & learning content (Learning & enablement)
-# 9 open roles first found 24 hours before 2026-12-08 22:40 (UTC). Updated after each collection, about 4 times a day.
+# 9 open roles first found 24 hours before 2026-12-08 23:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Trainer, Altius-600 | Anduril | Atlanta, Georgia, United States; Atlanta, Georgia, United States | onsite | pay $93,000–$124,000 | category: Instructional design & learning content | level: Mid | first published 2026-12-08 | found 2026-12-08 | req 17934 | skills: Email security, Privacy, GRC & compliance, Security clearance, Customer success & adoption, Training & certification programs, Program management, AI / ML (general) | https://boards.greenhouse.io/andurilindustries/jobs/5315167007?gh_jid=5315167007

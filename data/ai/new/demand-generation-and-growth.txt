@@ -1,5 +1,5 @@
 # Cache Flow: Demand generation & growth (Marketing & GTM)
-# 111 open roles first found 24 hours before 2026-12-08 22:40 (UTC). Updated after each collection, about 4 times a day.
+# 111 open roles first found 24 hours before 2026-12-08 23:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Field Marketing Manager - Boston | 7AI | Boston, MA | hybrid | base $125,000–$150,000 | category: Brand, content & communications, Demand generation & growth | level: Mid | posted 2026-05-14 | found 2026-12-08 | skills: SIEM / SOAR, SOC operations, Threat intelligence, Threat hunting, Cybersecurity (general), AI security, SaaS / B2B, Pipeline & revenue | https://jobs.ashbyhq.com/sevenai/e6b61697-2bb6-4d0e-98cb-7843910b44c8

@@ -1,5 +1,5 @@
 # Cache Flow: Sales enablement & training (Learning & enablement)
-# 54 open roles first found 24 hours before 2026-12-08 22:40 (UTC). Updated after each collection, about 4 times a day.
+# 54 open roles first found 24 hours before 2026-12-08 23:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Channel Enablement Manager | Abnormal AI | Las Vegas - Nevada | onsite | pay not stated | category: Partnerships, alliances & channel, Sales enablement & training | level: Mid | posted 2026-11-06 | found 2026-12-08 | skills: Dark web & cybercrime, Insider risk, Cybersecurity (general), Email security, AI security, SaaS / B2B, Pipeline & revenue, Account management & expansion | https://jobs.ashbyhq.com/Abnormal.ai/87d7b6cc-5bfb-4b8b-be92-08dc29be0d06
