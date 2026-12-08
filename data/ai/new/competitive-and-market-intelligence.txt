@@ -1,5 +1,5 @@
 # Cache Flow: Competitive & market intelligence (Marketing & GTM)
-# 6 open roles first found 24 hours before 2026-12-08 19:06 (UTC). Updated after each collection, about 4 times a day.
+# 6 open roles first found 24 hours before 2026-12-08 20:52 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Sr Analyst, Data Governance and Automation | Adobe | Lehi, Utah, United States of America | onsite | pay $98,200–$190,200 | category: Competitive & market intelligence, GRC, risk & privacy | level: Senior | posted 2026-12-07 | found 2026-12-07 | req R173894 | skills: GRC & compliance, Audit, Renewals, Forecasting & deal desk, RevOps & CRM, Channel & partners, Alliances & co-sell, Business development & strategic partner | https://careers.adobe.com/us/en/job/R173894
