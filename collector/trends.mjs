@@ -54,7 +54,7 @@ export function buildTrends({ postings, closed, sources, openJobs = [], registry
   // weekly series (same-store), backfill week dropped, current week marked partial
   const weeks = new Map();
   const W = w => { if (!weeks.has(w)) weeks.set(w, { week: w, new_all: 0, new: 0, ai_title: 0, ai_any: 0, remote: 0, base_n: 0, mins: [], maxs: [], emps: new Set(), closed: 0, days: [] }); return weeks.get(w); };
-  const bySector = new Map(), byCat = new Map();
+  const bySector = new Map(), byCat = new Map(), byEmp = new Map();
   const bump = (map, key, w) => { if (!map.has(key)) map.set(key, new Map()); const m = map.get(key); m.set(w, (m.get(w) || 0) + 1); };
   for (const p of keep) {
     const w = weekOf(p.first_seen); if (!w || w === backfillWeek) continue;
@@ -65,7 +65,7 @@ export function buildTrends({ postings, closed, sources, openJobs = [], registry
     if (isAiAny(p)) x.ai_any++;
     if (p.remote_us === 'true') x.remote++;
     if (p.pay_kind === 'base' && p.base_min) { x.base_n++; x.mins.push(+p.base_min); x.maxs.push(+(p.base_max || p.base_min)); }
-    bump(bySector, p.sector || 'Unknown', w);
+    bump(bySector, p.sector || 'Unknown', w); bump(byEmp, p.employer, w);
     for (const c of (p.categories ? p.categories.split('|') : ['uncategorized'])) bump(byCat, c, w);
   }
   const byUid = new Map(keep.map(p => [p.uid, p]));
@@ -151,6 +151,23 @@ export function buildTrends({ postings, closed, sources, openJobs = [], registry
   // remote: share of new roles that are remote in the US, last full week against the weeks before
   const remote = last ? { last_week: last.remote_share, prior_avg: prior.length ? Math.round(avg(prior, s => s.remote_share || 0) * 10) / 10 : null } : null;
 
+  // employer scorecard: attributes of each big recent hirer (last 30 days, every source) plus open roles now
+  const openByEmp = new Map(); for (const j of openJobs) if (j.status !== 'closed' && j.us !== false && !j.dup_of) openByEmp.set(j.employer, (openByEmp.get(j.employer) || 0) + 1);
+  const empAgg = new Map();
+  for (const p of recent) { if (!empAgg.has(p.employer)) empAgg.set(p.employer, { n: 0, ai: 0, aiT: 0, remote: 0, mins: [], maxs: [], cats: new Map() }); const x = empAgg.get(p.employer);
+    x.n++; if (isAiAny(p)) x.ai++; if (isAiTitle(p)) x.aiT++; if (p.remote_us === 'true') x.remote++;
+    if (p.pay_kind === 'base' && p.base_min) { x.mins.push(+p.base_min); x.maxs.push(+(p.base_max || p.base_min)); }
+    for (const c of (p.categories ? p.categories.split('|') : [])) if (c !== 'other') x.cats.set(c, (x.cats.get(c) || 0) + 1); }
+  const empMoves = new Map(movers(byEmp, 'employer').map(r => [r.employer, r]));
+  const scorecard = [...empAgg.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, 40).map(([k, x]) => { const mv = empMoves.get(k);
+    return { employer: k, sector: sectorOf.get(k) || null, new_30d: x.n, open_now: openByEmp.get(k) || 0, ai_any_share: share(x.ai, x.n), ai_title_share: share(x.aiT, x.n), remote_share: share(x.remote, x.n),
+      roles_with_pay: x.mins.length, median_base_min: x.mins.length >= 5 ? median(x.mins) : null, median_base_max: x.mins.length >= 5 ? median(x.maxs) : null,
+      top_categories: [...x.cats.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([c, n]) => ({ category: c, n })),
+      last_week: mv?.last_week ?? null, prior_avg: mv?.prior_avg ?? null, change_pct: mv?.change_pct ?? null }; });
+  const employer_movers = [...empMoves.values()].filter(r => r.change_pct != null && (r.last_week >= 20 || r.prior_avg >= 20)).map(r => ({ employer: r.employer, sector: sectorOf.get(r.employer) || null, last_week: r.last_week, prior_avg: r.prior_avg, change_pct: r.change_pct }));
+  const empUp = [...employer_movers].sort((a, b) => b.last_week - b.prior_avg - (a.last_week - a.prior_avg)).slice(0, 8);
+  const empDown = [...employer_movers].sort((a, b) => a.last_week - a.prior_avg - (b.last_week - b.prior_avg)).filter(r => r.last_week < r.prior_avg).slice(0, 8);
+
   // open roles right now (the stock), from the current dataset
   const open = openJobs.filter(j => j.status !== 'closed' && j.us !== false && !j.dup_of);
   const stock = (key) => { const m = new Map(); for (const j of open) for (const k of key(j)) m.set(k, (m.get(k) || 0) + 1); return [...m.entries()].sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ key: k, open: n, share: share(n, open.length) })); };
@@ -171,7 +188,7 @@ export function buildTrends({ postings, closed, sources, openJobs = [], registry
       closed_verified: last.closed_verified, median_days_open: last.median_days_open } : null,
     weekly: series, hiring_index: index,
     sectors: movers(bySector, 'sector'), categories: movers(byCat, 'category'),
-    ai_by_sector, ai_by_category, ai_employers, ai_pay, pay_by_category: pay, skills, top_employers: employers, pace, concentration, remote,
+    ai_by_sector, ai_by_category, ai_employers, ai_pay, pay_by_category: pay, skills, top_employers: employers, pace, concentration, remote, employer_scorecard: scorecard, employers_up: empUp, employers_down: empDown,
     open_now: { total: open.length, ai_titled: openAi, ai_titled_share: share(openAi, open.length), by_sector: stock(empSector).slice(0, 20),
       by_category: stock(j => (j.functions && j.functions.length ? j.functions : ['uncategorized'])).slice(0, 25), remote_share: share(open.filter(j => j.remote_us).length, open.length) },
     coverage: { sources_collecting: sources.length, added_by_week: [...covByWeek.entries()].sort().slice(-(WEEKS + 2)).map(([week, added]) => ({ week, added })) },

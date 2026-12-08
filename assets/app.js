@@ -1,7 +1,7 @@
 import * as C from './shared/core.mjs?v=20261122m';
 import { CROSS, UNIVERSE } from './discovery.mjs?v=20261122m';
 import { extractResume, suggestFunctions } from './shared/resume.mjs?v=20261122m';
-import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=20261208f';
+import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=20261208g';
 
 /* ============================================================ state */
 const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || C.TZ;
@@ -137,9 +137,10 @@ async function renderTrends() {
   const src = (what) => `<p class="tp-src">Source: Cache Flow archive of US job postings${what ? `, ${what}` : ''}. Updated ${esc(built)}.</p>`;
 
   // Horizontal bars, labelled at the end; the first `hi` rows in the accent colour, the rest muted.
-  const bars = (rows, { label, value, fmt = v => num(v), note, hi = 1, max } = {}) => {
+  const empBtn = name => `<button type="button" class="tp-emp" data-emp="${esc(name)}" title="See ${esc(name)}'s open roles in Matches">${esc(name)}</button>`;
+  const bars = (rows, { label, value, fmt = v => num(v), note, hi = 1, max, emp } = {}) => {
     const mx = max ?? Math.max(...rows.map(value), 1);
-    return `<div class="tp-bars">${rows.map((r, i) => `<div class="tp-bar${i < hi ? ' hi' : ''}"><span class="k">${esc(label(r))}${note ? `<small>${esc(note(r) || '')}</small>` : ''}</span><span class="b"><i style="width:${Math.max(0.5, value(r) / mx * 100).toFixed(1)}%"></i></span><span class="v">${fmt(value(r), r)}</span></div>`).join('')}</div>`; };
+    return `<div class="tp-bars">${rows.map((r, i) => `<div class="tp-bar${i < hi ? ' hi' : ''}"><span class="k">${emp ? empBtn(label(r)) : esc(label(r))}${note ? `<small>${esc(note(r) || '')}</small>` : ''}</span><span class="b"><i style="width:${Math.max(0.5, value(r) / mx * 100).toFixed(1)}%"></i></span><span class="v">${fmt(value(r), r)}</span></div>`).join('')}</div>`; };
   // Diverging bars for % change: growth to the right, decline to the left.
   const diverge = rows => { const mx = Math.max(...rows.map(r => Math.abs(r.rel)), 1);
     return `<div class="tp-div"><div class="tp-dhead"><span></span><span><em>Behind the market</em><em>Ahead of the market</em></span><span>vs market</span><span>Raw change</span></div>${rows.map(r => { const w = Math.abs(r.rel) / mx * 50;
@@ -148,6 +149,7 @@ async function renderTrends() {
   const kpi = (n, l, d) => `<div class="tp-kpi"><div class="n">${n}</div><div class="l">${esc(l)}</div>${d ? `<div class="d">${d}</div>` : ''}</div>`;
   const section = (id, title, lede, body) => `<section class="tp-sec${(S.trTab || 'summary') === id ? ' on' : ''}" data-tp="${id}"><h3 class="tp-h">${esc(title)}</h3>${lede ? `<p class="tp-lede">${lede}</p>` : ''}${body}</section>`;
   const B = x => `<b>${x}</b>`;
+  const def = txt => `<details class="tp-def"><summary>How this is measured</summary><p>${txt}</p></details>`;
 
   // ---- movers (industries, job categories): only groups with enough volume to mean something
   const MIN = 50;
@@ -164,17 +166,17 @@ async function renderTrends() {
   const payRows = (t.pay_by_category || []).filter(r => !skip(r.category));
   // ---- the brief: each takeaway is a claim, the number behind it, and what it means
   const take = [], pace = t.pace, ap = t.ai_pay, conc = t.concentration;
-  if (h?.change_vs_prior_avg_pct != null) take.push({ a: `${Math.abs(h.change_vs_prior_avg_pct) < 5 ? 'Hiring is flat' : h.change_vs_prior_avg_pct > 0 ? 'Hiring is accelerating' : 'Hiring is slowing'}`,
+  if (h?.change_vs_prior_avg_pct != null) take.push({ stat: signed(h.change_vs_prior_avg_pct), sl: 'new roles vs prior weeks', a: `${Math.abs(h.change_vs_prior_avg_pct) < 5 ? 'Hiring is flat' : h.change_vs_prior_avg_pct > 0 ? 'Hiring is accelerating' : 'Hiring is slowing'}`,
     b: `${num(h.new_roles)} new US roles in the week of ${wk(h.week)}, ${signed(h.change_vs_prior_avg_pct)} on the weeks before.${pace?.change_pct != null ? ` This week is running ${signed(pace.change_pct)} ahead of the same point last week (${num(pace.so_far)} vs ${num(pace.last_week_same_point)}).`.replace('ahead of', pace.change_pct >= 0 ? 'ahead of' : 'behind') : ''}`,
     so: pace?.change_pct != null && (pace.change_pct >= 0) === (h.change_vs_prior_avg_pct >= 0) ? 'Two readings point the same way, which makes the direction more credible than either alone.' : 'The two readings disagree, so treat the direction as unsettled.' });
-  if (h?.ai_any_share != null) take.push({ a: 'AI is a feature of the job, not the job title', b: `${h.ai_any_share}% of new roles involve AI, but only ${h.ai_title_share}% say so in the title.`,
+  if (h?.ai_any_share != null) take.push({ stat: `${h.ai_any_share}%`, sl: 'of new roles involve AI', a: 'AI is a feature of the job, not the job title', b: `${h.ai_any_share}% of new roles involve AI, but only ${h.ai_title_share}% say so in the title.`,
     so: 'Employers are folding AI into ordinary roles. Fluency shows up in the requirements, not the job name, so search by skill, not just by title.' });
-  if (ap?.title_premium_pct != null) take.push({ a: `AI titles pay a ${Math.round(ap.title_premium_pct)}% premium`, b: `Median stated base for AI-titled roles is ${money(ap.ai_title.median_base_min)}–${money(ap.ai_title.median_base_max)}, against ${money(ap.other.median_base_min)}–${money(ap.other.median_base_max)} for roles with no AI (last 30 days). Roles that only mention AI get ${signed(ap.premium_pct)}.`,
+  if (ap?.title_premium_pct != null) take.push({ stat: `+${Math.round(ap.title_premium_pct)}%`, sl: 'pay for AI titles', a: `AI titles pay a ${Math.round(ap.title_premium_pct)}% premium`, b: `Median stated base for AI-titled roles is ${money(ap.ai_title.median_base_min)}–${money(ap.ai_title.median_base_max)}, against ${money(ap.other.median_base_min)}–${money(ap.other.median_base_max)} for roles with no AI (last 30 days). Roles that only mention AI get ${signed(ap.premium_pct)}.`,
     so: 'The premium is in the title. Owning AI outright is worth more than having it on the list of requirements.' });
-  if (conc) take.push({ a: `10 employers post ${Math.round(conc.top10_share)}% of the roles`, b: `Of ${num(conc.roles_30d)} new roles in 30 days across ${num(conc.employers_30d)} employers, the top 10 posted ${conc.top10_share}% and the top 50 posted ${conc.top50_share}%.${t.top_employers?.[0] ? ` ${t.top_employers[0].employer} alone posted ${num(t.top_employers[0].new_30d)}.` : ''}`,
+  if (conc) take.push({ stat: `${Math.round(conc.top10_share)}%`, sl: 'of roles from 10 employers', a: `10 employers post ${Math.round(conc.top10_share)}% of the roles`, b: `Of ${num(conc.roles_30d)} new roles in 30 days across ${num(conc.employers_30d)} employers, the top 10 posted ${conc.top10_share}% and the top 50 posted ${conc.top50_share}%.${t.top_employers?.[0] ? ` ${t.top_employers[0].employer} alone posted ${num(t.top_employers[0].new_30d)}.` : ''}`,
     so: 'Volume is concentrated at the giants. The other ~' + num(conc.employers_30d - 50) + ' employers hire in ones and twos, where a referral matters more than a fast application.' });
-  if (secM.length > 1) { const u = secM[0], d = secM[secM.length - 1]; take.push({ a: `${u._label} is outpacing the market; ${d._label} trails it`, b: `New roles: ${u._label} ${signed(u.change_pct)}, ${d._label} ${signed(d.change_pct)}, against ${signed(mkt)} for all industries.`, so: '' }); }
-  if (t.remote?.last_week != null) take.push({ a: `Remote is ${t.remote.last_week < 15 ? 'scarce' : 'holding'}: ${Math.round(t.remote.last_week)}% of new roles`, b: `${t.remote.last_week}% of last week's new roles were remote in the US${t.remote.prior_avg != null ? ` (${t.remote.prior_avg}% the weeks before)` : ''}.`, so: 'Roughly 1 in 8 new roles is open to remote work. Commutable metros widen the pool far more than remote filters do.' });
+  if (secM.length > 1) { const u = secM[0], d = secM[secM.length - 1]; take.push({ stat: signed(u.rel), sl: `${u._label} vs market`, a: `${u._label} is outpacing the market; ${d._label} trails it`, b: `New roles: ${u._label} ${signed(u.change_pct)}, ${d._label} ${signed(d.change_pct)}, against ${signed(mkt)} for all industries.`, so: '' }); }
+  if (t.remote?.last_week != null) take.push({ stat: `${Math.round(t.remote.last_week)}%`, sl: 'of new roles are remote', a: `Remote is ${t.remote.last_week < 15 ? 'scarce' : 'holding'}: ${Math.round(t.remote.last_week)}% of new roles`, b: `${t.remote.last_week}% of last week's new roles were remote in the US${t.remote.prior_avg != null ? ` (${t.remote.prior_avg}% the weeks before)` : ''}.`, so: 'Roughly 1 in 8 new roles is open to remote work. Commutable metros widen the pool far more than remote filters do.' });
 
   // ---- what it means for your search (from the categories picked in Search criteria; computed in the browser, never stored)
   const mine = (S.crit?.functions || []).filter(k => !skip(k)), mineRows = t.categories.filter(r => mine.includes(r.category));
@@ -215,32 +217,48 @@ async function renderTrends() {
   const tabs = [['summary', 'Summary'], ['industries', 'Industries'], ['roles', 'Job categories'], ['ai', 'AI'], ['employers', 'Employers'], ['pay', 'Pay & skills'], ['method', 'Method']];
 
   const summary = section('summary', `Week of ${h ? wk(h.week) : '—'}: the brief`, '',
-    (take.length ? `<ol class="tp-take">${take.slice(0, 6).map(x => `<li><div class="a">${esc(x.a)}</div><div class="b">${esc(x.b)}</div>${x.so ? `<div class="so"><span>So what</span>${esc(x.so)}</div>` : ''}</li>`).join('')}</ol>` : '') + yours +
+    (take.length ? `<div class="tp-tools"><button type="button" class="linkbtn" data-copytp="1">Copy talking points</button><span class="tp-copied" hidden>Copied</span></div><ol class="tp-take">${take.slice(0, 6).map(x => `<li><div class="st"><b>${esc(x.stat || '')}</b><small>${esc(x.sl || '')}</small></div><div class="a">${esc(x.a)}</div><div class="b">${esc(x.b)}</div>${x.so ? `<div class="so"><span>So what</span>${esc(x.so)}</div>` : ''}</li>`).join('')}</ol>` : '') + yours +
     (h ? `<div class="tp-kpis">` +
       kpi(num(h.new_roles), `New roles, week of ${wk(h.week)}`, `${chg(h.change_vs_prior_avg_pct)} vs prior weeks`) +
       kpi(`${h.ai_any_share ?? '—'}%`, 'New roles involving AI', `${chg(pts(h.ai_any_share, h.ai_any_share_prior_avg)).replace('%', ' pts')} vs prior weeks`) +
       kpi(`${money(h.median_base_min)}–${money(h.median_base_max)}`, 'Median stated base pay', `${num(h.employers_hiring)} employers hiring`) +
       kpi(num(t.open_now?.total), 'Open US roles now', `${t.open_now?.ai_titled_share ?? '—'}% with AI in the title`) + `</div>` : '') +
-    `<div class="tp-card"><div class="tp-ch">New roles per week</div>${chart}</div>` + src(`${num(t.panel_sources)} employer boards counted the same way each week`));
+    `<div class="tp-card"><div class="tp-ch">New roles per week</div>${chart}${def(`A <b>new role</b> is a US posting Cache Flow sees for the first time, counted once even when it appears on several boards. Weeks run Monday to Sunday (UTC). To keep the line honest, every week counts the same ${num(t.panel_sources)} employer boards, the ones collected since before ${wk(t.panel_start)}; boards added later are left out so new coverage never looks like growth. <b>Involve AI</b> means AI appears in the title, the job category, the listed skills or the summary. The archive's first week (a backfill of everything already open) is not shown.`)}</div>` + src(`${num(t.panel_sources)} employer boards counted the same way each week`));
 
   const industries = section('industries', 'Where hiring is moving', upDown(secM, 'industry'),
-    (secM.length ? `<div class="tp-card"><div class="tp-ch">Industry growth compared with the whole market, last full week</div>${diverge(secM)}<p class="tp-note">“vs market” strips out the overall swing, so a bar shows whether a group grew faster or slower than hiring as a whole. Industries with at least ${MIN} new roles a week.</p></div>` : '') +
+    (secM.length ? `<div class="tp-card"><div class="tp-ch">Industry growth compared with the whole market, last full week</div>${diverge(secM)}<p class="tp-note">“vs market” strips out the overall swing, so a bar shows whether a group grew faster or slower than hiring as a whole. Industries with at least ${MIN} new roles a week.</p>${def(`<b>Raw change</b> compares last full week's new roles with the weekly average of the up to 3 weeks before. <b>vs market</b> divides out the change in all new roles: (1 + industry change) ÷ (1 + market change) − 1. So +10% means the industry grew 10% faster than hiring overall. The industry is the employer's industry in Cache Flow's registry, not the role's.`)}</div>` : '') +
     `<details class="tp-more"><summary>Full table</summary>${moverTable(t.sectors, 'sector', x => x, openBy, 'Industry')}</details>` + src('same employers every week'));
 
   const roles = section('roles', 'Which jobs are in demand', upDown(catM, 'job-category'),
-    (catM.length ? `<div class="tp-card"><div class="tp-ch">Job-category growth compared with the whole market</div>${diverge(catM)}<p class="tp-note">“vs market” strips out the overall swing. Categories with at least ${MIN} new roles a week; a role can sit in more than one.</p></div>` : '') +
+    (catM.length ? `<div class="tp-card"><div class="tp-ch">Job-category growth compared with the whole market</div>${diverge(catM)}<p class="tp-note">“vs market” strips out the overall swing. Categories with at least ${MIN} new roles a week; a role can sit in more than one.</p>${def(`Job categories come from each role's title and description, using the same categories as Search criteria. A role in two categories counts in both, so categories don't add up to the total. <b>vs market</b> divides out the overall change, as on the Industries tab.`)}</div>` : '') +
     `<details class="tp-more"><summary>Full table</summary>${moverTable(t.categories, 'category', fnLabel, openCat, 'Job category')}</details>` + src('same employers every week'));
 
   const aiSec = section('ai', 'How fast AI is spreading',
     h ? `${B(h.ai_any_share + '%')} of new roles involve AI, but only ${B(h.ai_title_share + '%')} say so in the title.${nonAi[0] ? ` Outside AI companies, ${B(esc(nonAi[0].sector))} leans in hardest (${nonAi[0].ai_any_share}%)${nonAi.length > 1 ? `; ${esc(nonAi[nonAi.length - 1].sector)} the least (${nonAi[nonAi.length - 1].ai_any_share}%)` : ''}.` : ''}` : '',
     (ap ? `<div class="tp-kpis">${kpi(`${signed(ap.title_premium_pct)}`, 'Pay premium, AI in the title', `${money(ap.ai_title.median_base_min)}–${money(ap.ai_title.median_base_max)} median base`)}${kpi(`${signed(ap.premium_pct)}`, 'Pay premium, AI mentioned', `${money(ap.ai.median_base_min)}–${money(ap.ai.median_base_max)} median base`)}${kpi(`${money(ap.other.median_base_min)}–${money(ap.other.median_base_max)}`, 'Roles with no AI', `${num(ap.other.n)} roles stating pay`)}${kpi(`${t.open_now?.ai_titled_share ?? '—'}%`, 'Open roles with AI in the title', `${num(t.open_now?.ai_titled)} roles`)}</div>` : '') +
     `<div class="tp-grid"><div class="tp-card"><div class="tp-ch">Share of new roles involving AI, by industry</div>${bars((t.ai_by_sector || []).slice(0, 10), { label: r => r.sector, value: r => r.ai_any_share, fmt: v => v + '%', max: 100, hi: 1 })}</div>` +
-    `<div class="tp-card"><div class="tp-ch">Share of new roles involving AI, by job category</div>${bars((t.ai_by_category || []).filter(r => !skip(r.category) && !['ai', 'mleng'].includes(r.category)).slice(0, 10), { label: r => fnLabel(r.category), value: r => r.ai_any_share, fmt: v => v + '%', max: 100, hi: 1 })}<p class="tp-note">AI and ML engineering roles left out (they are AI by definition).</p></div></div>` +
-    `<div class="tp-card" style="margin-top:16px"><div class="tp-ch">Most roles with AI in the title, by employer</div>${bars((t.ai_employers || []).slice(0, 10), { label: r => r.employer, value: r => r.ai_titled_roles_30d, hi: 1 })}</div>` + src('last 30 days, every source; AI is a keyword match; pay premium compares the midpoints of median stated base ranges'));
+    `<div class="tp-card"><div class="tp-ch">Share of new roles involving AI, by job category</div>${bars((t.ai_by_category || []).filter(r => !skip(r.category) && !['ai', 'mleng'].includes(r.category)).slice(0, 10), { label: r => fnLabel(r.category), value: r => r.ai_any_share, fmt: v => v + '%', max: 100, hi: 1 })}<p class="tp-note">AI and ML engineering roles left out (they are AI by definition).</p></div></div>${def(`Last 30 days, every source. <b>Pay premium</b> compares the midpoint of the median stated base range for each group with roles that don't involve AI. Only roles that state a base salary count (no OTE-only pay). <b>AI in the title</b> is a whole-word match on the job title (AI, ML, LLM, generative, agentic, machine learning and similar).`)}` +
+    `<div class="tp-card" style="margin-top:16px"><div class="tp-ch">Most roles with AI in the title, by employer</div>${bars((t.ai_employers || []).slice(0, 10), { label: r => r.employer, value: r => r.ai_titled_roles_30d, hi: 1, emp: 1 })}</div>` + src('last 30 days, every source; AI is a keyword match; pay premium compares the midpoints of median stated base ranges'));
 
-  const emps = section('employers', 'Who is hiring most',
-    t.top_employers?.[0] ? `${B(esc(t.top_employers[0].employer))} posted ${num(t.top_employers[0].new_30d)} new roles in 30 days, ahead of ${t.top_employers.slice(1, 3).map(e => `${esc(e.employer)} (${num(e.new_30d)})`).join(' and ')}.${conc ? ` The top 10 employers account for ${B(conc.top10_share + '%')} of all new roles; the top 50, ${conc.top50_share}%.` : ''}` : '',
-    `<div class="tp-card"><div class="tp-ch">New roles in the last 30 days, top 10 employers</div>${bars((t.top_employers || []).slice(0, 10), { label: r => r.employer, note: r => r.sector, value: r => r.new_30d, hi: 1 })}</div>` + src('last 30 days, every source'));
+  // employer scorecard: sortable, every name opens that employer's roles in Matches
+  const sc = t.employer_scorecard || [];
+  const scCols = [['employer', 'Employer'], ['new_30d', 'New, 30 days'], ['change_pct', 'Last week vs before'], ['open_now', 'Open now'], ['ai_any_share', 'Involve AI'], ['remote_share', 'Remote'], ['median_base_min', 'Median base'], ['top', 'Hiring most for']];
+  const scSort = S.trSort || { k: 'new_30d', d: -1 };
+  const scRows = sc.slice().sort((a, b) => { const k = scSort.k; if (k === 'employer') return a.employer.localeCompare(b.employer) * scSort.d; const x = a[k] ?? -Infinity, y = b[k] ?? -Infinity; return (x - y) * scSort.d; }).slice(0, S.trAll ? 40 : 15);
+  const scTbl = `<div class="tbl-wrap"><table class="tr-tbl tp-sc"><thead><tr>${scCols.map(([k, l]) => `<th${k !== 'employer' && k !== 'top' ? ' class="r"' : ''}>${k === 'top' ? esc(l) : `<button type="button" data-sck="${k}" class="${scSort.k === k ? 'on' : ''}">${esc(l)}${scSort.k === k ? (scSort.d < 0 ? ' ↓' : ' ↑') : ''}</button>`}</th>`).join('')}</tr></thead><tbody>` +
+    scRows.map(r => `<tr><td>${empBtn(r.employer)}<small>${esc(r.sector || '')}</small></td><td class="r">${num(r.new_30d)}</td><td class="r">${r.change_pct == null ? '<span class="sub2">—</span>' : chg(r.change_pct)}</td><td class="r">${num(r.open_now)}</td><td class="r">${r.ai_any_share ?? '—'}%</td><td class="r">${r.remote_share ?? '—'}%</td><td class="r">${r.median_base_min ? `${money(r.median_base_min)}–${money(r.median_base_max)}` : '<span class="sub2">not stated</span>'}</td><td>${(r.top_categories || []).map(c => esc(fnLabel(c.category))).join(', ') || '—'}</td></tr>`).join('') + `</tbody></table></div>`;
+  const mvList = (list, up) => list.length ? `<div class="tp-mv">${list.slice(0, 6).map(r => `<div class="row"><span class="k">${empBtn(r.employer)}<small>${esc(r.sector || '')}</small></span><span class="v ${up ? 'up' : 'down'}">${up ? '+' : '−'}${num(Math.abs(Math.round(r.last_week - r.prior_avg)))}</span><span class="d">${num(r.last_week)} last week vs ${num(Math.round(r.prior_avg))} avg · ${signed(r.change_pct)}</span></div>`).join('')}</div>` : '<p class="tp-note">No employer moved enough to call yet.</p>';
+  const up1 = (t.employers_up || [])[0], dn1 = (t.employers_down || [])[0];
+  const emps = section('employers', 'Who is hiring most, and who is changing pace',
+    (t.top_employers?.[0] ? `${B(esc(t.top_employers[0].employer))} posted the most new roles in 30 days (${num(t.top_employers[0].new_30d)}).${conc ? ` The top 10 employers account for ${B(conc.top10_share + '%')} of all new roles.` : ''}` : '') +
+    (up1 ? ` Biggest step-up last week: ${B(esc(up1.employer))} (+${num(Math.round(up1.last_week - up1.prior_avg))} roles).` : '') + (dn1 ? ` Biggest pullback: ${B(esc(dn1.employer))} (−${num(Math.round(dn1.prior_avg - dn1.last_week))}).` : '') +
+    ` <span class="tp-hint">Click any employer to see its open roles in Matches.</span>`,
+    `<div class="tp-grid"><div class="tp-card"><div class="tp-ch">Stepping up: most added roles last week</div>${mvList(t.employers_up || [], true)}</div><div class="tp-card"><div class="tp-ch">Pulling back: most fewer roles last week</div>${mvList(t.employers_down || [], false)}</div></div>` +
+    def(`Last full week's new roles against the weekly average of the weeks before, same employer boards every week. Ranked by the number of roles added or lost, not the percentage, so a small employer can't top the list with a jump from 2 to 6. Employers with at least 20 new roles a week.`) +
+    `<div class="tp-card" style="margin-top:16px"><div class="tp-ch">Top 10 employers by new roles, last 30 days</div>${bars((t.top_employers || []).slice(0, 10), { label: r => r.employer, note: r => r.sector, value: r => r.new_30d, hi: 1, emp: 1 })}</div>` +
+    `<div class="tp-card"><div class="tp-ch">Employer scorecard <span class="tp-sub">click a column to sort</span></div>${scTbl}<button type="button" class="linkbtn" data-scall="1">${S.trAll ? 'Show top 15' : 'Show top 40'}</button>` +
+    def(`<b>New, 30 days</b>: US roles first seen in the last 30 days, every source. <b>Last week vs before</b>: change in new roles, same boards every week. <b>Open now</b>: US roles open on the employer's board at the last collection. <b>Involve AI</b>: share of its new roles with AI in the title, category, skills or summary. <b>Remote</b>: share of new roles open to remote work in the US. <b>Median base</b>: median of the stated base ranges, shown when at least 5 roles state pay (many employers, JPMorgan Chase among them, rarely do). <b>Hiring most for</b>: its three largest job categories.`) + `</div>` +
+    src('last 30 days, every source; weekly change uses the same boards every week'));
 
   const pay = section('pay', 'What it pays and what it asks for',
     payRows[0] ? `${B(esc(fnLabel(payRows[0].category)))} has the highest median stated base (${money(payRows[0].median_base_min)}–${money(payRows[0].median_base_max)}). ${t.skills?.[0] ? `The most-asked skill is ${B(esc(t.skills[0].skill))}, in ${t.skills[0].share}% of new roles.` : ''}` : '',
@@ -256,6 +274,19 @@ async function renderTrends() {
     (early ? `<div class="tp-early" title="The archive began ${wk(t.archive_start.slice(0, 10))}. Week-to-week changes this early partly reflect collection timing; directions firm up after 6–8 weeks.">Early data: read directions, not exact sizes</div>` : '') + `</div>` +
     `<nav class="tp-tabs" role="tablist">${tabs.map(([k, l]) => `<button role="tab" data-tpt="${k}" class="${(S.trTab || 'summary') === k ? 'on' : ''}">${l}</button>`).join('')}</nav>` +
     summary + industries + roles + aiSec + emps + pay + method;
+  box.onclick = e => {
+    const em = e.target.closest('[data-emp]');
+    if (em) { S.empOnly = em.dataset.emp; S.empFromFinds = false; S.showN = 200; S.tierSel = 'all'; location.hash = '#matches'; scrollTo({ top: 0 }); return; }
+    const k = e.target.closest('[data-sck]');
+    if (k) { const cur = S.trSort || { k: 'new_30d', d: -1 }; S.trSort = { k: k.dataset.sck, d: cur.k === k.dataset.sck ? -cur.d : (k.dataset.sck === 'employer' ? 1 : -1) }; renderTrends(); return; }
+    if (e.target.closest('[data-scall]')) { S.trAll = !S.trAll; renderTrends(); return; }
+    if (e.target.closest('[data-copytp]')) {
+      const strip = x => String(x).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+      const text = [`MARKET PULSE · week of ${h ? wk(h.week) : ''} (Cache Flow, ${built})`, '', ...take.slice(0, 6).map((x, i) => `${i + 1}. ${x.a} [${x.stat} ${x.sl}]\n   ${x.b}${x.so ? `\n   So what: ${x.so}` : ''}`),
+        '', `Source: Cache Flow archive of US job postings; weekly figures use the same ${t.panel_sources} employer boards every week.${early ? ` Caveat: only ${full.length} full weeks of history, so read directions, not exact sizes.` : ''}`].join('\n');
+      navigator.clipboard?.writeText(text).then(() => { const c = box.querySelector('.tp-copied'); if (c) { c.hidden = false; setTimeout(() => { c.hidden = true; }, 1800); } }).catch(() => {});
+    }
+  };
   box.querySelector('.tp-tabs').onclick = e => { const b = e.target.closest('[data-tpt]'); if (!b) return; S.trTab = b.dataset.tpt;
     box.querySelectorAll('[data-tpt]').forEach(x => x.classList.toggle('on', x === b)); box.querySelectorAll('.tp-sec').forEach(x => x.classList.toggle('on', x.dataset.tp === S.trTab)); };
 }
