@@ -91,12 +91,14 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
                       last_success_at: prevStatusById.get(s.id)?.last_success_at || null });
       return;
     }
-    // A source refused outright (403) on 3+ runs in a row is paused and retried weekly: a 403 means this method is
-    // blocked, not that the employer has no jobs, and asking again 4 times a day only adds unwanted traffic.
+    // Refused sources are asked again every run: bot checks come and go (most Workday refusals clear by the next run).
+    // Within a run the source still stops at its first refusal, so each run sends it one request, not a retry loop.
+    // blocked_pause_runs (config, default 0 = never) can bring back a weekly pause after that many refused runs in a row.
     const pv = prevStatusById.get(s.id);
+    const pauseAfter = cfg.blocked_pause_runs || 0;
     const blockedRuns = pv && (pv.http_status === 403 || ['blocked_paused', 'blocked_challenge'].includes(pv.result)) ? (pv.blocked_runs || (pv.consecutive_failures || 0)) : 0;
     const lastTry = pv?.last_attempt_at || pv?.checked_at;
-    if (!only && blockedRuns >= 3 && lastTry && now.getTime() - new Date(lastTry).getTime() < 7 * 864e5) {
+    if (!only && pauseAfter > 0 && blockedRuns >= pauseAfter && lastTry && now.getTime() - new Date(lastTry).getTime() < 7 * 864e5) {
       statuses.push({ ...pv, ...base, result: 'blocked_paused', http_status: 403, checked_at: pv.checked_at, last_attempt_at: lastTry, blocked_runs: blockedRuns,
         message: `${pv.bot_check || pv.result === 'blocked_challenge' ? 'Bot check (Cloudflare)' : 'Refused (403)'} on ${blockedRuns} runs in a row: this method is blocked from GitHub's servers. Paused; next attempt after ${new Date(new Date(lastTry).getTime() + 7 * 864e5).toISOString().slice(0, 10)}. Previous roles kept.` });
       return;

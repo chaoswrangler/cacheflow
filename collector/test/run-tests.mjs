@@ -1096,7 +1096,7 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   await G.greenhouse({ id: 'gh:y', slug: 'y', region: 'eu' }, { employer: 'Y' }, http);
   t('greenhouse: EU-region boards are read from boards-api.greenhouse.io only', () => assert.deepEqual(asked, ['boards-api.greenhouse.io']));
 }
-{ // a source refused (403) 3 runs in a row is paused for a week
+{ // a refused source is asked again every run (the weekly pause is opt-in)
   const dir = await mkdtemp(join(tmpdir(), 'cf-pause-'));
   await mkdir(join(dir), { recursive: true });
   const day = 864e5, now = new Date('2026-11-22T15:00:00Z');
@@ -1106,10 +1106,16 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   let calls = 0;
   const fetchImpl = async () => { calls++; return new Response('nope', { status: 403 }); };
   const r = await run({ fetchImpl, env: {}, now, dataDir: dir, argv: {}, cfgOverride: FAST }).catch(e => ({ err: e }));
-  t('collector: a source refused 3 runs in a row is paused (no request) until a week has passed', () => {
+  t('collector: a source refused 3 runs in a row is still asked every run, with no retry loop', () => {
     if (r.err) throw r.err;
     const st = r.statusOut.sources.find(x => x.id === 'gh:blocked');
-    assert.equal(st.result, 'blocked_paused'); assert.equal(calls, 0);
+    assert.notEqual(st.result, 'blocked_paused'); assert.ok(calls >= 1 && calls <= 3, `calls ${calls}`); assert.equal(st.blocked_runs, 4);
+  });
+  calls = 0;
+  const r2 = await run({ fetchImpl, env: {}, now, dataDir: dir, argv: {}, cfgOverride: { ...FAST, blocked_pause_runs: 3 } }).catch(e => ({ err: e }));
+  t('collector: blocked_pause_runs set in config brings back the weekly pause', () => {
+    if (r2.err) throw r2.err;
+    assert.equal(r2.statusOut.sources.find(x => x.id === 'gh:blocked').result, 'blocked_paused'); assert.equal(calls, 0);
   });
 }
 { // Cloudflare bot check: no retries, rest of that site skipped, other sites unaffected, source labelled
@@ -1216,7 +1222,7 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
 }
 { // registry: AI employers added 2026-12-08 carry evidence, and nothing unconfirmed is collected
   const reg = JSON.parse(await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'data', 'sources.json'), 'utf8'));
-  const added = reg.employers.filter(e => (e.notes || []).some(n => n.startsWith('Added 2026-12-08') || n.startsWith('2026-12-08')));
+  const added = reg.employers.filter(e => (e.notes || []).some(n => n.startsWith('Added 2026-12-08') || n.startsWith('2026-12-08: board confirmed')));
   t('registry: expansion present', () => assert.ok(added.length >= 70));
   t('registry: every added board cites the job page it was found from', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.match(s.verification.method, /https:\/\/(job-boards(\.eu)?\.greenhouse\.io|jobs\.ashbyhq\.com|jobs\.lever\.co)\/[A-Za-z0-9.-]+/, e.employer); });
   t('registry: board ids match the URL they cite', () => { for (const e of added) for (const s of e.sources) if (s.ats !== 'unresolved') assert.match(s.verification.method, new RegExp(`/${s.slug.replace(/\./g, '\\.')}(/|\\?|\\s|$)`), e.employer); });

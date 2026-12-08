@@ -89,20 +89,20 @@
    "sector": "Cybersecurity",
    "vertical": "Email & human risk",
    "tier": "named",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://abnormal.ai/careers/open-roles",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-08: moved from Greenhouse to Ashby; board name pending confirmation."
+   ],
    "sources": [
     {
-     "id": "gh:abnormalsecurity",
-     "ats": "greenhouse",
-     "slug": "abnormalsecurity",
-     "board_url": "https://job-boards.greenhouse.io/abnormalsecurity",
-     "feed_url": "https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true",
+     "id": "roster:abnormal-ai",
+     "ats": "unresolved",
+     "candidates": [],
      "verification": {
-      "status": "verified_feed",
-      "method": "Returned job data in the first GitHub Actions collection (ok, 85 jobs).",
-      "date": "2026-11-19 collector run"
+      "status": "needs_confirmation",
+      "method": "Abnormal moved off its Greenhouse board (abnormalsecurity answered 404 from about 2026-12-05). A job link sent by the user on 2026-12-08 (abnormal.ai/careers/jobs/09ebf898-…?ashby_jid=…) shows the jobs are now on Ashby, embedded in abnormal.ai/careers/open-roles. The Ashby board name is not visible in indexed pages, so none is guessed here. Not collected until a probe run (Actions → Collect jobs → args --probe) finds it and a person confirms it.",
+      "date": "2026-12-08"
      }
     }
    ],
@@ -2519,18 +2519,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-08: board confirmed on Ashby (cribl) after the Greenhouse board was removed."
+   ],
    "sources": [
     {
-     "id": "gh:cribl",
-     "ats": "greenhouse",
+     "id": "ashby:cribl",
+     "ats": "ashby",
      "slug": "cribl",
-     "board_url": "https://job-boards.greenhouse.io/cribl",
-     "feed_url": "https://boards-api.greenhouse.io/v1/boards/cribl/jobs?content=true",
+     "board_url": "https://jobs.ashbyhq.com/cribl",
+     "feed_url": "https://api.ashbyhq.com/posting-api/job-board/cribl?includeCompensation=true",
      "verification": {
-      "status": "verified_feed",
-      "method": "Returned job data in the first GitHub Actions collection (ok, 83 jobs).",
-      "date": "2026-11-19 collector run"
+      "status": "verified_from_posting_url",
+      "method": "Cribl moved from Greenhouse (board cribl answered 404 from 2026-12-07) to Ashby. Found by web search on 2026-12-08: https://jobs.ashbyhq.com/cribl/5edea575-09cb-4c44-a685-382e7d29e1fa, and a posting sent by the user: https://jobs.ashbyhq.com/cribl/0a19d4f8-ef06-4d9b-a810-7df8133a52ce. The next collector run confirms the feed.",
+      "date": "2026-12-08"
      }
     }
    ],
