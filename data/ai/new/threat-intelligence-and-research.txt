@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 17 open roles first found 24 hours before 2026-12-08 18:26 (UTC). Updated after each collection, about 4 times a day.
+# 17 open roles first found 24 hours before 2026-12-08 19:06 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Threat Researcher | Abnormal AI | Las Vegas - Nevada | onsite | pay not stated | category: Threat intelligence & research | level: Mid | posted 2026-10-23 | found 2026-12-08 | skills: SOC operations, Threat intelligence, Threat hunting, Detection engineering, Incident response, Dark web & cybercrime, MITRE ATT&CK, Security research | https://jobs.ashbyhq.com/Abnormal.ai/d02e5029-32e6-4135-93f3-21df1860702d
