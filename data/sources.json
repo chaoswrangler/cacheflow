@@ -2602,13 +2602,15 @@
    "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Crusoe"
   },
   {
-   "employer": "Cursor",
+   "employer": "Grok Build (formerly Cursor)",
    "sector": "AI",
    "vertical": "AI applications & agents",
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-08: SpaceX renamed Cursor to Grok Build on Nov 30, 2026 (SpaceX bought Cursor in August). Its Ashby board (jobs.ashbyhq.com/cursor) has returned not found since Nov 30. No new board confirmed yet; its roles may now be posted on the xAI / SpaceXSI Greenhouse board, which Cache Flow already collects."
+   ],
    "sources": [
     {
      "id": "ashby:cursor",
@@ -2624,7 +2626,7 @@
     }
    ],
    "id": "cursor",
-   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Cursor",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Grok%20Build",
    "type": "growth"
   },
   {
@@ -12292,7 +12294,8 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-12-08: AI employer expansion (remote and New York focus)."
+    "Added 2026-12-08: AI employer expansion (remote and New York focus).",
+    "2026-12-08: xAI is now SpaceX's AI division (SpaceXSI), which also owns Grok Build (formerly Cursor)."
    ],
    "sources": [
     {
