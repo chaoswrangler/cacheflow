@@ -1,6 +1,5 @@
 # Cache Flow: Competitive & market intelligence (Marketing & GTM)
-# 2 open roles first found 24 hours before 2026-12-09 17:38 (UTC). Updated after each collection, about 4 times a day.
+# 0 open roles first found 24 hours before 2026-12-09 19:36 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Global Market Analyst, Market Intelligence | Apple | location not stated | unknown | pay not stated | category: Competitive & market intelligence | level: Mid | post date unknown | found 2026-12-09 | skills: GRC & compliance | https://jobs.apple.com/en-us/details/200665950-0836/global-market-analyst-market-intelligence?team=CORSV
-Market Researcher, Pricing Strategy | Stripe | United States; US | onsite | pay not stated | category: Strategy, business operations & chief of staff, Competitive & market intelligence | level: Mid | first published 2026-12-08 | found 2026-12-08 | req See Opening ID | skills: New logo acquisition, Pricing & packaging, Market research & segmentation, Product management, Customer discovery, Financial services, MBA / business strategy | https://stripe.com/jobs/search?gh_jid=8461052
+
