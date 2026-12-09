@@ -1,5 +1,5 @@
 # Cache Flow: Competitive & market intelligence (Marketing & GTM)
-# 5 open roles first found 24 hours before 2026-12-08 23:29 (UTC). Updated after each collection, about 4 times a day.
+# 5 open roles first found 24 hours before 2026-12-09 11:36 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Head of Analyst Relations | Cognition | San Francisco | onsite | pay not stated | category: Brand, content & communications, Competitive & market intelligence | level: Director/head | posted 2026-10-20 | found 2026-12-08 | skills: Privacy, Pipeline & revenue, Go-to-market strategy, Product marketing, Positioning & messaging, Market research & segmentation, Analyst relations, Customer marketing & references | https://jobs.ashbyhq.com/cognition/a3f31e70-e948-44d0-8ce3-f16b2979ff52
