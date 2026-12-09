@@ -8853,3 +8853,71 @@ orc:oracle:352863,2026-12-09T19:12:52.287Z,2026-12-05T17:27:31.895Z,4.1,Oracle,C
 orc:oracle:349301,2026-12-09T19:12:52.287Z,2026-11-21T23:36:19.243Z,17.8,Oracle,Principal System/Network Services Engineer,complete_pass
 orc:oracle:333778,2026-12-09T19:12:52.287Z,2026-11-21T21:58:58.541Z,17.9,Oracle,Clinical Consultant (CDWR) — Federal Healthcare EHR Adoption,complete_pass
 orc:oracle:337734,2026-12-09T19:12:52.287Z,2026-11-21T21:58:58.541Z,17.9,Oracle,Senior Site Reliability Engineer,complete_pass
+workable:hokali:CEB1E5B423,2026-12-09T20:03:44.398Z,2026-12-09T19:12:52.287Z,0,HOKALI,"After School Field Ops Assistant - Corona-Norco, CA.",complete_scan
+ashby:delinea:9036f162-7b63-4887-a6ec-7f306b1f6f4f,2026-12-09T20:03:44.398Z,2026-11-20T04:50:02.629Z,19.6,Delinea (incl. StrongDM),"Director, Routes- to-Market Alliances",complete_scan
+wd:guidehouse:43689,2026-12-09T20:03:44.398Z,2026-12-07T20:31:45.422Z,2,Guidehouse,Senior Federal Accounting Consultant,complete_search
+wd:guidehouse:47043,2026-12-09T20:03:44.398Z,2026-12-05T01:52:45.002Z,4.8,Guidehouse,Workday HCM Optimization Senior Consultant,complete_search
+wd:guidehouse:45887,2026-12-09T20:03:44.398Z,2026-11-21T21:58:58.541Z,17.9,Guidehouse,Health Strategy Consultant,complete_search
+wd:guidehouse:41355,2026-12-09T20:03:44.398Z,2026-11-21T23:36:19.243Z,17.9,Guidehouse,Senior Power Platform Developer,complete_search
+wd:guidehouse:40420,2026-12-09T20:03:44.398Z,2026-11-21T21:58:58.541Z,17.9,Guidehouse,Technical Business Analyst - Senior,complete_search
+wd:guidehouse:42810,2026-12-09T20:03:44.398Z,2026-11-21T23:36:19.243Z,17.9,Guidehouse,Salesforce Solution Engineer (Developer),complete_search
+wd:guidehouse:41993,2026-12-09T20:03:44.398Z,2026-11-22T02:50:32.012Z,17.7,Guidehouse,Senior Financial Management Consultant,complete_search
+ashby:hypercubic:497e109c-23cb-4d9a-a00c-14d0ebb86684,2026-12-09T20:03:44.398Z,2026-11-25T04:15:57.751Z,14.7,Hypercubic,Founding Software Engineer - Backend,complete_scan
+wd:guidehouse:43988,2026-12-09T20:03:44.398Z,2026-12-05T01:52:45.002Z,4.8,Guidehouse,"Salesforce Quality Assurance, Tester",complete_search
+wd:guidehouse:43045,2026-12-09T20:03:44.398Z,2026-12-07T20:31:45.422Z,2,Guidehouse,Public Health Data Engineer,complete_search
+wd:guidehouse:43119-1,2026-12-09T20:03:44.398Z,2026-12-07T20:31:45.422Z,2,Guidehouse,Senior Data Engineer,complete_search
+wd:guidehouse:47142,2026-12-09T20:03:44.398Z,2026-12-05T01:52:45.002Z,4.8,Guidehouse,Clinical Documentation Integrity (CDI) Specialist - Remote,complete_search
+wd:guidehouse:47096,2026-12-09T20:03:44.398Z,2026-12-03T01:01:20.817Z,6.8,Guidehouse,Healthcare Strategy & Transformation Consultant,complete_search
+wd:guidehouse:46649,2026-12-09T20:03:44.398Z,2026-11-22T02:50:32.012Z,17.7,Guidehouse,Patient Account Representative - Self Pay,complete_search
+wd:guidehouse:46527,2026-12-09T20:03:44.398Z,2026-11-21T21:58:58.541Z,17.9,Guidehouse,Senior Consultant in Life Sciences Market Access,complete_search
+wd:guidehouse:46068,2026-12-09T20:03:44.398Z,2026-11-21T23:36:19.243Z,17.9,Guidehouse,Healthcare Policy Team Lead,complete_search
+wd:guidehouse:46055,2026-12-09T20:03:44.398Z,2026-11-22T02:50:32.012Z,17.7,Guidehouse,Patient Account Representative - A/R Follow Up Team,complete_search
+wd:guidehouse:45374-1,2026-12-09T20:03:44.398Z,2026-11-21T21:58:58.541Z,17.9,Guidehouse,Emergency Management Strategy and Analytics Consultant,complete_search
+wd:accenture:R00363760,2026-12-09T20:03:44.398Z,2026-11-22T02:50:32.012Z,17.7,Accenture,Sourcing & Procurement Sales Effectiveness Senior Manager,complete_search
+gh:andurilindustries:5275667007,2026-12-09T20:03:44.398Z,2026-11-20T04:50:02.629Z,19.6,Anduril,Corporate Paralegal,complete_scan
+gh:rubrik:8366954,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Rubrik,Information Security Engineer,complete_scan
+gh:usenourish:4535318008,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,Nourish,Staff Product Designer,complete_scan
+html:apple:logistics-operations-specialist-data-center-operations,2026-12-09T20:03:44.398Z,2026-12-09T19:12:52.287Z,0,Apple,"Logistics Operations Specialist, Data Center Operations",complete_scan
+ashby:plaid:8c1ba507-66f2-40ce-808c-9bf1c4c78fd4,2026-12-09T20:03:44.398Z,2026-12-07T20:31:45.422Z,2,Plaid,Territory Account Executive - Fintech,complete_scan
+gh:databricks:8480642002,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Databricks,Sr. Solutions Architect - Financial Services (Banking and Payments) ,complete_scan
+gh:pinterest:6922682,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Pinterest,"Software Engineer II, iOS",complete_scan
+ashby:skydio:e5513516-2519-42fa-ab97-69a27756bd63,2026-12-09T20:03:44.398Z,2026-11-20T04:50:02.629Z,19.6,Skydio,Production Supervisor - Nightshift,complete_scan
+ashby:skydio:babe5431-e7d8-4120-b8e2-68436b7066f4,2026-12-09T20:03:44.398Z,2026-11-20T04:50:02.629Z,19.6,Skydio,Production Supervisor - Dayshift,complete_scan
+ashby:suno:7d292561-ebb2-4ee1-b98d-f8850819403d,2026-12-09T20:03:44.398Z,2026-11-20T04:50:02.629Z,19.6,Suno,"Director, Editorial & Curation",complete_scan
+gh:coreweave:4706082006,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,CoreWeave,"Director, Account Solutions Architecture",complete_scan
+gh:coreweave:4706078006,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,CoreWeave,"Manager, Account Solutions Architecture Greenfields",complete_scan
+gh:coreweave:4706080006,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,CoreWeave,"Senior Manager, Account Solutions Architecture Engaged",complete_scan
+gh:doordashusa:8330681,2026-12-09T20:03:44.398Z,2026-11-20T04:50:02.629Z,19.6,DoorDash,"Senior Associate, Operational Intelligence, Labs",complete_scan
+gh:elastic:8402308,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Elastic,Lead IT Systems Engineer,complete_scan
+gh:relativity:8937242002,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Relativity,"EHS Specialist II, Second Shift",complete_scan
+ashby:fieldguide:ded827b8-339d-435e-b6d3-69b8ff2cd4b3,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Fieldguide,"Manager, Business Development",complete_scan
+gh:chime:8917560002,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Chime,"Sr. Analyst, Identity & KYC",complete_scan
+sr:boschgroup:744000158044899,2026-12-09T20:03:44.398Z,2026-11-21T21:58:58.541Z,17.9,Bosch,Senior Product Safety Specialist – Diablo Tools,complete_search
+wd:proofpoint:R15099,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,Proofpoint,AI Engineer Intern,complete_search
+ashby:harvey:6cb88307-4fa1-42d8-8c9e-e331e4364e4f,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Harvey,"Staff Solutions Architect, Public Sector",complete_scan
+ashby:harvey:5f3959e4-8d36-4e3f-b6f4-2ee248a4f1d6,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Harvey,API Product Lead,complete_scan
+gh:oura:4421380009,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,Oura,Staff Electrical Engineer,complete_scan
+ashby:horizon3ai:55f14f74-5179-4bcc-b728-699286d9f8bc,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,Horizon3.ai,"Enterprise Account Executive, Tennessee",complete_scan
+ashby:openai:ee047eec-ae79-474b-9f1b-764242bc3c63,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,OpenAI,"Technical Program Manager, Strategic Initiatives",complete_scan
+ashby:openai:c12ea9bc-8590-4913-a213-1977296fb3db,2026-12-09T20:03:44.398Z,2026-11-19T19:34:22.449Z,20,OpenAI,"Communications Lead, Cyber",complete_scan
+ashby:latent:c140bfb6-0403-4bfe-b92b-71745139aa3d,2026-12-09T20:03:44.398Z,2026-11-22T15:57:15.604Z,17.2,Latent,Strategic Finance,complete_scan
+orc:jpmc:210810463,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Associate Banker, 30 Hours, Flagstaff, AZ - East Flagstaff Branch",complete_scan
+orc:jpmc:210810932,2026-12-09T20:03:44.398Z,2026-12-08T18:08:16.982Z,1.1,JPMorgan Chase,"Associate Banker, 20 Hours, Cincinnati, OH - Montgomery Branch",complete_scan
+orc:jpmc:210811648,2026-12-09T20:03:44.398Z,2026-12-08T18:48:44.767Z,1.1,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Philadelphia, PA - 2nd St and Chestnut St Branch",complete_scan
+orc:jpmc:210811812,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Scarborough US 1 Branch, Scarborough, ME",complete_scan
+orc:jpmc:210812453,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Associate Banker, 30 Hours, Fenton, MI - Fenton Silver Lake Branch",complete_scan
+orc:jpmc:210812739,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,JPMorgan Chase,"Part Time (20 Hours) Associate Banker, Newkirk Plaza, Brooklyn, NY Bilingual Spanish Required",complete_scan
+orc:jpmc:210813061,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Southwestern and McKinley Branch, Hamburg, NY",complete_scan
+orc:jpmc:210813114,2026-12-09T20:03:44.398Z,2026-12-08T18:08:16.982Z,1.1,JPMorgan Chase,"Associate Banker, 40 Hours, Westminster, CO - Westminster Branch (Bilingual English and Spanish Required)",complete_scan
+orc:jpmc:210813116,2026-12-09T20:03:44.398Z,2026-12-08T18:08:16.982Z,1.1,JPMorgan Chase,"Associate Banker, 40 Hours, Fort Collins, CO - Fort Collins South Branch",complete_scan
+orc:jpmc:210813576,2026-12-09T20:03:44.398Z,2026-12-08T20:29:22.738Z,1,JPMorgan Chase,"Associate Banker, 20 Hours, Madison, WI - Hilldale Mall Branch",complete_scan
+orc:jpmc:210813706,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Part Time (20 Hours) Associate Banker, Barrington, RI - Barrington Maple Ave Branch",complete_scan
+orc:jpmc:210813633,2026-12-09T20:03:44.398Z,2026-12-03T01:01:20.817Z,6.8,JPMorgan Chase,"Lead Software Engineer - Python Fullstack, Platform Engineer",complete_scan
+orc:jpmc:210807286,2026-12-09T20:03:44.398Z,2026-12-03T01:01:20.817Z,6.8,JPMorgan Chase,Operations Automation Senior Associate,complete_scan
+orc:jpmc:210808190,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Geary and 21st Branch, San Francisco, CA Bilingual Cantonese Preferred",complete_scan
+orc:jpmc:210808545,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,JPMorgan Chase,"Part Time (30 hours) Associate Banker, El Dorado St and Fremont St Branch, Stockton, CA",complete_scan
+orc:jpmc:210810455,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Part Time (30 hours) Associate Banker, Ukiah Branch, Ukiah, CA",complete_scan
+orc:jpmc:210810953,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Trancas St Branch, Napa, CA",complete_scan
+orc:jpmc:210811059,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Part Time (20 Hours) Associate Banker, Clement St Branch, San Francisco, CA Cantonese Bilingual Preferred",complete_scan
+orc:jpmc:210811421,2026-12-09T20:03:44.398Z,2026-12-08T13:53:14.470Z,1.3,JPMorgan Chase,"Associate Banker (20 Hour) San Diego Downtown Center - San Diego, CA",complete_scan
+orc:jpmc:210813705,2026-12-09T20:03:44.398Z,2026-12-08T15:13:06.692Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Mission and Ocean Branch, San Francisco, CA",complete_scan
