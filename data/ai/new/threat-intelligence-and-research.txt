@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 6 open roles first found 24 hours before 2026-12-09 15:30 (UTC). Updated after each collection, about 4 times a day.
+# 6 open roles first found 24 hours before 2026-12-09 17:38 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Staff Software Engineering Manager, Threat Intelligence, DeepMind | Google | Mountain View, CA, USA; New York, NY, USA | onsite | base $262,000–$364,000 | category: Threat intelligence & research, Software & infrastructure engineering | level: Lead/principal | post date unknown | found 2026-12-09 | skills: Threat intelligence, Threat hunting, Red team / penetration testing, Fraud & trust and safety, Scripting (Python / PowerShell), Security program & strategy, Security clearance, Observability | https://www.google.com/about/careers/applications/jobs/results/80858473050317510-senior-staff-software-engineering-manager-threat-intelligence-deepmind
