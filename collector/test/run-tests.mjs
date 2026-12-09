@@ -1237,6 +1237,7 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   t('abroad title: EMEA / Japan / Canada with no US location are non-US', () => { assert.ok(foreignTitle('Partner Manager (EMEA)', ['Remote'])); assert.ok(foreignTitle('Head of Partnerships - Japan', [])); assert.ok(foreignTitle('Software Engineer - Canada', ['Remote'])); });
   t('abroad title: any US mention in the locations keeps it US', () => { assert.ok(!foreignTitle('Enterprise Account Executive, LATAM', ['United States'])); assert.ok(!foreignTitle('Solutions Engineer, Canada and Latin America', ['US Remote'])); assert.ok(!foreignTitle('Backend Engineer | Canada | Remote', ['Canada (Remote)', 'USA (Remote)'])); });
   t('abroad title: a US place in the title keeps it US; New Mexico is not Mexico', () => { assert.ok(!foreignTitle('Account Executive - LATAM (Miami)', ['Remote'])); assert.ok(!foreignTitle('Testing Psychologist - New Mexico', ['New Mexico'])); assert.ok(!foreignTitle('Sales Director - New York', ['Remote'])); });
+  t('abroad title: a region that includes the US keeps it US', () => { assert.ok(!foreignTitle('Manager, Americas and EMEA Payroll', [])); assert.ok(!foreignTitle('Sales Director - North America & Canada', [])); assert.ok(foreignTitle('Director, Security Operations - Zurich', [])); });
   t('abroad title: titles with no place are untouched', () => assert.ok(!foreignTitle('Product Marketing Manager', ['Remote'])));
 }
 {
@@ -1272,5 +1273,10 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   t('signals: a role lands in the week it was published, counted once', () => { assert.equal(a.n[sg.weeks.indexOf('2026-08-17')], 2); assert.equal(a.n[i], 1); });
   t('signals: "updated" dates, non-US roles and boards with no early history are left out', () => { assert.equal(sg.coverage.boards_left_out, 1); assert.equal(a.n.reduce((x, y) => x + y, 0), 3); });
   t('signals: older roles get more weight once closures are observed', () => assert.ok(a.est[sg.weeks.indexOf('2026-08-17')] >= a.n[sg.weeks.indexOf('2026-08-17')]));
+}
+{
+  // Roles whose details are carried forward from an earlier run get the abroad check again
+  const src = await readFile(new URL('../collect.mjs', import.meta.url), 'utf8');
+  t('reused roles: the abroad title check runs after carried-forward fields', () => { const i = src.indexOf('e2.details_from = pj.details_from'), k = src.indexOf('foreignTitle(e2.title', i); assert.ok(i > 0 && k > i && k - i < 400); });
 }
 console.log(`${pass} tests passed${process.exitCode ? ' (with failures)' : ''}`);

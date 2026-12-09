@@ -15,7 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Http } from './lib/http.mjs';
 import { ADAPTERS, AGGREGATORS, atsLinks } from './lib/adapters-server.mjs';
-import { enrichJob, weekWindow, relativePosted, norm, classifyFunctions, roleBlurb, BUILD_ID } from '../assets/shared/core.mjs';
+import { enrichJob, weekWindow, relativePosted, norm, classifyFunctions, roleBlurb, BUILD_ID, foreignTitle } from '../assets/shared/core.mjs';
 import { archiveRun } from './archive.mjs';
 import { writeTrends } from './trends.mjs';
 import { seedProbe } from './lib/seeds.mjs';
@@ -154,6 +154,8 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
       if (j.reuse) { // details were read on an earlier run: carry them forward instead of fetching again
         const pj = j.reuse; for (const k of REUSE) if (pj[k] !== undefined && k !== 'functions' && k !== 'eng_review' && k !== 'seniority') e2[k] = pj[k];
         e2.details_from = pj.details_from || pj.last_seen || null;
+        // re-check where the role is: carried-forward fields may predate a fix (e.g. "Director - Zurich" kept as US)
+        if (e2.us !== false && foreignTitle(e2.title, e2.locations || [])) { e2.us = false; e2.remote_us = false; }
       }
       return e2;
     });

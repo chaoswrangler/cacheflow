@@ -1,8 +1,8 @@
-import * as C from './shared/core.mjs?v=20261208i';
-import { CROSS, UNIVERSE } from './discovery.mjs?v=20261208i';
-import { extractResume, suggestFunctions } from './shared/resume.mjs?v=20261208i';
+import * as C from './shared/core.mjs?v=20261208j';
+import { CROSS, UNIVERSE } from './discovery.mjs?v=20261208j';
+import { extractResume, suggestFunctions } from './shared/resume.mjs?v=20261208j';
 document.documentElement.dataset.build = C.BUILD_ID;
-import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=20261208i';
+import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=20261208j';
 
 /* ============================================================ state */
 const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || C.TZ;
@@ -219,7 +219,7 @@ async function renderTrends() {
   const tabs = [['summary', 'Summary'], ['signals', 'Signals'], ['industries', 'Industries'], ['roles', 'Job categories'], ['ai', 'AI'], ['employers', 'Employers'], ['pay', 'Pay & skills'], ['method', 'Method']];
 
   const summary = section('summary', `Week of ${h ? wk(h.week) : '—'}: the brief`, '',
-    (take.length ? `<div class="tp-tools"><button type="button" class="linkbtn" data-copytp="1">Copy talking points</button><span class="tp-copied" hidden>Copied</span></div><ol class="tp-take">${take.slice(0, 6).map(x => `<li><div class="st"><b>${esc(x.stat || '')}</b><small>${esc(x.sl || '')}</small></div><div class="a">${esc(x.a)}</div><div class="b">${esc(x.b)}</div>${x.so ? `<div class="so"><span>So what</span>${esc(x.so)}</div>` : ''}</li>`).join('')}</ol>` : '') + yours +
+    (take.length ? `<div class="tp-tools"><button type="button" class="linkbtn" data-copytp="1">Copy talking points</button><span class="tp-copied" hidden>Copied</span></div><ol class="tp-take">${take.slice(0, 6).map(x => `<li><div class="st"><b>${esc(x.stat || '')}</b><small>${esc(x.sl || '')}</small></div><div class="a">${esc(x.a)}</div><div class="b">${esc(x.b)}</div>${x.so ? `<div class="so">${esc(x.so)}</div>` : ''}</li>`).join('')}</ol>` : '') + yours +
     (h ? `<div class="tp-kpis">` +
       kpi(num(h.new_roles), `New roles, week of ${wk(h.week)}`, `${chg(h.change_vs_prior_avg_pct)} vs prior weeks`) +
       kpi(`${h.ai_any_share ?? '—'}%`, 'New roles involving AI', `${chg(pts(h.ai_any_share, h.ai_any_share_prior_avg)).replace('%', ' pts')} vs prior weeks`) +
@@ -366,7 +366,7 @@ async function renderTrends() {
     if (e.target.closest('[data-scall]')) { S.trAll = !S.trAll; renderTrends(); return; }
     if (e.target.closest('[data-copytp]')) {
       const strip = x => String(x).replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
-      const text = [`MARKET PULSE · week of ${h ? wk(h.week) : ''} (Cache Flow, ${built})`, '', ...take.slice(0, 6).map((x, i) => `${i + 1}. ${x.a} [${x.stat} ${x.sl}]\n   ${x.b}${x.so ? `\n   So what: ${x.so}` : ''}`),
+      const text = [`MARKET PULSE · week of ${h ? wk(h.week) : ''} (Cache Flow, ${built})`, '', ...take.slice(0, 6).map((x, i) => `${i + 1}. ${x.a} [${x.stat} ${x.sl}]\n   ${x.b}${x.so ? `\n   ${x.so}` : ''}`),
         '', `Source: Cache Flow archive of US job postings; weekly figures use the same ${t.panel_sources} employer boards every week.${early ? ` Caveat: only ${full.length} full weeks of history, so read directions, not exact sizes.` : ''}`].join('\n');
       navigator.clipboard?.writeText(text).then(() => { const c = box.querySelector('.tp-copied'); if (c) { c.hidden = false; setTimeout(() => { c.hidden = true; }, 1800); } }).catch(() => {});
     }
@@ -1344,7 +1344,7 @@ function wireMatches() {
   { // prompt for your own AI
     const dlg = $('#promptDlg');
     const build = async () => {
-      const { buildPrompt } = await import('./prompt.mjs?v=20261208i');
+      const { buildPrompt } = await import('./prompt.mjs?v=20261208j');
       const typeLabels = Object.fromEntries(Object.entries(EMP_TYPE).map(([k, v]) => [k, v.label]));
       const pv = $('#pdEmp').value;
       const txt = buildPrompt({ crit: S.crit, profile: S.profile, registry: S.registry, track: Object.fromEntries(Object.keys(S.track).map(u => [u, { s: stOf(u) }])), jobs: S.jobs, typeLabels,

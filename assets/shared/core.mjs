@@ -597,7 +597,8 @@ export function abroadFirst(locations = []) {
 // ATS defaults to. A title that also names a US place ("LATAM (Miami)") stays US.
 export function foreignTitle(title = '', locations = []) {
   const segs = String(title).split(/\s[-–—|]\s|[(),/]|:\s/).slice(1).join(' | ').replace(/\bnew mexico\b/gi, ' ');
-  if (!segs.trim() || !FOREIGN_RE.test(segs) || US_MARK.test(segs) || classifyWorkplace({ locations: [segs] }).us === true) return false;
+  // regions that include the US ("Americas", "North America", "Global") keep it open to a US role
+  if (!segs.trim() || !FOREIGN_RE.test(segs) || US_MARK.test(segs) || /\b(americas|north america|n\. ?america|global|worldwide)\b/i.test(segs) || classifyWorkplace({ locations: [segs] }).us === true) return false;
   // any US mention among the locations ("US Remote", "USA (Remote)", "United States", a US city) keeps it a US role
   return !splitLocs(locations).some(l => US_MARK.test(l) || classifyWorkplace({ locations: [l] }).us === true);
 }
