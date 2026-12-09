@@ -1,7 +1,7 @@
 // Cache Flow LCARS widgets for the Matches page: intro chips, THIS WEEK summary, Target Array (category bands,
 // fit rings, targets, leader cards, telemetry, key, signal log), Hunt command palette (Ctrl/⌘ K or /) and keyboard
 // tracking (J/K, Enter, T/A/D, Esc). Fed by app.js with live matches; the array's filters also filter the results table.
-import * as C from './shared/core.mjs?v=20261208j';
+import * as C from './shared/core.mjs?v=2.0.0';
 
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -124,6 +124,8 @@ export function initWidgets(hooks) {
   // results header pill on the controls panel
   const ctl = $('#q')?.closest('.panel');
   if (ctl) { ctl.classList.add('lcw-results'); ctl.insertAdjacentHTML('afterbegin', `<div class="lsh" style="margin-bottom:14px"><span class="pill b1" id="resh">RESULTS</span><span class="line"><i></i></span><span class="code" id="lcwResCode"></span><span class="via"></span></div>`); }
+  // the criteria summary and its button sit on the results panel, right above the list they shape
+  const chips = $('#lcwChips'); if (ctl && chips) { chips.classList.add('in-results'); ctl.querySelector('.lsh')?.insertAdjacentElement('afterend', chips); }
   // discover banner
   const fs = $('#findsBox > summary');
   if (fs) { fs.classList.add('lcw-disc'); const sum = $('#findsSum'); fs.innerHTML = '<span class="dtag">DISCOVER</span><span class="txt"><b>Employers you may not know</b> · </span><span class="go" aria-hidden="true">EXPAND ▾</span>'; fs.querySelector('.txt').appendChild(sum); $('#findsBox').classList.add('discover'); }

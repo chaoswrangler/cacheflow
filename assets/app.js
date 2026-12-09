@@ -1,8 +1,9 @@
-import * as C from './shared/core.mjs?v=20261208j';
-import { CROSS, UNIVERSE } from './discovery.mjs?v=20261208j';
-import { extractResume, suggestFunctions } from './shared/resume.mjs?v=20261208j';
+import * as C from './shared/core.mjs?v=2.0.0';
+import { CROSS, UNIVERSE } from './discovery.mjs?v=2.0.0';
+import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.0.0';
 document.documentElement.dataset.build = C.BUILD_ID;
-import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=20261208j';
+if (document.getElementById('appVersion')) document.getElementById('appVersion').textContent = `Cache Flow v${C.VERSION}`;
+import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=2.0.0';
 
 /* ============================================================ state */
 const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || C.TZ;
@@ -1238,7 +1239,7 @@ function renderMatches() {
   const limit = S.showN || 200;
   ms.slice(0, limit).forEach((m, i) => { m._n = i + 1; });
   const th = (k, l, cls = '') => `<th class="${cls} ${key === k ? 'sorted' : ''}" data-sort="${k}">${l}${key === k ? (dir < 0 ? ' ▾' : ' ▴') : ''}</th>`;
-  $('#jobGroups').innerHTML = searchNote + findsNote + empNote + (ms.length ? `<div class="mt-wrap"><table class="mt"><thead><tr><th class="c-num">#</th><th class="c-save"></th>${th('role', 'Company / Role')}${th('base', 'Base pay', 'c-base')}${th('loc', 'Location', 'c-loc')}${th('posted', 'Posted', 'c-date')}${th('source', 'Source', 'c-src')}${th('score', 'Score', 'c-score')}<th class="c-act"></th></tr></thead><tbody>` +
+  $('#jobGroups').innerHTML = searchNote + findsNote + empNote + (ms.length ? `<div class="mt-wrap"><table class="mt"><thead><tr><th class="c-num">#</th><th class="c-save"></th>${th('role', 'Company / Role')}<th class="c-base ${key === 'base' || key === 'top' ? 'sorted' : ''}"><span data-sort="base">Base pay</span><span class="subsort"><button type="button" data-sort="base" class="${key === 'base' ? 'on' : ''}" title="Sort by where the range starts">start${key === 'base' ? (dir < 0 ? ' ▾' : ' ▴') : ''}</button><button type="button" data-sort="top" class="${key === 'top' ? 'on' : ''}" title="Sort by the top of the range">top${key === 'top' ? (dir < 0 ? ' ▾' : ' ▴') : ''}</button></span></th>${th('loc', 'Location', 'c-loc')}${th('posted', 'Posted', 'c-date')}${th('source', 'Source', 'c-src')}${th('score', 'Score', 'c-score')}<th class="c-act"></th></tr></thead><tbody>` +
       (S.groupBy ? groupedRows(ms.slice(0, limit)) : ms.slice(0, limit).map(jobRow).join('')) + `</tbody></table></div>` + (ms.length > limit ? `<div class="row" style="justify-content:center;margin-top:14px"><button class="btn sec sm" id="moreRows">Show ${Math.min(200, ms.length - limit)} more of ${ms.length - limit}</button></div>` : '')
     : STATUS[stSel] ? `<div class="empty-state"><b>NOTHING MARKED “${esc(STATUS[stSel].label.toUpperCase())}”</b>Use the ○ button at the left of any row, or the buttons in a row's details, to set Applied, To do or Not interested.</div>`
     : S.empOnly && !S.empFromFinds ? `<div class="empty-state"><b>NO OPEN US ROLES FROM ${esc(S.empOnly.toUpperCase())}</b>Nothing open in the US was collected for this employer. The note above says why; its job board link checks it directly.</div>`
@@ -1323,7 +1324,7 @@ function wireMatches() {
     S.sort = { key: k, dir: cur.key === k ? -cur.dir : -1 }; store.set('sort', S.sort); renderMatches(); });
   $('#tierChips').addEventListener('click', e => { if (e.target.closest('[data-clearemp]')) { S.empOnly = null; S.empFromFinds = false; if ($('#empPick')) $('#empPick').value = ''; S.showN = 200; renderMatches(); return; } const c = e.target.closest('[data-tier]'); if (!c) return; S.tierSel = c.dataset.tier; S.showN = 200; renderMatches(); });
   $('#jobGroups').addEventListener('click', e => {
-    const h = e.target.closest('th[data-sort]');
+    const h = e.target.closest('thead [data-sort]');
     if (h) { const k = h.dataset.sort; const cur = S.sort || { key: 'score', dir: -1 }; S.sort = { key: k, dir: cur.key === k ? -cur.dir : (['role', 'employer', 'source'].includes(k) ? 1 : -1) }; store.set('sort', S.sort); renderMatches(); return; }
     if (e.target.id === 'moreRows') { S.showN = (S.showN || 200) + 200; renderMatches(); return; }
     const g = e.target.closest('tr.mt-group');
@@ -1344,7 +1345,7 @@ function wireMatches() {
   { // prompt for your own AI
     const dlg = $('#promptDlg');
     const build = async () => {
-      const { buildPrompt } = await import('./prompt.mjs?v=20261208j');
+      const { buildPrompt } = await import('./prompt.mjs?v=2.0.0');
       const typeLabels = Object.fromEntries(Object.entries(EMP_TYPE).map(([k, v]) => [k, v.label]));
       const pv = $('#pdEmp').value;
       const txt = buildPrompt({ crit: S.crit, profile: S.profile, registry: S.registry, track: Object.fromEntries(Object.keys(S.track).map(u => [u, { s: stOf(u) }])), jobs: S.jobs, typeLabels,

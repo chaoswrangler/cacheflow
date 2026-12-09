@@ -197,8 +197,8 @@ details>summary{font-family:var(--sans)}
 /* intro under the page title */
 .prof{display:flex;align-items:center;gap:8px;margin:10px 0 0;font:500 12px var(--mono);letter-spacing:.06em;color:var(--mut)}
 .prof .pdot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 10px #5FF0B0}
-.sec-head .crit{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:16px}
-.sec-head .crit .chip{display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;background:var(--ln2);border:1px solid var(--line);font:400 13px var(--sans);color:var(--tx);letter-spacing:0;text-transform:none}
+#lcwChips{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:16px}
+#lcwChips .chip{display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;background:var(--ln2);border:1px solid var(--line);font:400 13px var(--sans);color:var(--tx);letter-spacing:0;text-transform:none}
 .kbd{font:500 11px var(--mono);padding:2px 6px;border-radius:5px;border:1px solid var(--L3);color:var(--tx2);background:var(--bg)}
 .btn.lc{background:linear-gradient(135deg,#2A4F9F,#1F3D7C)!important;border-color:#2B4F9E!important;color:var(--ink)!important;font:600 15px var(--lc)!important;letter-spacing:.14em!important}
 
@@ -402,7 +402,7 @@ details.panel>summary{min-height:46px;padding:0 16px!important;display:flex;alig
   .mk{min-width:0;flex:1 1 auto}.mk-t{min-width:0}.mk-t small{overflow:hidden;text-overflow:ellipsis}
   .menu{flex:0 0 auto}
   .gates{flex-wrap:wrap}.gates button{min-width:48px;padding:0 10px}
-  .sec-head .crit .btn.lc{width:100%}
+  #lcwChips .btn.lc{width:100%}
 }
 
 /* ================================================= drawers: search criteria + role detail */
@@ -652,7 +652,7 @@ main,.hud-top{z-index:5}
   .msortbar{top:var(--hudh,72px)!important;z-index:30!important;background:#050C19!important;margin:14px -16px 0!important}
   .mt th{top:var(--hudh,72px)!important}
   .sec-head h2{font-size:34px!important}
-  .sec-head .crit .chip{font-size:12.5px;padding:5px 10px}
+  #lcwChips .chip{font-size:12.5px;padding:5px 10px}
   .big .n strong{font-size:64px!important}
   .big .n span{font-size:18px}
   .lcw .panel{padding:18px 16px 20px}
@@ -867,3 +867,11 @@ main,.hud-top{z-index:5}
 .tp-grid>*,.tp-grid3>*{min-width:0}
 #view-trends .tr-tbl td.r,#view-trends .tr-tbl th.r{white-space:nowrap}
 .tp-grid .tr-tbl th,.tp-grid .tr-tbl td{padding-left:8px;padding-right:8px}
+
+#lcwChips.in-results{margin:0 0 14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+#lcwChips.in-results .btn.lc{margin-left:auto}
+.mt th.c-base .subsort{display:flex;gap:4px;margin-top:5px}
+.mt th.c-base .subsort button{font:500 10.5px var(--sans);letter-spacing:.04em;text-transform:none;color:var(--t3);background:none;border:1px solid var(--line2);border-radius:999px;padding:2px 8px;cursor:pointer}
+.mt th.c-base .subsort button.on,.mt th.c-base .subsort button:hover{color:var(--t1);border-color:var(--b2)}
+.mt th.c-base>span[data-sort]{cursor:pointer}
+.about-ver{font:13px var(--sans);color:var(--t3);margin:14px 0 0}
