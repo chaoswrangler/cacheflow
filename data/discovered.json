@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T02:20:25.575Z",
+ "updated_at": "2026-12-10T11:13:03.071Z",
  "employers": [
   {
    "employer": "Slash",
@@ -6043,7 +6043,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 5 postings; ownership: postings name Token Security.",
       "date": "2026-12-10"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -6197,7 +6198,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 5 postings; ownership: linked from greynoise.io.",
       "date": "2026-12-10"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -6227,7 +6229,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 18 postings; ownership: linked from censys.com.",
       "date": "2026-12-10"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -6287,7 +6290,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 67 postings; ownership: linked from tanium.com.",
       "date": "2026-12-10"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -6376,6 +6380,186 @@
      "verification": {
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 20 postings; ownership: postings mention saviynt.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Ping Identity",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://pingidentity.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:pingidentity",
+     "ats": "greenhouse",
+     "slug": "pingidentity",
+     "board_url": "https://job-boards.greenhouse.io/pingidentity",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 65 postings; ownership: postings mention pingidentity.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Jamf",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://jamf.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:jamf",
+     "ats": "greenhouse",
+     "slug": "jamf",
+     "board_url": "https://job-boards.greenhouse.io/jamf",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 33 postings; ownership: linked from jamf.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Conifers",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://conifers.ai",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:conifersaicareers",
+     "ats": "greenhouse",
+     "slug": "conifersaicareers",
+     "board_url": "https://job-boards.greenhouse.io/conifersaicareers",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 5 postings; ownership: linked from conifers.ai.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Andesite",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://andesite.ai",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:andesite",
+     "ats": "greenhouse",
+     "slug": "andesite",
+     "board_url": "https://job-boards.greenhouse.io/andesite",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 6 postings; ownership: linked from andesite.ai.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "RunSybil",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://runsybil.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:runsybiljobs",
+     "ats": "ashby",
+     "slug": "runsybil-jobs",
+     "board_url": "https://jobs.ashbyhq.com/runsybil-jobs",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 6 postings; ownership: linked from runsybil.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Irregular",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://irregular.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:irregular",
+     "ats": "ashby",
+     "slug": "Irregular",
+     "board_url": "https://jobs.ashbyhq.com/Irregular",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 11 postings; ownership: linked from irregular.com.",
       "date": "2026-12-10"
      }
     }

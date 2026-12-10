@@ -1,5 +1,5 @@
 {
- "next": 40,
+ "next": 0,
  "checked": {
   "rescale": {
    "at": "2026-11-20T04:21:49.368Z",
@@ -7722,12 +7722,136 @@
     "greenhouse:saviynt=404",
     "lever:saviynt=20 jobs"
    ]
+  },
+  "pingidentity": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "greenhouse:pingidentity",
+   "tried": [
+    "ashby:pingidentity=404",
+    "greenhouse:pingidentity=65 jobs"
+   ]
+  },
+  "jamf": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "greenhouse:jamf",
+   "tried": [
+    "greenhouse:jamf=33 jobs"
+   ]
+  },
+  "simbian": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:simbian=404",
+    "greenhouse:simbian=404",
+    "lever:simbian=404"
+   ]
+  },
+  "conifers": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "greenhouse:conifersaicareers",
+   "tried": [
+    "greenhouse:conifersaicareers=5 jobs"
+   ]
+  },
+  "commandzero": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:commandzero=404",
+    "greenhouse:commandzero=404",
+    "lever:commandzero=404",
+    "ashby:command-zero=404",
+    "greenhouse:command-zero=404",
+    "lever:command-zero=404",
+    "ashby:cmdzero=404",
+    "greenhouse:cmdzero=404"
+   ]
+  },
+  "andesite": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "greenhouse:andesite",
+   "tried": [
+    "greenhouse:andesite=6 jobs"
+   ]
+  },
+  "qevlarai": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:qevlarai=404",
+    "greenhouse:qevlarai=404",
+    "lever:qevlarai=404",
+    "ashby:qevlar-ai=404",
+    "greenhouse:qevlar-ai=404",
+    "lever:qevlar-ai=404",
+    "ashby:qevlar=404",
+    "greenhouse:qevlar=404"
+   ]
+  },
+  "runsybil": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "ashby:runsybil-jobs",
+   "tried": [
+    "ashby:runsybil-jobs=6 jobs"
+   ]
+  },
+  "irregular": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "ashby:Irregular",
+   "tried": [
+    "ashby:Irregular=11 jobs"
+   ]
+  },
+  "grayswan": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:Gray=404"
+   ]
+  },
+  "lassosecurity": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:lassosecurity=404",
+    "greenhouse:lassosecurity=404",
+    "lever:lassosecurity=404",
+    "ashby:lasso-security=404",
+    "greenhouse:lasso-security=404",
+    "lever:lasso-security=404",
+    "ashby:lasso=404",
+    "greenhouse:lasso=404"
+   ]
+  },
+  "mindgard": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:mindgard=404",
+    "greenhouse:mindgard=404",
+    "lever:mindgard=404"
+   ]
+  },
+  "pillarsecurity": {
+   "at": "2026-12-10T11:13:03.071Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:pillarsecurity=404",
+    "greenhouse:pillarsecurity=404",
+    "lever:pillarsecurity=404",
+    "ashby:pillar-security=404",
+    "greenhouse:pillar-security=404",
+    "lever:pillar-security=404",
+    "ashby:pillar=404",
+    "greenhouse:pillar=404"
+   ]
   }
  },
- "updated_at": "2026-12-10T02:20:25.575Z",
+ "updated_at": "2026-12-10T11:13:03.071Z",
  "progress": {
-  "seeds": 838,
-  "checked": 830,
-  "found": 212
+  "seeds": 829,
+  "checked": 843,
+  "found": 218
  }
 }
