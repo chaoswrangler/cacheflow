@@ -1,5 +1,5 @@
 {
- "next": 762,
+ "next": 40,
  "checked": {
   "rescale": {
    "at": "2026-11-20T04:21:49.368Z",
@@ -7356,12 +7356,378 @@
     "greenhouse:avalor=404",
     "lever:avalor=404"
    ]
+  },
+  "anrok": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "ashby:anrok",
+   "tried": [
+    "ashby:anrok=9 jobs"
+   ]
+  },
+  "compa": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "ashby:compa",
+   "tried": [
+    "ashby:compa=5 jobs"
+   ]
+  },
+  "opal": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "ashby:Opal",
+   "tried": [
+    "ashby:Opal=10 jobs"
+   ]
+  },
+  "oxsecurity": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:oxsecurity=404",
+    "greenhouse:oxsecurity=404",
+    "lever:oxsecurity=404",
+    "ashby:ox-security=404",
+    "greenhouse:ox-security=404",
+    "lever:ox-security=404"
+   ]
+  },
+  "queryai": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:queryai=404",
+    "greenhouse:queryai=404",
+    "lever:queryai=404",
+    "ashby:query=404",
+    "greenhouse:query=404",
+    "lever:query=404"
+   ]
+  },
+  "resourcely": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:resourcely=404",
+    "greenhouse:resourcely=404",
+    "lever:resourcely=404"
+   ]
+  },
+  "secondfrontsystems": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "ashby:Second-Front-Systems",
+   "tried": [
+    "ashby:Second-Front-Systems=22 jobs"
+   ]
+  },
+  "terratrue": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:terratrue=404",
+    "greenhouse:terratrue=404",
+    "lever:terratrue=404"
+   ]
+  },
+  "tokensecurity": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "greenhouse:tokensecurity",
+   "tried": [
+    "ashby:tokensecurity=404",
+    "greenhouse:tokensecurity=5 jobs"
+   ]
+  },
+  "trustarc": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "lever:trustarc",
+   "tried": [
+    "lever:trustarc=1 jobs"
+   ]
+  },
+  "nomasecurity": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:nomasecurity=404",
+    "greenhouse:nomasecurity=404",
+    "lever:nomasecurity=404",
+    "ashby:noma-security=404",
+    "greenhouse:noma-security=404",
+    "lever:noma-security=404",
+    "ashby:noma=404",
+    "greenhouse:noma=404"
+   ]
+  },
+  "witnessai": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "ashby:witnessai",
+   "tried": [
+    "ashby:witnessai=10 jobs"
+   ]
+  },
+  "prophetsecurity": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "ashby:prophet-security",
+   "tried": [
+    "ashby:prophetsecurity=404",
+    "greenhouse:prophetsecurity=404",
+    "lever:prophetsecurity=404",
+    "ashby:prophet-security=10 jobs"
+   ]
+  },
+  "hippocraticai": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "ashby:Hippocratic AI",
+   "tried": [
+    "ashby:Hippocratic AI=53 jobs"
+   ]
+  },
+  "intel471": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:intel471=404",
+    "greenhouse:intel471=404",
+    "lever:intel471=404",
+    "ashby:intel-471=404",
+    "greenhouse:intel-471=404",
+    "lever:intel-471=404"
+   ]
+  },
+  "zerofox": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:zerofox=404",
+    "greenhouse:zerofox=404",
+    "lever:zerofox=404"
+   ]
+  },
+  "silentpush": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:silentpush=404",
+    "greenhouse:silentpush=404",
+    "lever:silentpush=404",
+    "ashby:silent-push=404",
+    "greenhouse:silent-push=404",
+    "lever:silent-push=404"
+   ]
+  },
+  "domaintools": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:domaintools=404",
+    "greenhouse:domaintools=404",
+    "lever:domaintools=404"
+   ]
+  },
+  "teamcymru": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:teamcymru=404",
+    "greenhouse:teamcymru=404",
+    "lever:teamcymru=404",
+    "ashby:team-cymru=404",
+    "greenhouse:team-cymru=404",
+    "lever:team-cymru=404"
+   ]
+  },
+  "greynoise": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "greenhouse:greynoiseintelligence",
+   "tried": [
+    "greenhouse:greynoiseintelligence=5 jobs"
+   ]
+  },
+  "censys": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "greenhouse:censys",
+   "tried": [
+    "greenhouse:censys=18 jobs"
+   ]
+  },
+  "anomali": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "lever:anomali",
+   "tried": [
+    "ashby:anomali=404",
+    "greenhouse:anomali=404",
+    "lever:anomali=4 jobs"
+   ]
+  },
+  "threatconnect": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:threatconnect=404",
+    "greenhouse:threatconnect=404",
+    "lever:threatconnect=404"
+   ]
+  },
+  "chainalysis": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:chainalysis=404",
+    "greenhouse:chainalysis=404",
+    "lever:chainalysis=404"
+   ]
+  },
+  "binarly": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:binarly=404",
+    "greenhouse:binarly=404",
+    "lever:binarly=404"
+   ]
+  },
+  "intezer": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:intezer=404",
+    "greenhouse:intezer=404",
+    "lever:intezer=404"
+   ]
+  },
+  "arcticwolf": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:arcticwolf=404",
+    "greenhouse:arcticwolf=404",
+    "lever:arcticwolf=404",
+    "ashby:arctic-wolf=404",
+    "greenhouse:arctic-wolf=404",
+    "lever:arctic-wolf=404"
+   ]
+  },
+  "reliaquest": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:reliaquest=404",
+    "greenhouse:reliaquest=404",
+    "lever:reliaquest=404"
+   ]
+  },
+  "hunters": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:hunters=404",
+    "greenhouse:hunters=404",
+    "lever:hunters=404"
+   ]
+  },
+  "panther": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:panther=404",
+    "greenhouse:panther=404",
+    "lever:panther=404"
+   ]
+  },
+  "tanium": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "greenhouse:tanium",
+   "tried": [
+    "greenhouse:tanium=67 jobs"
+   ]
+  },
+  "varonis": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:varonis=404",
+    "greenhouse:varonis=404",
+    "lever:varonis=404"
+   ]
+  },
+  "akamai": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:akamai=404",
+    "greenhouse:akamai=404",
+    "lever:akamai=404"
+   ]
+  },
+  "claroty": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:claroty=404",
+    "greenhouse:claroty=404",
+    "lever:claroty=404"
+   ]
+  },
+  "sysdig": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "lever:sysdig",
+   "tried": [
+    "ashby:sysdig=404",
+    "greenhouse:sysdig=404",
+    "lever:sysdig=20 jobs"
+   ]
+  },
+  "aquasecurity": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:aquasecurity=404",
+    "greenhouse:aquasecurity=404",
+    "lever:aquasecurity=404",
+    "ashby:aqua-security=404",
+    "greenhouse:aqua-security=404",
+    "lever:aqua-security=404",
+    "ashby:aquasec=404",
+    "greenhouse:aquasec=404"
+   ]
+  },
+  "checkmarx": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:checkmarx=404",
+    "greenhouse:checkmarx=404",
+    "lever:checkmarx=404"
+   ]
+  },
+  "gitguardian": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "not_found",
+   "tried": [
+    "ashby:gitguardian=404",
+    "greenhouse:gitguardian=404",
+    "lever:gitguardian=404"
+   ]
+  },
+  "teleport": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "ashby:goteleport",
+   "tried": [
+    "ashby:goteleport=29 jobs"
+   ]
+  },
+  "saviynt": {
+   "at": "2026-12-10T02:20:25.575Z",
+   "result": "lever:saviynt",
+   "tried": [
+    "ashby:saviynt=404",
+    "greenhouse:saviynt=404",
+    "lever:saviynt=20 jobs"
+   ]
   }
  },
- "updated_at": "2026-12-09T22:59:25.102Z",
+ "updated_at": "2026-12-10T02:20:25.575Z",
  "progress": {
-  "seeds": 785,
-  "checked": 790,
-  "found": 196
+  "seeds": 838,
+  "checked": 830,
+  "found": 212
  }
 }

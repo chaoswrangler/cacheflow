@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-09T22:59:25.102Z",
+ "updated_at": "2026-12-10T02:20:25.575Z",
  "employers": [
   {
    "employer": "Slash",
@@ -5888,6 +5888,495 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-11-25: board reachable with 1 postings; ownership: linked from trustmi.ai.",
       "date": "2026-11-25"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "Anrok",
+   "sector": "Fintech & financial services",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://anrok.com",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:anrok",
+     "ats": "ashby",
+     "slug": "anrok",
+     "board_url": "https://jobs.ashbyhq.com/anrok",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 9 postings; ownership: postings mention anrok.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "Compa",
+   "sector": "Fintech & financial services",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://trycompa.com",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:compa",
+     "ats": "ashby",
+     "slug": "compa",
+     "board_url": "https://jobs.ashbyhq.com/compa",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 5 postings; ownership: linked from trycompa.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "Opal",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://opal.dev",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:opal",
+     "ats": "ashby",
+     "slug": "Opal",
+     "board_url": "https://jobs.ashbyhq.com/Opal",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 10 postings; ownership: linked from opal.dev.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "Second Front Systems",
+   "sector": "Industrial, mobility & govtech",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://secondfront.com",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:secondfrontsystems",
+     "ats": "ashby",
+     "slug": "Second-Front-Systems",
+     "board_url": "https://jobs.ashbyhq.com/Second-Front-Systems",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 22 postings; ownership: linked from secondfront.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "Token Security",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://token.security",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "gh:tokensecurity",
+     "ats": "greenhouse",
+     "slug": "tokensecurity",
+     "board_url": "https://job-boards.greenhouse.io/tokensecurity",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 5 postings; ownership: postings name Token Security.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "TrustArc",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://trustarc.com",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "lever:trustarc",
+     "ats": "lever",
+     "slug": "trustarc",
+     "board_url": "https://jobs.lever.co/trustarc",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 1 postings; ownership: linked from trustarc.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "WitnessAI",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://witness.ai",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:witnessai",
+     "ats": "ashby",
+     "slug": "witnessai",
+     "board_url": "https://jobs.ashbyhq.com/witnessai",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 10 postings; ownership: linked from witness.ai.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "Prophet Security",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://prophetsecurity.ai",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:prophetsecurity",
+     "ats": "ashby",
+     "slug": "prophet-security",
+     "board_url": "https://jobs.ashbyhq.com/prophet-security",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 10 postings; ownership: postings name Prophet Security.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "repairs": true,
+   "employer": "Hippocratic AI",
+   "sector": "AI",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://hippocraticai.com",
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: current job board found automatically (the old one stopped working)."
+   ],
+   "sources": [
+    {
+     "id": "ashby:hippocraticai",
+     "ats": "ashby",
+     "slug": "Hippocratic AI",
+     "board_url": "https://jobs.ashbyhq.com/Hippocratic%20AI",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 53 postings; ownership: linked from hippocraticai.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "GreyNoise",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://greynoise.io",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:greynoiseintelligence",
+     "ats": "greenhouse",
+     "slug": "greynoiseintelligence",
+     "board_url": "https://job-boards.greenhouse.io/greynoiseintelligence",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 5 postings; ownership: linked from greynoise.io.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Censys",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://censys.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:censys",
+     "ats": "greenhouse",
+     "slug": "censys",
+     "board_url": "https://job-boards.greenhouse.io/censys",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 18 postings; ownership: linked from censys.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Anomali",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://anomali.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "lever:anomali",
+     "ats": "lever",
+     "slug": "anomali",
+     "board_url": "https://jobs.lever.co/anomali",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 4 postings; ownership: postings mention anomali.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Tanium",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://tanium.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:tanium",
+     "ats": "greenhouse",
+     "slug": "tanium",
+     "board_url": "https://job-boards.greenhouse.io/tanium",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 67 postings; ownership: linked from tanium.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Sysdig",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://sysdig.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "lever:sysdig",
+     "ats": "lever",
+     "slug": "sysdig",
+     "board_url": "https://jobs.lever.co/sysdig",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 20 postings; ownership: postings name Sysdig.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Teleport",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://goteleport.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:goteleport",
+     "ats": "ashby",
+     "slug": "goteleport",
+     "board_url": "https://jobs.ashbyhq.com/goteleport",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 29 postings; ownership: linked from goteleport.com.",
+      "date": "2026-12-10"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Saviynt",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": null,
+   "size_source": null,
+   "seed_source": "request",
+   "seed_url": null,
+   "careers_url": "https://saviynt.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the requested employers seed list."
+   ],
+   "sources": [
+    {
+     "id": "lever:saviynt",
+     "ats": "lever",
+     "slug": "saviynt",
+     "board_url": "https://jobs.lever.co/saviynt",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-10: board reachable with 20 postings; ownership: postings mention saviynt.com.",
+      "date": "2026-12-10"
      }
     }
    ]
