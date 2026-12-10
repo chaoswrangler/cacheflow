@@ -1239,7 +1239,9 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   const { ADAPTERS, VERSION } = await import('../../assets/shared/core.mjs');
   const readme = await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'README.md'), 'utf8');
   const changelog = await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'CHANGELOG.md'), 'utf8');
-  t('version: README and CHANGELOG name the current version', () => { assert.ok(readme.includes(`**Current version: ${VERSION}**`), 'README'); assert.ok(changelog.includes(`## ${VERSION} (`), 'CHANGELOG'); });
+  const { versionBadge } = await import('../badge.mjs');
+  const badge = await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'assets', 'badge-version.svg'), 'utf8');
+  t('version: README badge, badge file and CHANGELOG all show the current version', () => { assert.ok(readme.includes(`[![version v${VERSION}](assets/badge-version.svg)](CHANGELOG.md)`), 'README badge'); assert.equal(badge, versionBadge(), 'run node collector/badge.mjs'); assert.ok(!/https?:\/\/(?!www\.w3\.org)/.test(badge), 'badge loads nothing external'); assert.ok(changelog.includes(`## ${VERSION} (`), 'CHANGELOG'); });
   for (const [region, host] of [[undefined, 'https://api.lever.co/'], ['eu', 'https://api.eu.lever.co/']]) {
     const seen = []; await ADAPTERS.lever({ id: 'lever:q', ats: 'lever', slug: 'q', region }, { employer: 'Q' }, { json: async u => { seen.push(u); return { ok: true, status: 200, data: [] }; } });
     t(`lever: ${region || 'US'} board reads ${host}`, () => assert.ok(seen[0].startsWith(host + 'v0/postings/q'), seen[0]));

@@ -1,9 +1,9 @@
-import * as C from './shared/core.mjs?v=2.1.1';
-import { CROSS, UNIVERSE } from './discovery.mjs?v=2.1.1';
-import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.1.1';
+import * as C from './shared/core.mjs?v=2.1.2';
+import { CROSS, UNIVERSE } from './discovery.mjs?v=2.1.2';
+import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.1.2';
 document.documentElement.dataset.build = C.BUILD_ID;
 if (document.getElementById('appVersion')) document.getElementById('appVersion').textContent = `Cache Flow v${C.VERSION}`;
-import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=2.1.1';
+import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=2.1.2';
 
 /* ============================================================ state */
 const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || C.TZ;
@@ -1350,7 +1350,7 @@ function wireMatches() {
   { // prompt for your own AI
     const dlg = $('#promptDlg');
     const build = async () => {
-      const { buildPrompt } = await import('./prompt.mjs?v=2.1.1');
+      const { buildPrompt } = await import('./prompt.mjs?v=2.1.2');
       const typeLabels = Object.fromEntries(Object.entries(EMP_TYPE).map(([k, v]) => [k, v.label]));
       const pv = $('#pdEmp').value;
       const txt = buildPrompt({ crit: S.crit, profile: S.profile, registry: S.registry, track: Object.fromEntries(Object.keys(S.track).map(u => [u, { s: stOf(u) }])), jobs: S.jobs, typeLabels,

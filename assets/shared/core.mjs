@@ -2,7 +2,7 @@
 // Everything that decides "is this base pay", "is NY eligible", "which function" lives in one place
 // so the collector and the live browser check can never disagree.
 
-export const VERSION = '2.1.1'; // Cache Flow release: major.minor.patch (see CHANGELOG.md)
+export const VERSION = '2.1.2'; // Cache Flow release: major.minor.patch (see CHANGELOG.md)
 export const BUILD_ID = `${VERSION}+f6342b655bb2dd28`; // version plus build stamp, written into every data file the collector writes
 export const TZ = 'America/New_York'; // collector default; the app passes the viewer's own time zone
 
