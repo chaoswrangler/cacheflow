@@ -2,7 +2,7 @@
 // Everything that decides "is this base pay", "is NY eligible", "which function" lives in one place
 // so the collector and the live browser check can never disagree.
 
-export const VERSION = '2.0.0'; // Cache Flow release: major.minor.patch (see CHANGELOG.md)
+export const VERSION = '2.1.1'; // Cache Flow release: major.minor.patch (see CHANGELOG.md)
 export const BUILD_ID = `${VERSION}+f6342b655bb2dd28`; // version plus build stamp, written into every data file the collector writes
 export const TZ = 'America/New_York'; // collector default; the app passes the viewer's own time zone
 
@@ -690,7 +690,8 @@ export const ADAPTERS = {
              fields: { posted_date: list.some(j => j.first_published) ? 'first_published' : 'updated_at only', salary: 'description text (+ optional pay_transparency detail)', location: 'yes', remote: 'from location text', req_id: list.some(j => j.requisition_id) ? 'yes' : 'no' } };
   },
   async lever(src, emp, http) {
-    const r = await http.json(`https://api.lever.co/v0/postings/${src.slug}?mode=json`);
+    // Lever hosts EU accounts separately (jobs.eu.lever.co pages, api.eu.lever.co feed).
+    const r = await http.json(`https://api${src.region === 'eu' ? '.eu' : ''}.lever.co/v0/postings/${src.slug}?mode=json`);
     if (!r.ok) return fail(r);
     if (!Array.isArray(r.data)) return { result: 'parse_error', status: r.status, jobs: [], note: 'Expected array' };
     const jobs = r.data.map(j => {

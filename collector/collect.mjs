@@ -18,7 +18,7 @@ import { ADAPTERS, AGGREGATORS, atsLinks } from './lib/adapters-server.mjs';
 import { enrichJob, weekWindow, relativePosted, norm, classifyFunctions, roleBlurb, BUILD_ID, foreignTitle } from '../assets/shared/core.mjs';
 import { archiveRun } from './archive.mjs';
 import { writeTrends } from './trends.mjs';
-import { seedProbe } from './lib/seeds.mjs';
+import { seedProbe, isBrokenSource } from './lib/seeds.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
@@ -32,7 +32,10 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
   // companies found by the seed probe (data/discovered.json) are collected like registry employers
   const discovered = await readJSON(join(dataDir, 'discovered.json'), { schema: 1, employers: [] });
   { const names = new Set(registry.employers.map(e => norm(e.employer))), ids = new Set(registry.employers.flatMap(e => e.sources.map(x => x.id)));
-    for (const e of discovered.employers || []) if (!names.has(norm(e.employer)) && !e.sources.some(x => ids.has(x.id))) registry.employers.push(e); }
+    for (const e of discovered.employers || []) {
+      if (e.repairs) { const r = registry.employers.find(x => norm(x.employer) === norm(e.employer)); if (r && !r.sources.some(x => x.id === e.sources[0]?.id)) { r.sources = [...r.sources.filter(x => !isBrokenSource(x)), ...e.sources]; r.notes = [...(r.notes || []), ...(e.notes || [])]; } continue; }
+      if (!names.has(norm(e.employer)) && !e.sources.some(x => ids.has(x.id))) registry.employers.push(e);
+    } }
   const prevJobs = await readJobs(dataDir);
   const prevStatus = await readJSON(join(dataDir, 'status.json'), { sources: [] });
   const http = new Http({ ...cfg.http, minDelay: cfg.http?.minDelayMs, maxDelay: cfg.http?.maxDelayMs, userAgent: cfg.user_agent, fetchImpl, log, hostRules: cfg.host_rules || [] });
@@ -51,7 +54,8 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
     const seeds = await readJSON(join(dataDir, 'seeds.json'), null);
     if (!seeds?.seeds?.length || !batch) return null;
     const state = await readJSON(join(dataDir, 'seed-state.json'), {});
-    const regNames = new Set(registry.employers.filter(e => !e.discovered).map(e => norm(e.employer).replace(/ /g, '')));
+    // registry employers whose every board is broken stay eligible, so a "repair" seed can find their current board
+    const regNames = new Set(registry.employers.filter(e => !e.discovered && !(e.sources.length && e.sources.every(isBrokenSource))).map(e => norm(e.employer).replace(/ /g, '')));
     const res = await seedProbe({ seeds, discovered, state, http, now, batch, registryNames: regNames, log });
     discovered.schema = 1; discovered.updated_at = now.toISOString();
     await mkdir(dataDir, { recursive: true });

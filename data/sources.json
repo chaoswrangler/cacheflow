@@ -319,23 +319,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:airbyte",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "airbyte",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "ashby:airbyte",
+     "ats": "ashby",
+     "slug": "airbyte",
+     "board_url": "https://jobs.ashbyhq.com/airbyte",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'airbyte', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/airbyte/005e34ba-c648-41af-a59e-2dc58e80a8e1. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -473,23 +469,20 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:alchemy",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "alchemy",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "gh:alchemy",
+     "ats": "greenhouse",
+     "slug": "alchemy",
+     "board_url": "https://job-boards.greenhouse.io/alchemy",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/alchemy/jobs?content=true",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'alchemy', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/alchemy/jobs/4541603005. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -1015,18 +1008,20 @@
    "sector": "Cybersecurity",
    "vertical": "Offensive & validation",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://slcyber.io/careers/",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:assetnote",
-     "ats": "unresolved",
-     "slug": "assetnote",
+     "id": "link:assetnote",
+     "ats": "link_only",
+     "careers_url": "https://slcyber.io/careers/",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"assetnote\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Assetnote was acquired by Searchlight Cyber in 2025; its roles are listed on Searchlight Cyber careers. Careers page found by web search on 2026-12-09: https://slcyber.io/careers/. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -1650,23 +1645,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:browserbase",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "browserbase",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "ashby:browserbase",
+     "ats": "ashby",
+     "slug": "browserbase",
+     "board_url": "https://jobs.ashbyhq.com/browserbase",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'browserbase', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/browserbase/bcbf0fb9-2405-497b-bbc9-e09d8f7a4963. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -3116,18 +3107,20 @@
    "sector": "Enterprise SaaS",
    "vertical": "Platforms & productivity",
    "tier": "core",
-   "careers_url": "https://careers.docusign.com/",
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://hubcareers-docusign.icims.com/jobs/search",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:docusign",
-     "ats": "unresolved",
-     "slug": "docusign",
+     "id": "link:docusign",
+     "ats": "link_only",
+     "careers_url": "https://hubcareers-docusign.icims.com/jobs/search",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"docusign\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Docusign lists roles on iCIMS, which Cache Flow cannot read yet. Careers page found by web search on 2026-12-09: https://hubcareers-docusign.icims.com/jobs/search. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -3433,20 +3426,21 @@
    "sector": "Cybersecurity",
    "vertical": "Endpoint & XDR",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
+   "careers_url": "https://jobs.eset.com/us/",
+   "careers_url_verified": true,
    "notes": [
-    "Reported to use a branded Workday portal; its Workday tenant was not found in indexed pages on 2026-11-19, so no tenant is guessed."
+    "Reported to use a branded Workday portal; its Workday tenant was not found in indexed pages on 2026-11-19, so no tenant is guessed.",
+    "2026-12-09: old board stopped working; now a careers link only."
    ],
    "sources": [
     {
-     "id": "gh404:eset",
-     "ats": "unresolved",
-     "slug": "eset",
+     "id": "link:eset",
+     "ats": "link_only",
+     "careers_url": "https://jobs.eset.com/us/",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"eset\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "ESET lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://jobs.eset.com/us/. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -4608,18 +4602,20 @@
    "sector": "Cybersecurity",
    "vertical": "Email & human risk",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://careers.ta.com/companies/hornetsecurity-2",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:hornetsecurity",
-     "ats": "unresolved",
-     "slug": "hornetsecurity",
+     "id": "link:hornetsecurity",
+     "ats": "link_only",
+     "careers_url": "https://careers.ta.com/companies/hornetsecurity-2",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"hornetsecurity\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Hornetsecurity lists roles on its investor TA Associates portfolio jobs board, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://careers.ta.com/companies/hornetsecurity-2. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -5482,18 +5478,20 @@
    "sector": "Legal tech",
    "vertical": "eDiscovery & legal",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://risk.lexisnexis.com/about-us/careers/jobs/",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:lexisnexis",
-     "ats": "unresolved",
-     "slug": "lexisnexis",
+     "id": "link:lexisnexis",
+     "ats": "link_only",
+     "careers_url": "https://risk.lexisnexis.com/about-us/careers/jobs/",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"lexisnexis\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "LexisNexis lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://risk.lexisnexis.com/about-us/careers/jobs/. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -5935,26 +5933,21 @@
    "vertical": "Developer platforms",
    "tier": "core",
    "type": "growth",
-   "careers_url": null,
-   "careers_url_verified": false,
+   "careers_url": "https://www.mintlify.com/careers",
+   "careers_url_verified": true,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; now a careers link only."
    ],
    "sources": [
     {
-     "id": "roster:mintlify",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "mintlify",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "link:mintlify",
+     "ats": "link_only",
+     "careers_url": "https://www.mintlify.com/careers",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'mintlify', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "link_only",
+      "method": "Mintlify lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://www.mintlify.com/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -6232,18 +6225,20 @@
    "sector": "Cybersecurity",
    "vertical": "Offensive & validation",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://nccgroup.com/careers",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:nccgroup",
-     "ats": "unresolved",
-     "slug": "nccgroup",
+     "id": "link:ncc-group",
+     "ats": "link_only",
+     "careers_url": "https://nccgroup.com/careers",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"nccgroup\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "NCC Group lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://nccgroup.com/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -6334,18 +6329,20 @@
    "sector": "Cybersecurity",
    "vertical": "Offensive & validation",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://netspi.com/careers",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:netspi",
-     "ats": "unresolved",
-     "slug": "netspi",
+     "id": "link:netspi",
+     "ats": "link_only",
+     "careers_url": "https://netspi.com/careers",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"netspi\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "NetSPI lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://netspi.com/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -6518,16 +6515,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:oasis-security",
-     "ats": "unresolved",
-     "slug": "oasis-security",
+     "id": "gh:oasissecurity",
+     "ats": "greenhouse",
+     "slug": "oasissecurity",
+     "board_url": "https://job-boards.greenhouse.io/oasissecurity",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/oasissecurity/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"oasis-security\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/oasissecurity/jobs/4794284008. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7000,16 +7001,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:parloa",
-     "ats": "unresolved",
+     "id": "gh:parloa",
+     "ats": "greenhouse",
      "slug": "parloa",
+     "board_url": "https://job-boards.greenhouse.io/parloa",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/parloa/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"parloa\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/parloa/jobs/4937751101. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7131,25 +7136,20 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Roster lists Ashby 'persona', but the Ashby board found under that name (persona.ai) belongs to Persona AI Inc, a Houston robotics company, not this identity-verification company. Kept as a candidate only; confirm identity before enabling."
+    "Roster lists Ashby 'persona', but the Ashby board found under that name (persona.ai) belongs to Persona AI Inc, a Houston robotics company, not this identity-verification company. Kept as a candidate only; confirm identity before enabling.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "gh404:persona",
-     "ats": "unresolved",
+     "id": "ashby:persona",
+     "ats": "ashby",
      "slug": "persona",
+     "board_url": "https://jobs.ashbyhq.com/persona",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"persona\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
-     },
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "persona",
-       "source": "roster 2026-11-19"
-      }
-     ]
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/persona/72564886-34dd-4e0f-86fa-447ab2eaf815. The next collector run confirms the feed.",
+      "date": "2026-12-09"
+     }
     }
    ],
    "id": "persona",
@@ -7163,16 +7163,19 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:picus",
-     "ats": "unresolved",
+     "id": "lever:picus",
+     "ats": "lever",
      "slug": "picus",
+     "board_url": "https://jobs.lever.co/picus",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"picus\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.lever.co/picus/8ea7ff45-3766-4188-a8b5-9b068e0beaea. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7214,16 +7217,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:pindrop",
-     "ats": "unresolved",
-     "slug": "pindrop",
+     "id": "gh:pindropsecurity",
+     "ats": "greenhouse",
+     "slug": "pindropsecurity",
+     "board_url": "https://job-boards.greenhouse.io/pindropsecurity",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/pindropsecurity/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"pindrop\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://boards.greenhouse.io/pindropsecurity/jobs/562417. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7400,23 +7407,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:posthog",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "posthog",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "ashby:posthog",
+     "ats": "ashby",
+     "slug": "PostHog",
+     "board_url": "https://jobs.ashbyhq.com/PostHog",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'posthog', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/PostHog/db808740-242e-4a40-ad43-d41f26c049d7. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7432,16 +7435,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:postman",
-     "ats": "unresolved",
+     "id": "gh:postman",
+     "ats": "greenhouse",
      "slug": "postman",
+     "board_url": "https://job-boards.greenhouse.io/postman",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/postman/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"postman\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/postman/jobs/6686928003. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7454,18 +7461,20 @@
    "sector": "Cybersecurity",
    "vertical": "Data security & privacy",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://privacera.com/careers",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:privacera",
-     "ats": "unresolved",
-     "slug": "privacera",
+     "id": "link:privacera",
+     "ats": "link_only",
+     "careers_url": "https://privacera.com/careers",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"privacera\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Privacera lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://privacera.com/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7480,16 +7489,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:projectdiscovery",
-     "ats": "unresolved",
-     "slug": "projectdiscovery",
+     "id": "gh:projectdiscoveryinc",
+     "ats": "greenhouse",
+     "slug": "projectdiscoveryinc",
+     "board_url": "https://job-boards.greenhouse.io/projectdiscoveryinc",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/projectdiscoveryinc/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"projectdiscovery\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/projectdiscoveryinc/jobs/4564753006. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7554,16 +7567,19 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:pushsecurity",
-     "ats": "unresolved",
+     "id": "lever:pushsecurity",
+     "ats": "lever",
      "slug": "pushsecurity",
+     "board_url": "https://jobs.lever.co/pushsecurity",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"pushsecurity\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.lever.co/pushsecurity/718ab47f-a4c0-4558-b3b5-adac1e52ebb3. Push also lists roles on pushsecurity.com/careers; the next collector run confirms whether this Lever board is still current.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7605,18 +7621,20 @@
    "sector": "Cloud, data & dev tools",
    "vertical": "Data & observability",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://jobs.jobvite.com/qlik",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:qlik",
-     "ats": "unresolved",
-     "slug": "qlik",
+     "id": "link:qlik",
+     "ats": "link_only",
+     "careers_url": "https://jobs.jobvite.com/qlik",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"qlik\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Qlik lists roles on Jobvite, which Cache Flow cannot read yet. Careers page found by web search on 2026-12-09: https://jobs.jobvite.com/qlik (board root of https://jobs.jobvite.com/qlik/job/oMIvvfwe). Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7704,23 +7722,20 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:quantinuum",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "lever",
-       "slug": "quantinuum",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "lever:quantinuum",
+     "ats": "lever",
+     "slug": "quantinuum",
+     "region": "eu",
+     "board_url": "https://jobs.eu.lever.co/quantinuum",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists lever 'quantinuum', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.eu.lever.co/quantinuum/bbc3a0c7-8d05-489e-86b4-66dbd714d155. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7757,26 +7772,21 @@
    "vertical": "Consumer tech",
    "tier": "core",
    "type": "big",
-   "careers_url": null,
-   "careers_url_verified": false,
+   "careers_url": "https://careers.quora.com",
+   "careers_url_verified": true,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; now a careers link only."
    ],
    "sources": [
     {
-     "id": "roster:quora",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "quora",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "link:quora",
+     "ats": "link_only",
+     "careers_url": "https://careers.quora.com",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'quora', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "link_only",
+      "method": "Quora lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://careers.quora.com. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7790,16 +7800,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:radiantsecurity",
-     "ats": "unresolved",
+     "id": "gh:radiantsecurity",
+     "ats": "greenhouse",
      "slug": "radiantsecurity",
+     "board_url": "https://job-boards.greenhouse.io/radiantsecurity",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/radiantsecurity/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"radiantsecurity\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/radiantsecurity/jobs/5982912004. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7816,23 +7830,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:railway",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "railway",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "ashby:railway",
+     "ats": "ashby",
+     "slug": "railway",
+     "board_url": "https://jobs.ashbyhq.com/railway",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'railway', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/railway/6ddcfe47-6cce-469b-ba6d-4f0e83440c9d. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -7995,16 +8005,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:relyanceai",
-     "ats": "unresolved",
-     "slug": "relyanceai",
+     "id": "gh:relyance",
+     "ats": "greenhouse",
+     "slug": "relyance",
+     "board_url": "https://job-boards.greenhouse.io/relyance",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/relyance/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"relyanceai\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/relyance/jobs/5753705004. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -8099,16 +8113,19 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:revenuecat",
-     "ats": "unresolved",
+     "id": "ashby:revenuecat",
+     "ats": "ashby",
      "slug": "revenuecat",
+     "board_url": "https://jobs.ashbyhq.com/revenuecat",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"revenuecat\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/revenuecat/5cf6fa15-bae4-4fb4-aaf1-e2a82f888afb. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -8178,16 +8195,19 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:ro",
-     "ats": "unresolved",
+     "id": "lever:ro",
+     "ats": "lever",
      "slug": "ro",
+     "board_url": "https://jobs.lever.co/ro",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"ro\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.lever.co/ro/eccbe82d-f866-47cd-b9a4-aa1526abb963. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -8570,23 +8590,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:saronic",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "saronic",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "lever:saronic",
+     "ats": "lever",
+     "slug": "saronic",
+     "board_url": "https://jobs.lever.co/saronic",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'saronic', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.lever.co/saronic/f5b93ff1-1723-492b-aef2-3a3de94cde9f. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -8680,18 +8696,20 @@
    "sector": "Cybersecurity",
    "vertical": "GRC & compliance",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://www.scrut.io/company/careers",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:scrut",
-     "ats": "unresolved",
-     "slug": "scrut",
+     "id": "link:scrut-automation",
+     "ats": "link_only",
+     "careers_url": "https://www.scrut.io/company/careers",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"scrut\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Scrut Automation lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://www.scrut.io/company/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -8780,18 +8798,20 @@
    "sector": "Cybersecurity",
    "vertical": "SecOps, SIEM & AI SOC",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://www.securonix.com/company/careers",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:securonix",
-     "ats": "unresolved",
-     "slug": "securonix",
+     "id": "link:securonix",
+     "ats": "link_only",
+     "careers_url": "https://www.securonix.com/company/careers",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"securonix\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Securonix lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://www.securonix.com/company/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -8889,23 +8909,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:sentry",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "sentry",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "ashby:sentry",
+     "ats": "ashby",
+     "slug": "sentry",
+     "board_url": "https://jobs.ashbyhq.com/sentry",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'sentry', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/sentry/01e24f35-a936-4dd1-a700-31e872c50da8. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -8919,16 +8935,19 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:seon",
-     "ats": "unresolved",
-     "slug": "seon",
+     "id": "workable:seon-technologies-1",
+     "ats": "workable",
+     "slug": "seon-technologies-1",
+     "board_url": "https://apply.workable.com/seon-technologies-1/",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"seon\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found this board: https://apply.workable.com/seon-technologies-1/. The next collector run confirms the feed ('empty' = valid board with no jobs).",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -9054,16 +9073,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:simspace",
-     "ats": "unresolved",
+     "id": "gh:simspace",
+     "ats": "greenhouse",
      "slug": "simspace",
+     "board_url": "https://job-boards.greenhouse.io/simspace",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/simspace/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"simspace\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/simspace/jobs/4598640006. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -9464,16 +9487,19 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:sprinto",
-     "ats": "unresolved",
-     "slug": "sprinto",
+     "id": "lever:sprinto",
+     "ats": "lever",
+     "slug": "Sprinto",
+     "board_url": "https://jobs.lever.co/Sprinto",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"sprinto\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.lever.co/Sprinto/fa4153ff-ca23-4c52-b7d5-76b6a1f19e7a. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -9538,18 +9564,20 @@
    "sector": "Cybersecurity",
    "vertical": "SecOps, SIEM & AI SOC",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://stellarcyber.ai/company/careers/",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:stellarcyber",
-     "ats": "unresolved",
-     "slug": "stellarcyber",
+     "id": "link:stellar-cyber",
+     "ats": "link_only",
+     "careers_url": "https://stellarcyber.ai/company/careers/",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"stellarcyber\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Stellar Cyber lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://stellarcyber.ai/company/careers/. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -9592,16 +9620,19 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:stytch",
-     "ats": "unresolved",
+     "id": "ashby:stytch",
+     "ats": "ashby",
      "slug": "stytch",
+     "board_url": "https://jobs.ashbyhq.com/stytch",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"stytch\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/stytch/034cefe3-df7c-4297-9dd2-bb6c0eeb0824. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -9747,18 +9778,20 @@
    "sector": "Cybersecurity",
    "vertical": "SecOps, SIEM & AI SOC",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://ats.rippling.com/swimlane/jobs",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:swimlane",
-     "ats": "unresolved",
-     "slug": "swimlane",
+     "id": "link:swimlane",
+     "ats": "link_only",
+     "careers_url": "https://ats.rippling.com/swimlane/jobs",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"swimlane\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Swimlane lists roles on Rippling, which Cache Flow cannot read yet. Careers page found by web search on 2026-12-09: https://ats.rippling.com/swimlane/jobs (board root of https://ats.rippling.com/swimlane/jobs/58c9a78b-1e73-47dd-b463-d09a452b6776). Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -9801,23 +9834,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:synthesia",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "synthesia",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "ashby:synthesia",
+     "ats": "ashby",
+     "slug": "synthesia",
+     "board_url": "https://jobs.ashbyhq.com/synthesia",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'synthesia', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/synthesia/8a09fe17-c01c-4e35-9394-abd339bbfdf3. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -9855,18 +9884,20 @@
    "sector": "Healthcare & life sciences",
    "vertical": "Health tech",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://jobs.jobvite.com/talkiatry",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:talkiatry",
-     "ats": "unresolved",
-     "slug": "talkiatry",
+     "id": "link:talkiatry",
+     "ats": "link_only",
+     "careers_url": "https://jobs.jobvite.com/talkiatry",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"talkiatry\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "Talkiatry lists roles on Jobvite, which Cache Flow cannot read yet. Careers page found by web search on 2026-12-09: https://jobs.jobvite.com/talkiatry (board root of https://jobs.jobvite.com/talkiatry/jobAlerts). Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -9907,16 +9938,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:tekion",
-     "ats": "unresolved",
+     "id": "gh:tekion",
+     "ats": "greenhouse",
      "slug": "tekion",
+     "board_url": "https://job-boards.greenhouse.io/tekion",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/tekion/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"tekion\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/tekion/jobs/7774072003. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -10008,18 +10043,20 @@
    "sector": "Cloud, data & dev tools",
    "vertical": "Data & observability",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
-   "notes": [],
+   "careers_url": "https://www.thoughtspot.com/careers",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-09: old board stopped working; now a careers link only."
+   ],
    "sources": [
     {
-     "id": "gh404:thoughtspot",
-     "ats": "unresolved",
-     "slug": "thoughtspot",
+     "id": "link:thoughtspot",
+     "ats": "link_only",
+     "careers_url": "https://www.thoughtspot.com/careers",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"thoughtspot\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "link_only",
+      "method": "ThoughtSpot lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://www.thoughtspot.com/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -10217,16 +10254,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:transcarent",
-     "ats": "unresolved",
+     "id": "gh:transcarent",
+     "ats": "greenhouse",
      "slug": "transcarent",
+     "board_url": "https://job-boards.greenhouse.io/transcarent",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/transcarent/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"transcarent\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://job-boards.greenhouse.io/transcarent/jobs/5916517004. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -10628,16 +10669,20 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:vizai",
-     "ats": "unresolved",
+     "id": "gh:vizai",
+     "ats": "greenhouse",
      "slug": "vizai",
+     "board_url": "https://job-boards.greenhouse.io/vizai",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/vizai/jobs?content=true",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"vizai\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://boards.greenhouse.io/vizai/jobs/7952791002. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -10652,16 +10697,19 @@
    "tier": "core",
    "careers_url": null,
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
+   ],
    "sources": [
     {
-     "id": "gh404:watchguard",
-     "ats": "unresolved",
+     "id": "lever:watchguard",
+     "ats": "lever",
      "slug": "watchguard",
+     "board_url": "https://jobs.lever.co/watchguard",
      "verification": {
-      "status": "unresolved_404",
-      "method": "Greenhouse identifier \"watchguard\" returned 404: this employer likely uses another ATS. Run the collector with --probe to search Lever/Ashby/SmartRecruiters/Workable and review the suggestions.",
-      "date": "prior scan"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.lever.co/watchguard/a622e7ef-1844-4e17-8366-2d15c0d773e0. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -10865,23 +10913,19 @@
    "careers_url": null,
    "careers_url_verified": false,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; current board confirmed from a posting."
    ],
    "sources": [
     {
-     "id": "roster:writer",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "writer",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "ashby:writer",
+     "ats": "ashby",
+     "slug": "writer",
+     "board_url": "https://jobs.ashbyhq.com/writer",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'writer', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-09 found a posting on this board: https://jobs.ashbyhq.com/writer/4d5f11bd-0375-4bc2-af4d-9434e103957c. The next collector run confirms the feed.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -10894,26 +10938,21 @@
    "vertical": "Trading & banking",
    "tier": "core",
    "type": "growth",
-   "careers_url": null,
-   "careers_url_verified": false,
+   "careers_url": "https://ycombinator.com/careers",
+   "careers_url_verified": true,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; now a careers link only."
    ],
    "sources": [
     {
-     "id": "roster:y-combinator",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "ycombinator",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "link:y-combinator",
+     "ats": "link_only",
+     "careers_url": "https://ycombinator.com/careers",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'ycombinator', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "link_only",
+      "method": "Y Combinator lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://ycombinator.com/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],
@@ -11114,26 +11153,21 @@
    "vertical": "Platforms & productivity",
    "tier": "core",
    "type": "growth",
-   "careers_url": null,
-   "careers_url_verified": false,
+   "careers_url": "https://www.zip.com/careers",
+   "careers_url_verified": true,
    "notes": [
-    "Added 2026-11-19 from the researched ATS roster as a candidate only."
+    "Added 2026-11-19 from the researched ATS roster as a candidate only.",
+    "2026-12-09: old board stopped working; now a careers link only."
    ],
    "sources": [
     {
-     "id": "roster:zip",
-     "ats": "unresolved",
-     "candidates": [
-      {
-       "ats": "ashby",
-       "slug": "zip",
-       "source": "roster 2026-11-19"
-      }
-     ],
+     "id": "link:zip",
+     "ats": "link_only",
+     "careers_url": "https://www.zip.com/careers",
      "verification": {
-      "status": "needs_confirmation",
-      "method": "The researched roster lists ashby 'zip', marked as needing confirmation; not confirmed in indexed pages. Not collected until a probe run (Actions → Collect jobs → args --probe) shows the board is reachable and belongs to this employer.",
-      "date": "2026-11-19"
+      "status": "link_only",
+      "method": "Zip lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://www.zip.com/careers. Shown as a link; no roles are collected.",
+      "date": "2026-12-09"
      }
     }
    ],

@@ -1,9 +1,9 @@
-import * as C from './shared/core.mjs?v=2.0.0';
-import { CROSS, UNIVERSE } from './discovery.mjs?v=2.0.0';
-import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.0.0';
+import * as C from './shared/core.mjs?v=2.1.1';
+import { CROSS, UNIVERSE } from './discovery.mjs?v=2.1.1';
+import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.1.1';
 document.documentElement.dataset.build = C.BUILD_ID;
 if (document.getElementById('appVersion')) document.getElementById('appVersion').textContent = `Cache Flow v${C.VERSION}`;
-import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=2.0.0';
+import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=2.1.1';
 
 /* ============================================================ state */
 const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || C.TZ;
@@ -384,7 +384,12 @@ async function loadJSON(p, fb, cache = 'no-store') {
 async function boot() {
   const [reg, jobs, status, site, disc] = await Promise.all([loadJSON('data/sources.json', null), loadJSON('data/jobs.json', { jobs: [] }), loadJSON('data/status.json', { sources: [] }), loadJSON('data/site.json', {}), loadJSON('data/discovered.json', { employers: [] })]);
   // companies the seed probe found (YC directory, VC portfolios) join the registry
-  if (reg && disc?.employers?.length) { const names = new Set(reg.employers.map(e => e.employer.toLowerCase())); for (const e of disc.employers) if (!names.has(e.employer.toLowerCase())) reg.employers.push(e); }
+  if (reg && disc?.employers?.length) { const names = new Set(reg.employers.map(e => e.employer.toLowerCase()));
+    const broken = s => s.ats === 'unresolved' || /unresolved|needs_confirmation/.test(s.verification?.status || '');
+    for (const e of disc.employers) {
+      if (e.repairs) { const r = reg.employers.find(x => x.employer.toLowerCase() === e.employer.toLowerCase()); if (r && !r.sources.some(x => x.id === e.sources[0]?.id)) { r.sources = [...r.sources.filter(x => !broken(x)), ...e.sources]; r.notes = [...(r.notes || []), ...(e.notes || [])]; } continue; }
+      if (!names.has(e.employer.toLowerCase())) reg.employers.push(e);
+    } }
   S.site = site || {};
   if (!reg) {
     document.querySelector('main').insertAdjacentHTML('afterbegin', OWNER
@@ -1345,7 +1350,7 @@ function wireMatches() {
   { // prompt for your own AI
     const dlg = $('#promptDlg');
     const build = async () => {
-      const { buildPrompt } = await import('./prompt.mjs?v=2.0.0');
+      const { buildPrompt } = await import('./prompt.mjs?v=2.1.1');
       const typeLabels = Object.fromEntries(Object.entries(EMP_TYPE).map(([k, v]) => [k, v.label]));
       const pv = $('#pdEmp').value;
       const txt = buildPrompt({ crit: S.crit, profile: S.profile, registry: S.registry, track: Object.fromEntries(Object.keys(S.track).map(u => [u, { s: stOf(u) }])), jobs: S.jobs, typeLabels,

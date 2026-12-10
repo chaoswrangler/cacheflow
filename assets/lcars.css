@@ -258,7 +258,7 @@ details>summary{font-family:var(--sans)}
 details.panel>summary{min-height:46px;padding:0 16px!important;display:flex;align-items:center;gap:10px;font:600 14px var(--sans)!important;letter-spacing:0!important;text-transform:none!important;color:var(--tx)}
 
 /* target array */
-@keyframes wipe{from{transform:rotate(0deg)}to{transform:rotate(262deg)}}
+@keyframes radar-sweep{from{transform:rotate(0deg)}to{transform:rotate(262deg)}}
 @keyframes bandin{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes diamond{0%,100%{opacity:1}50%{opacity:.55}}
 @keyframes arrive{from{transform:translate(var(--fx),var(--fy));opacity:0}15%{opacity:1}to{transform:none;opacity:1}}
@@ -272,7 +272,7 @@ details.panel>summary{min-height:46px;padding:0 16px!important;display:flex;alig
 @keyframes logline{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
 .array{margin-top:18px}
 .array #tac{display:block;width:100%;height:auto;overflow:visible;cursor:crosshair;transform:perspective(1400px) rotateY(calc(var(--ax,0) * 3deg)) rotateX(calc(var(--ay,0) * -2.5deg));transition:transform .25s ease-out}
-.array .wiper{transform-origin:300px 236px;animation:wipe 7.5s cubic-bezier(.45,0,.55,1) infinite alternate}
+.array .wiper{transform-origin:300px 236px;animation:radar-sweep 7.5s cubic-bezier(.45,0,.55,1) infinite alternate}
 .array .band{stroke-dasharray:1;animation:bandin 1.1s cubic-bezier(.2,.8,.2,1) both;transition:stroke .2s}
 .array .band.hot,.array .band.sel{stroke:#5ED1FF!important}
 .array .band.dim{opacity:.4}

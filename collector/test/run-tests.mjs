@@ -854,6 +854,13 @@ try {
   const by = Object.fromEntries(discovered.employers.map(e => [e.employer, e]));
   t('seeds: board linked from the company site is accepted', () => { assert.equal(by.Alpha.sources[0].id, 'ashby:alphasec'); assert.equal(by.Alpha.size, 20); assert.match(by.Alpha.sources[0].verification.method, /linked from alpha\.example/); });
   t('seeds: guessed board accepted when postings mention the domain', () => assert.equal(by.Beta?.sources[0].ats, 'ashby'));
+  { // priority and repair seeds go first, and repairs are flagged so they replace a broken registry board
+    const s2 = { seeds: [{ name: 'Gamma', website: 'https://gamma.example', source: 'yc' }, { name: 'Alpha', website: 'https://alpha.example', source: 'request', priority: true, repair: true }] };
+    const d2 = { employers: [] }, st2 = { next: 1 };
+    await SD.seedProbe({ seeds: s2, discovered: d2, state: st2, http, now: NOW, batch: 1 });
+    t('seeds: a priority seed is checked first, and a repair is marked as one', () => { assert.equal(d2.employers.length, 1); assert.equal(d2.employers[0].employer, 'Alpha'); assert.equal(d2.employers[0].repairs, true); });
+    t('seeds: only never-resolved or not-found boards count as broken', () => { assert.ok(SD.isBrokenSource({ ats: 'unresolved' })); assert.ok(SD.isBrokenSource({ ats: 'greenhouse', verification: { status: 'unresolved_404' } })); assert.ok(!SD.isBrokenSource({ ats: 'greenhouse', verification: { status: 'verified_feed' } })); });
+  }
   t('seeds: same-named board for another company rejected; known seeds skipped', () => { assert.ok(!by.Gamma); assert.equal(res.done, 3); assert.match(state.checked.gamma.tried.join(' '), /rejected/); });
 }
 
@@ -1229,7 +1236,19 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   t('registry: every added board cites the job page it was found from', () => { for (const e of added) for (const s of e.sources) if (!['unresolved', 'link_only'].includes(s.ats)) assert.match(s.verification.method, /https:\/\/(job-boards(\.eu)?\.greenhouse\.io|jobs\.ashbyhq\.com|jobs\.lever\.co)\/[A-Za-z0-9.-]+/, e.employer); });
   t('registry: board ids match the URL they cite', () => { for (const e of added) for (const s of e.sources) if (!['unresolved', 'link_only'].includes(s.ats)) assert.match(s.verification.method, new RegExp(`/${s.slug.replace(/\./g, '\\.')}(/|\\?|\\s|$)`), e.employer); });
   t('registry: unconfirmed employers carry no guessed board name', () => { for (const e of added) for (const s of e.sources) if (s.ats === 'unresolved') { assert.deepEqual(s.candidates, []); assert.equal(s.verification.status, 'needs_confirmation'); } });
-  t('registry: no duplicate employers or source ids', () => { const n = reg.employers.map(e => e.employer.toLowerCase()), ids = reg.employers.flatMap(e => e.sources.map(s => s.id)); assert.equal(new Set(n).size, n.length); assert.equal(new Set(ids).size, ids.length); });
+  const { ADAPTERS, VERSION } = await import('../../assets/shared/core.mjs');
+  const readme = await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'README.md'), 'utf8');
+  const changelog = await readFile(join(dirname(fileURLToPath(import.meta.url)), '..', '..', 'CHANGELOG.md'), 'utf8');
+  t('version: README and CHANGELOG name the current version', () => { assert.ok(readme.includes(`**Current version: ${VERSION}**`), 'README'); assert.ok(changelog.includes(`## ${VERSION} (`), 'CHANGELOG'); });
+  for (const [region, host] of [[undefined, 'https://api.lever.co/'], ['eu', 'https://api.eu.lever.co/']]) {
+    const seen = []; await ADAPTERS.lever({ id: 'lever:q', ats: 'lever', slug: 'q', region }, { employer: 'Q' }, { json: async u => { seen.push(u); return { ok: true, status: 200, data: [] }; } });
+    t(`lever: ${region || 'US'} board reads ${host}`, () => assert.ok(seen[0].startsWith(host + 'v0/postings/q'), seen[0]));
+  }
+  const fixed = reg.employers.filter(e => (e.notes || []).some(n => n.startsWith('2026-12-09: old board stopped working')));
+  t('registry: 12-09 board repairs cite a job page with the same board name', () => { assert.ok(fixed.length >= 40); for (const e of fixed) for (const s of e.sources) if (s.verification?.date === '2026-12-09' && s.ats !== 'link_only') { assert.match(s.verification.method, /https:\/\/(job-boards(\.eu)?\.greenhouse\.io|boards\.greenhouse\.io|jobs\.ashbyhq\.com|jobs(\.eu)?\.lever\.co|apply\.workable\.com)\//, e.employer); assert.match(s.verification.method, new RegExp(`/${s.slug.replace(/\./g, '\\.')}(/|\\s|$)`), e.employer); } });
+  t('registry: 12-09 careers links are real URLs and nothing is collected from them', () => { for (const e of fixed) for (const s of e.sources) if (s.ats === 'link_only' && s.verification?.date === '2026-12-09') { assert.match(s.careers_url, /^https:\/\/[a-z0-9.-]+\.[a-z]{2,}(\/|$)/i, e.employer); assert.ok(s.verification.method.includes(s.careers_url), e.employer); assert.equal(s.slug, undefined); } });
+  t('registry: a repaired employer has no broken source left', () => { for (const e of fixed) assert.ok(!e.sources.some(s => s.ats === 'unresolved' || /needs_confirmation|unresolved/.test(s.verification?.status || '')), e.employer); });
+  t('registry: no duplicate employers or source ids',() => { const n = reg.employers.map(e => e.employer.toLowerCase()), ids = reg.employers.flatMap(e => e.sources.map(s => s.id)); assert.equal(new Set(n).size, n.length); assert.equal(new Set(ids).size, ids.length); });
 }
 { // roles whose title names a place abroad and whose locations never mention the US are non-US
   const { foreignTitle, enrichJob } = await import('../../assets/shared/core.mjs');

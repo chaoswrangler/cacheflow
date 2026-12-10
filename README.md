@@ -2,6 +2,12 @@
 
 Résumé-aware job search served from GitHub Pages and refreshed by GitHub Actions. It reads jobs from employers' own hiring systems, scores them against a résumé, and ties every date and salary to its source.
 
+**Current version: 2.1.1** (2026-12-09). Release notes are in [CHANGELOG.md](CHANGELOG.md).
+
+## Versions
+
+Versions follow major.minor.patch: a new major for a new part of the app, a minor for new features, a patch for fixes. The version is set once, in `VERSION` in `assets/shared/core.mjs`. It appears on the About page, in the `?v=` cache tags on every script and stylesheet, and as `build` in every data file the collector writes. Each release ships as `cache-flow-v<version>.zip` (for example `cache-flow-v2.1.1.zip`), holding only the files that changed.
+
 ## Stack
 
 | | |

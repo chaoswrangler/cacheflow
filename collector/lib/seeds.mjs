@@ -7,6 +7,8 @@ import { atsLinks, robotsRules } from './adapters-server.mjs';
 const nk = s => String(s || '').toLowerCase().replace(/[^a-z0-9]/g, '');
 const SUPPORTED = new Set(['greenhouse', 'ashby', 'lever', 'workable', 'smartrecruiters']);
 const RECHECK_DAYS = 30;
+// a registry board that never resolved or now returns not found
+export const isBrokenSource = s => s.ats === 'unresolved' || /unresolved|needs_confirmation/.test(s.verification?.status || '');
 
 export function domainOf(url) {
   try { return new URL(url).hostname.replace(/^www\./, '').toLowerCase(); } catch { return null; }
@@ -76,11 +78,13 @@ async function careersLinks(seed, http) {
 }
 
 export async function seedProbe({ seeds, discovered, state, http, now = new Date(), batch = 40, registryNames = new Set(), log = () => {} }) {
-  const list = (seeds?.seeds || []).filter(s => !s.known && !registryNames.has(nk(s.name)));
+  // priority seeds (added on request, or repairing a broken registry board) are checked before the long seed lists
+  const all = (seeds?.seeds || []).filter(s => !s.known && !registryNames.has(nk(s.name)));
+  const pri = all.filter(s => s.priority), list = [...pri, ...all.filter(s => !s.priority)];
   const have = new Set((discovered.employers || []).map(e => nk(e.employer)));
   const checked = state.checked || {};
   const due = s => { const c = checked[nk(s.name)]; return !have.has(nk(s.name)) && (!c || (now - new Date(c.at)) / 864e5 > RECHECK_DAYS); };
-  let i = state.next || 0, done = 0, added = 0, scanned = 0;
+  let i = pri.some(due) ? 0 : (state.next || 0), done = 0, added = 0, scanned = 0;
   while (done < batch && scanned < list.length) {
     const s = list[i % list.length]; i++; scanned++;
     if (!due(s)) continue;
@@ -105,9 +109,10 @@ export async function seedProbe({ seeds, discovered, state, http, now = new Date
     if (!hit) continue;
     added++;
     (discovered.employers ||= []).push({
+      ...(s.repair ? { repairs: true } : {}),
       employer: s.name, sector: s.sector || 'Enterprise SaaS', vertical: '', tier: 'core', type: 'growth', discovered: true,
       size: s.size ?? null, size_source: s.size != null ? 'YC directory team size' : null, seed_source: s.source, seed_url: s.source_url || null,
-      careers_url: s.website || null, careers_url_verified: false, notes: [`Found automatically from the ${s.source === 'yc' ? 'Y Combinator directory' : s.source} seed list.`],
+      careers_url: s.website || null, careers_url_verified: false, notes: [s.repair ? `${now.toISOString().slice(0, 10)}: current job board found automatically (the old one stopped working).` : `Found automatically from the ${s.source === 'yc' ? 'Y Combinator directory' : s.source === 'request' ? 'requested employers' : s.source} seed list.`],
       sources: [{ id: `${ID[hit.ats]}:${nk(hit.slug)}`, ats: hit.ats, slug: hit.slug, board_url: BOARD_URL[hit.ats](hit.slug),
         verification: { status: 'auto_discovered', method: `Seed probe ${now.toISOString().slice(0, 10)}: board reachable with ${hit.jobs} postings; ownership: ${hit.why}.`, date: now.toISOString().slice(0, 10) } }],
     });
