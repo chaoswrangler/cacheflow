@@ -9801,3 +9801,290 @@ orc:oracle:350742,2026-12-10T19:12:50.731Z,2026-12-06T18:46:18.494Z,4,Oracle,"VP
 orc:oracle:350382,2026-12-10T19:12:50.731Z,2026-11-21T20:30:03.357Z,18.9,Oracle,Senior Associate Adoption Consultant,complete_pass
 orc:oracle:350384,2026-12-10T19:12:50.731Z,2026-11-21T20:30:03.357Z,18.9,Oracle,Senior Associate Adoption Consulting,complete_pass
 orc:oracle:341602,2026-12-10T19:12:50.731Z,2026-11-21T20:30:03.357Z,18.9,Oracle,Principal Platform Software Engineer,complete_pass
+workable:hokali:33BC69494F,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,HOKALI,"Soccer or Volleyball - After School Educator - Union City, CA",complete_scan
+ashby:delinea:54696b49-9725-45b6-8285-35fbf95839d6,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Delinea (incl. StrongDM),Senior Product Cloud Security Engineer,complete_scan
+ashby:delinea:3372c959-d582-4062-8437-a0b843ec7c6a,2026-12-10T23:12:54.483Z,2026-11-24T20:42:14.987Z,16.1,Delinea (incl. StrongDM),"Vice President, Global GTM Sales Operations",complete_scan
+ashby:ramp:d1183b00-6590-4fe4-a585-28d84e578fe3,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Ramp,"Software Engineer, Security, Stablecoin",complete_scan
+ashby:ramp:b4908db8-ac21-4c7f-b544-a66fffbfb97e,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Ramp,"Senior Channel Partner Manager, Global Advisory / GSI",complete_scan
+ashby:ramp:d2beca4a-7409-404b-8382-761e5db6e917,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Ramp,"Senior Channel Partner Manager, Strategic Advisory",complete_scan
+ashby:ramp:ad8bb2ef-9c8a-4379-829a-47143257a23b,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Ramp,"Manager, Fraud Operations",complete_scan
+sr:checkpoint:744000165837039,2026-12-10T23:12:54.483Z,2026-12-07T22:23:19.956Z,3,Check Point,"Security Engineer, Healthcare",complete_search
+sr:checkpoint:744000165836389,2026-12-10T23:12:54.483Z,2026-12-07T20:31:45.422Z,3.1,Check Point,"Security Engineer, Healthcare",complete_search
+sr:checkpoint:744000165759154,2026-12-10T23:12:54.483Z,2026-12-07T20:31:45.422Z,3.1,Check Point,"Security Engineer, Healthcare",complete_search
+sr:checkpoint:744000160966789,2026-12-10T23:12:54.483Z,2026-11-21T23:36:19.243Z,19,Check Point,"Security Sales Engineer, Healthcare",complete_search
+sr:checkpoint:744000160963795,2026-12-10T23:12:54.483Z,2026-11-21T23:36:19.243Z,19,Check Point,"Security Sales Engineer, Healthcare",complete_search
+sr:checkpoint:744000160966229,2026-12-10T23:12:54.483Z,2026-11-21T23:36:19.243Z,19,Check Point,"Security Sales Engineer, Healthcare",complete_search
+sr:checkpoint:744000160952159,2026-12-10T23:12:54.483Z,2026-11-21T23:36:19.243Z,19,Check Point,"Security Sales Engineer, Healthcare",complete_search
+sr:checkpoint:744000153607244,2026-12-10T23:12:54.483Z,2026-11-21T23:36:19.243Z,19,Check Point,Workspace Security Sales Specialist,complete_search
+gh:coinbase:8175339,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Coinbase,Product Design Intern,complete_scan
+gh:coinbase:8457950,2026-12-10T23:12:54.483Z,2026-12-08T18:08:16.982Z,2.2,Coinbase,Software Engineer,complete_scan
+gh:endorlabs:4732735005,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Endor Labs,Senior / Staff Backend Software Engineer,complete_scan
+gh:guidepointsecurity:6218520004,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,GuidePoint Security,Application Security Engineer - Southeast region ,complete_scan
+gh:justworks:7179283,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Justworks,"Senior Account Executive - In-Territory (SF/Bay Area, LA, Orange County, San Diego)",complete_scan
+gh:gomotive:8912734002,2026-12-10T23:12:54.483Z,2026-11-19T23:55:25.225Z,21,Motive,"Mid-Market Account Executive, Networks",complete_scan
+gh:tailscale:4739774005,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Tailscale,Senior Customer Account Executive,complete_scan
+gh:twilio:8417808,2026-12-10T23:12:54.483Z,2026-12-09T15:12:58.685Z,1.3,Twilio,Staff Content Designer,complete_scan
+ashby:crusoe:7d0f9375-78fe-4bb6-8246-f4d936712beb,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Crusoe,Senior Staff Integrated Capacity Planner,complete_scan
+gh:iterativehealth:4701090006,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,Iterative Health,Clinical Research Coordinator II **RELOCATION BONUS AVAILABLE**,complete_scan
+ashby:campfire:24db306e-0265-4ece-b33d-6d4a61eec8e2,2026-12-10T23:12:54.483Z,2026-11-22T22:02:50.277Z,18,Campfire,"Director, Engineering",complete_scan
+gh:andurilindustries:5243378007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,Copywriter,complete_scan
+gh:andurilindustries:5225971007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,Deputy Technical Program Manager,complete_scan
+gh:andurilindustries:5241712007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"DFx Engineer, Mechanical & Fluid Systems",complete_scan
+gh:andurilindustries:5251226007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"DFx Manufacturing Engineer, Avionics & Electronics",complete_scan
+gh:andurilindustries:5281208007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,GNC Software Engineer,complete_scan
+gh:andurilindustries:4644883007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,Manufacturing Test Engineer,complete_scan
+gh:andurilindustries:5238113007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Manufacturing Test Engineer, Connected Warfare",complete_scan
+gh:andurilindustries:5219205007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Manufacturing Test Engineer, Drones",complete_scan
+gh:andurilindustries:5278364007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Quality Engineer, Analytics",complete_scan
+gh:andurilindustries:5278804007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril, Recruiting Lead,complete_scan
+gh:andurilindustries:5248679007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,Robotics Software Engineer,complete_scan
+gh:andurilindustries:5216647007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,Senior Airworthiness Engineer - Advanced Effects,complete_scan
+gh:andurilindustries:5241710007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior DFx Engineer, Mechanical & Fluid Systems",complete_scan
+gh:andurilindustries:5251236007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior DFx Manufacturing Engineer, Avionics & Electronics",complete_scan
+gh:andurilindustries:5264724007,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,Anduril,Senior Electrical Engineer,complete_scan
+gh:andurilindustries:5281209007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,Senior GNC Software Engineer,complete_scan
+gh:andurilindustries:4945778007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,Senior Manufacturing Test Engineer,complete_scan
+gh:andurilindustries:5249862007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior Manufacturing Test Engineer, Connected Warfare",complete_scan
+gh:andurilindustries:5226948007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior Software Engineer, Estimation & Filtering",complete_scan
+gh:andurilindustries:5226949007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior Software Engineer, Estimation & Filtering",complete_scan
+gh:andurilindustries:5226950007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior Software Engineer, Estimation & Filtering",complete_scan
+gh:andurilindustries:5236499007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior Software Engineer, Robotics Tracking and Fusion",complete_scan
+gh:andurilindustries:5236502007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior Software Engineer, Robotics Tracking and Fusion",complete_scan
+gh:andurilindustries:5281213007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior Software Engineer, Rust ",complete_scan
+gh:andurilindustries:5281212007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Senior Software Engineer, Rust ",complete_scan
+gh:andurilindustries:5248676007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Software Engineer, GNC",complete_scan
+gh:andurilindustries:5208637007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Software Engineer, GNC Modeling",complete_scan
+gh:andurilindustries:5281217007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Software Engineer, Rust ",complete_scan
+gh:andurilindustries:5281216007,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Anduril,"Software Engineer, Rust ",complete_scan
+gh:andurilindustries:5312923007,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,Anduril,"Specialist, Accounts Receivable",complete_scan
+gh:brex:8956699002,2026-12-10T23:12:54.483Z,2026-11-20T17:30:27.385Z,20.2,Brex,Account Manager I,complete_scan
+gh:icapitalnetwork:8904424002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,iCapital,"Product Manager, Registered Funds - Vice President ",complete_scan
+gh:icapitalnetwork:8905745002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,iCapital,"Product Manager, Registered Funds - Vice President ",complete_scan
+gh:netskope:8337538,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Netskope,Regional Sales Manager,complete_scan
+gh:okta:8248575,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Okta,"Enterprise Account Executive, Auth0",complete_scan
+gh:okta:7982838,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Okta,"Finance Manager, Products & Technology",complete_scan
+gh:okta:8351028,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Okta,"Regional Alliance Manager, Enterprise East",complete_scan
+gh:okta:8243124,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Okta,Staff Software Engineer,complete_scan
+gh:stripe:8413509,2026-12-10T23:12:54.483Z,2026-12-10T11:13:03.071Z,0.5,Stripe,"Account Executive , Startups - Hunter ",complete_scan
+gh:stripe:8414532,2026-12-10T23:12:54.483Z,2026-11-24T20:42:14.987Z,16.1,Stripe,"Infrastructure Engineer, Workflow Engine",complete_scan
+gh:stripe:8174965,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Stripe,Security Engineer ,complete_scan
+gh:stripe:8146271,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Stripe,"Staff Software Engineer, Startup Products",complete_scan
+gh:veracode:8820668002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Veracode,"Director, Customer Success",complete_scan
+ashby:1password:45393747-1ed7-4eb9-bcda-4c74fe5e9824,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,1Password,"Staff Data Analyst, Marketing",complete_scan
+ashby:1password:99eb8a4c-81e1-413b-822f-dd27598207e0,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,1Password,"Senior Staff Product Manager, Device Security",complete_scan
+html:apple:system-software-qa-manager-vision-products-software,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,"System Software QA Manager, Vision Products Software",complete_scan
+html:apple:ddr-design-engineer,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,DDR Design Engineer,complete_scan
+html:apple:devops-infrastructure-engineer-firmware-validation,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,DevOps / Infrastructure Engineer — Firmware Validation,complete_scan
+html:apple:ic-packaging-engineer-fea-and-material-characterization,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,"IC Packaging Engineer, FEA and Material Characterization",complete_scan
+html:apple:us-manager,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,US-Manager,complete_scan
+html:apple:camera-photos-performance-automation-engineer,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,Camera & Photos Performance Automation Engineer,complete_scan
+html:apple:software-engineer-platform-software-engineer-g-a-solutions-engineering-gse,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,"Software Engineer (Platform Software Engineer), G&A Solutions Engineering (GSE)",complete_scan
+html:apple:embedded-qa-engineering-lead-camera-isp-fw-driver,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,"Embedded QA Engineering Lead - Camera, ISP FW & Driver",complete_scan
+html:apple:ar-vr-applications-engineer-visionos-spatial-media-vision-products-software,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,"AR/VR Applications Engineer - visionOS Spatial Media, Vision Products Software",complete_scan
+html:apple:data-center-technician-data-center-operations,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,"Data Center Technician, Data Center Operations",complete_scan
+html:apple:project-manager-applecare-technologies,2026-12-10T23:12:54.483Z,2026-12-10T15:13:00.978Z,0.3,Apple,"Project Manager, AppleCare Technologies",complete_scan
+html:apple:us-store-leader,2026-12-10T23:12:54.483Z,2026-12-04T00:34:05.186Z,6.9,Apple,US-Store Leader,complete_scan
+html:apple:apple-ads-systems-compliance-program-manager,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,Apple Ads – Systems Compliance Program Manager,complete_scan
+html:apple:senior-software-engineer-apple-ads,2026-12-10T23:12:54.483Z,2026-12-09T20:03:44.398Z,1.1,Apple,"Senior Software Engineer, Apple Ads",complete_scan
+html:apple:supply-demand-planner-infrastructure-services,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Apple,"Supply Demand Planner, Infrastructure Services",complete_scan
+gh:omadahealth:8246941,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Omada Health,Engineering Manager - Member Experience,complete_scan
+orc:fortinet:24226,2026-12-10T23:12:54.483Z,2026-12-01T18:30:11.426Z,9.2,Fortinet,Major Strategic Account Manager,complete_scan
+orc:fortinet:24245,2026-12-10T23:12:54.483Z,2026-11-25T04:15:57.751Z,15.8,Fortinet,Major Account Manager,complete_scan
+orc:fortinet:24306,2026-12-10T23:12:54.483Z,2026-11-20T17:30:27.385Z,20.2,Fortinet,Major Account Manager,complete_scan
+orc:fortinet:24593,2026-12-10T23:12:54.483Z,2026-11-21T20:30:03.357Z,19.1,Fortinet,"Regional Sales Director, Named Accounts",complete_scan
+orc:fortinet:24586,2026-12-10T23:12:54.483Z,2026-11-21T20:30:03.357Z,19.1,Fortinet,Inside Sales Representative,complete_scan
+ashby:hyperbound:e875cc8d-9913-45a6-969d-22382797e0b8,2026-12-10T23:12:54.483Z,2026-11-22T22:02:50.277Z,18,Hyperbound,Full Stack Software Engineer,complete_scan
+ashby:hyperbound:e58222f2-3835-4107-863c-c68947e48489,2026-12-10T23:12:54.483Z,2026-11-22T22:02:50.277Z,18,Hyperbound,Machine Learning Engineer,complete_scan
+gh:airbnb:8304162,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Airbnb,"Product Manager, LATAM  (Mexico City, Mexico)",complete_scan
+gh:airbnb:8443252,2026-12-10T23:12:54.483Z,2026-12-04T00:34:05.186Z,6.9,Airbnb,"Staff iOS Engineer, App Foundation",complete_scan
+gh:databricks:8635216002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Databricks,"Senior Software Engineer, AI Native Web Platform",complete_scan
+gh:databricks:8617901002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Databricks,Sr Software Engineer- CXI,complete_scan
+gh:datadog:8303221,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Datadog,"Director, Enterprise Sales",complete_scan
+gh:datadog:8372066,2026-12-10T23:12:54.483Z,2026-12-08T18:08:16.982Z,2.2,Datadog,"Director, Enterprise Security Sales",complete_scan
+gh:datadog:7759965,2026-12-10T23:12:54.483Z,2026-12-08T22:22:09.784Z,2,Datadog,Product Marketing Manager,complete_scan
+gh:datadog:8094924,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Datadog,"Program Manager, AI and Developer Community Content and Events",complete_scan
+gh:dropbox:8411603,2026-12-10T23:12:54.483Z,2026-12-04T00:34:05.186Z,6.9,Dropbox,Customer Success Business Operations Manager,complete_scan
+gh:dropbox:8469729,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,Dropbox,"Principal Product Manager, Dropbox Agent Cloud   ",complete_scan
+gh:mongodb:8221182,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,MongoDB,"Senior Software Engineer, Cluster Scalability",complete_scan
+gh:pinterest:8384909,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Pinterest,"Lead Client Partner, Retail (12 month fixed-term)",complete_scan
+gh:pinterest:8263122,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Pinterest,"Staff Technical Program Manager, Advanced Technology Group",complete_scan
+gh:spacex:8681172002,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,SpaceX,Business Analyst (Starlink Growth),complete_scan
+gh:spacex:8657722002,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,SpaceX,Electrician (Starlink),complete_scan
+gh:spacex:8960569002,2026-12-10T23:12:54.483Z,2026-11-24T20:42:14.987Z,16.1,SpaceX,Embedded Software Engineer (Starlink),complete_scan
+gh:spacex:8957456002,2026-12-10T23:12:54.483Z,2026-11-21T01:22:16.425Z,19.9,SpaceX,Global GTM Strategy Lead (Starlink),complete_scan
+gh:spacex:8780622002,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,SpaceX,Mission Integration Engineer (Security Products) - Top Secret Clearance,complete_scan
+gh:spacex:8975415002,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,SpaceX,Recruiting Coordinator,complete_scan
+gh:spacex:8946329002,2026-12-10T23:12:54.483Z,2026-11-30T23:27:16.922Z,10,SpaceX,Recruiting Coordinator,complete_scan
+gh:spacex:8960745002,2026-12-10T23:12:54.483Z,2026-12-01T18:30:11.426Z,9.2,SpaceX,Sr. Embedded Software Engineer (Starlink)   ,complete_scan
+gh:spacex:8904060002,2026-12-10T23:12:54.483Z,2026-12-10T02:20:25.575Z,0.9,SpaceX,Sr. Financial Analyst,complete_scan
+gh:spacex:8888839002,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,SpaceX,Sr. Financial Analyst,complete_scan
+gh:sumologic:8411375,2026-12-10T23:12:54.483Z,2026-11-30T14:42:56.934Z,10.4,Sumo Logic,Principal Product Manager,complete_scan
+gh:sumologic:8411325,2026-12-10T23:12:54.483Z,2026-11-25T04:15:57.751Z,15.8,Sumo Logic,Principal Product Marketing Manager,complete_scan
+gh:verkada:5181838007,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Verkada,Senior Android Engineer - Alarms,complete_scan
+gh:verkada:5148053007,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Verkada,Senior Software Engineer - Native Application,complete_scan
+gh:wizinc:4700523006,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Wiz,"Majors Account Executive, PNW",complete_scan
+gh:zscaler:5283492007,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Zscaler,Principal Software Development Engineer,complete_scan
+cisco:rss:CISCISGLOBAL2024877EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-12-05T17:27:31.895Z,5.2,Cisco,Software Engineer,complete_pass
+cisco:rss:CISCISGLOBAL2025881EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,Cisco,Sales Development Representative II (Full Time) United States - Security,complete_pass
+cisco:rss:CISCISGLOBAL2027857EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-12-01T18:30:11.426Z,9.2,Cisco,Software Engineer (Hybrid),complete_pass
+ashby:secondfrontsystems:9226400a-1362-48a9-a18c-102a63276e00,2026-12-10T23:12:54.483Z,2026-12-10T11:13:03.071Z,0.5,Second Front Systems,VP of Engineering,complete_scan
+ashby:wealthsimple:8da0f3ad-887f-4517-b150-9e92adb0f30c,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Wealthsimple,Quantitative Trader,complete_scan
+gh:wing:8606961002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Wing,"Data Scientist Manager, Engineering",complete_scan
+radancy:panw:104404989840,2026-12-10T23:12:54.483Z,2026-12-10T02:20:25.575Z,0.9,Palo Alto Networks,Staff Software Engineer Quantum Safe Security,complete_scan
+radancy:panw:97192242448,2026-12-10T23:12:54.483Z,2026-11-20T03:13:07.351Z,20.8,Palo Alto Networks,Cortex And Cloud Sales Specialist Major Accounts,complete_scan
+gh:mavenclinic:8868164002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Maven Clinic,"Senior Manager, GTM Narrative",complete_scan
+gh:truveta:6240727004,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Truveta,Software Engineer - Data Fulfillment,complete_scan
+gh:coreweave:4724885006,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,CoreWeave,Sales Development Rep,complete_scan
+gh:coreweave:4670593006,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,CoreWeave,"Senior Software Engineer II, Inference",complete_scan
+gh:coreweave:4706027006,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,CoreWeave,"Staff Software Engineer, MetalDev",complete_scan
+gh:affirm:8201469003,2026-12-10T23:12:54.483Z,2026-11-21T17:51:43.508Z,19.2,Affirm,"Software Engineer I, Backend (Streaming Infra)",complete_scan
+gh:affirm:8201471003,2026-12-10T23:12:54.483Z,2026-11-21T17:51:43.508Z,19.2,Affirm,"Software Engineer I, Backend (Streaming Infra)",complete_scan
+gh:affirm:8221921003,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,Affirm,"Software Engineer I, Fullstack (Disputes Platform)",complete_scan
+gh:cloudflare:8406156,2026-12-10T23:12:54.483Z,2026-11-20T17:30:27.385Z,20.2,Cloudflare,Senior Commercial Account Executive (New York City),complete_scan
+gh:doordashusa:4820117,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,DoorDash,Full-time Line Cook,complete_scan
+gh:elastic:8260105,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Elastic,Sr Accountant,complete_scan
+gh:relativity:8881993002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Relativity,"Environmental Test Technician I, First Shift",complete_scan
+gh:relativity:8925672002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Relativity,Lead Avionics PCBA Technician,complete_scan
+gh:relativity:8895582002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Relativity,"Supervisor, Laser Specialists",complete_scan
+gh:salesloft:8404246,2026-12-10T23:12:54.483Z,2026-11-23T22:05:06.157Z,17,Salesloft,Senior Corporate Accountant - Tax,complete_scan
+gh:veeamsoftware:5020564101,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Veeam,"Specialist Engineer, Technical Support, VBR",complete_scan
+ashby:abnormal:34ac5fcf-3c4e-41b5-a01f-88cd0732843a,2026-12-10T23:12:54.483Z,2026-12-10T02:20:25.575Z,0.9,Abnormal AI,"Enterprise Account Executive, New England",complete_scan
+ashby:fieldguide:2fa34198-0a6c-4f30-8bd2-c511af38844a,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Fieldguide,Senior Social Media & Content Manager,complete_scan
+ashby:fieldguide:a101b9b7-fa37-4be2-a623-cd6b5a478c44,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Fieldguide,Senior Demand Generation Manager,complete_scan
+ashby:lumos:37ecfa5a-f047-4b70-a29b-79cc885df706,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Lumos,"Software Engineer, AI Agent Governance",complete_scan
+ashby:rillet:c2014dd4-d897-48cb-904a-46fba53196fb,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Rillet,Customer Support Representative,complete_scan
+ashby:snowflake:6871df54-d22b-4417-bf49-322deea4ad29,2026-12-10T23:12:54.483Z,2026-11-20T17:30:27.385Z,20.2,Snowflake,Business Development & Capture - PubSec,complete_scan
+sr:boschgroup:744000165257245,2026-12-10T23:12:54.483Z,2026-12-04T19:11:05.510Z,6.2,Bosch,Material Handler,complete_search
+sr:boschgroup:744000161591740,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Quality Auditor (2nd Shift),complete_search
+sr:boschgroup:744000160688669,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Research Engineer - Robotics AI,complete_search
+sr:boschgroup:744000158540940,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Production Planner,complete_search
+sr:boschgroup:744000157143734,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Project Manager - Steering/EPS,complete_search
+sr:boschgroup:744000155331889,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,IT Technician Fab Support,complete_search
+sr:boschgroup:744000154516279,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Software Validation and Automated Testing Engineer,complete_search
+sr:boschgroup:744000153862599,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Product Marketing Manager,complete_search
+sr:boschgroup:744000152269239,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Electrical Engineer,complete_search
+sr:boschgroup:744000151876189,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Agentic Software Engineer,complete_search
+sr:boschgroup:744000143148529,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Bosch,Sr Product Marketing Manager ,complete_search
+gh:anthropic:5444002008,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Anthropic,"Internal Communications Manager, Product",complete_scan
+gh:anthropic:5454442008,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Anthropic,"Manager, Applied AI Cyber Specialists",complete_scan
+gh:anthropic:5041174008,2026-12-10T23:12:54.483Z,2026-12-07T22:23:19.956Z,3,Anthropic,Recruiting Coordinator [contract],complete_scan
+gh:axon:7782145003,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Axon,"Account Executive, CEW",complete_scan
+gh:axon:7782143003,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Axon,"Account Executive, CEW",complete_scan
+gh:axon:7782144003,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Axon,"Account Executive, CEW",complete_scan
+gh:coalition:4740080005,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Coalition,"Staff Software Engineer, Auth/Accounts",complete_scan
+gh:coalition:4740079005,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Coalition,"Staff Software Engineer, Auth/Accounts",complete_scan
+gh:figma:6219995004,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Figma,"PhD Intern, Software Engineer - Graphics (2027)",complete_scan
+phenom:bcg:BCG1US58289EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,Boston Consulting Group,Senior Site Reliability Engineer,complete_pass
+phenom:bcg:BCG1US59379EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-11-22T22:02:50.277Z,18,Boston Consulting Group,Site Reliability Engineer Director,complete_pass
+phenom:bcg:BCG1US59378EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,Boston Consulting Group,Site Reliability Engineer Senior Manager,complete_pass
+phenom:bcg:BCG1US55697EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-11-22T15:57:15.604Z,18.3,Boston Consulting Group,"Associate, Prague",complete_pass
+phenom:bcg:BCG1US26200EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,Boston Consulting Group,"Visiting Junior Associate or Visiting Associate, Internship, Egypt",complete_pass
+phenom:bcg:BCG1US26749EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,Boston Consulting Group,"Project Leader, Full-Time, Egypt",complete_pass
+phenom:bcg:BCG1US26199EXTERNALENGLOBAL,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,Boston Consulting Group,"Junior Associate or Associate, Full-Time, Egypt",complete_pass
+ashby:airwallex:34d5ea3b-08f0-465d-967b-ad2a054f3e36,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Airwallex,"Head of Strategic Accounts, Enterprise, Americas",complete_scan
+ashby:ashby:f40ef345-82a8-4956-9150-193b4fdf8183,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Ashby,Senior Product Designer,complete_scan
+ashby:ashby:2373fcd5-144b-4d66-a98b-dd0efb4eb9d1,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Ashby,Staff Product Designer,complete_scan
+ashby:cerebras:ddc0eea7-3d35-41b5-98de-8978b1c7cdcf,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Cerebras,AI Inference Core - Senior Senior Software Engineer for DevOps,complete_scan
+ashby:cerebras:70f859f8-ea99-42bb-a2ac-ac0d230a2929,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Cerebras,AI Inference Core - Senior Infrastructure Software Engineer,complete_scan
+lever:pigment:9aae74f6-96df-4e17-a100-5ed76c1ce8d5,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,Pigment,GTM Engineer,complete_scan
+ashby:harvey:89d41987-0df3-4817-bb55-c83e321a8b2f,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Harvey,"Account Executive, Enterprise (Public Sector - State & Local)",complete_scan
+ashby:hex:2020e2c6-43de-48f8-ba67-b9574b929531,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Hex,"Partner Manager, SIs",complete_scan
+ashby:deaa6ad2-d184-436b-b69e-17f761da1d94:ea7f9c05-8a85-4800-99fe-1fc9ee1fbdc6,2026-12-10T23:12:54.483Z,2026-11-20T04:50:02.629Z,20.8,Spring Health,Global Care Navigator - U.S. Based,complete_scan
+ashby:langchain:6b6ee951-6f94-4a2f-9e53-8410e9928614,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,LangChain,Enterprise Account Executive (Colorado),complete_scan
+gh:syllo:4329185009,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,Syllo,Sales Enablement Manager,complete_scan
+ashby:chargerobotics:c2dd1643-7e5f-49a7-b63c-b1effdc6ae10,2026-12-10T23:12:54.483Z,2026-11-21T23:36:19.243Z,19,Charge Robotics,Senior Robotics Integration Engineer,complete_scan
+gh:fastly:8304308,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Fastly,"Senior Director, PR & Communications",complete_scan
+gh:fastly:8261429,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Fastly,Staff Software Engineer - Linux Kernel,complete_scan
+gh:fivetran:7812269003,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Fivetran,"Principal Software Engineer, AI Tooling & Adoption",complete_scan
+gh:newrelic:5499399008,2026-12-10T23:12:54.483Z,2026-12-08T22:22:09.784Z,2,New Relic,Principal Software Engineer - AI Platform,complete_scan
+gh:newrelic:5287057008,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,New Relic,Senior Cloud Partner Sales Manager (AWS & Microsoft Azure),complete_scan
+gh:newrelic:5505866008,2026-12-10T23:12:54.483Z,2026-12-08T23:12:52.986Z,2,New Relic,Senior Software Engineer - IAM,complete_scan
+lever:quantinuum:102c5966-fee1-4908-993e-7d0d75f4e238,2026-12-10T23:12:54.483Z,2026-12-10T02:20:25.575Z,0.9,Quantinuum,Inspector - 1029,complete_scan
+lever:quantinuum:60f7de4e-4c99-4ba4-902f-003a318160a8,2026-12-10T23:12:54.483Z,2026-12-10T02:20:25.575Z,0.9,Quantinuum,Software Infrastructure Engineer - 1162,complete_scan
+ashby:hims-and-hers:0afecfcf-7713-4d7e-96d0-5a7492704de0,2026-12-10T23:12:54.483Z,2026-11-24T20:42:14.987Z,16.1,Hims & Hers,Inventory Clerk,complete_scan
+ashby:horizon3ai:365934de-404e-4ed1-9cff-5a7569491ddc,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Horizon3.ai,"Senior Backend Engineer, Onboarding and Provisioning",complete_scan
+ashby:openai:0dc7f3f1-0f8c-4d71-8264-ae0f208efeb1,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,OpenAI,Technical Recruiter,complete_scan
+ashby:hippocraticai:184f3142-fbd1-4b1e-a421-c4044e9db375,2026-12-10T23:12:54.483Z,2026-12-10T11:13:03.071Z,0.5,Hippocratic AI,Senior Software Engineer,complete_scan
+gh:cresta:5476118008,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,Cresta,AI Growth Engineer,complete_scan
+gh:cresta:5448328008,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,Cresta,Growth Engineer,complete_scan
+gh:cresta:5476127008,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,Cresta,Marketing Engineer (AI Agents),complete_scan
+phenom:pwc:PUVPUIUS774717WDEXTERNALENUS,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,PwC,Oracle Cloud Finance Consultant - Senior Manager,complete_pass
+phenom:pwc:PUVPUIUS777545WDEXTERNALENUS,2026-12-10T23:12:54.483Z,2026-12-03T12:40:48.844Z,7.4,PwC,"Sales Pursuit Proposal Manager, Managed Services",complete_pass
+ashby:permitflow:e4dc39b0-4796-46b3-a55d-fa0634c1be20,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,PermitFlow,"Director, Customer Success (Enterprise)",complete_scan
+gh:lithic:6164377004,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Lithic,"Business Operations Associate, Program Management",complete_scan
+ashby:sentry:1c34ea48-ab62-4b71-a7d7-d0ac9eb07bba,2026-12-10T23:12:54.483Z,2026-12-10T02:20:25.575Z,0.9,Sentry,"Software Engineer, Streaming Platform",complete_scan
+orc:jpmc:210793611,2026-12-10T23:12:54.483Z,2026-12-10T19:12:50.731Z,0.2,JPMorgan Chase,Real Time Payments- Product Manager - Senior Associate,complete_scan
+orc:jpmc:210794538,2026-12-10T23:12:54.483Z,2026-12-10T02:20:25.575Z,0.9,JPMorgan Chase,"Associate Banker, 20 Hours, Allen, TX - Allen East Branch",complete_scan
+orc:jpmc:210810542,2026-12-10T23:12:54.483Z,2026-12-09T17:20:47.792Z,1.2,JPMorgan Chase,"Associate Banker (20 hours) - Northeast 8th & 106th Financial Center Co-Location - Bellevue, WA",complete_scan
+orc:jpmc:210812019,2026-12-10T23:12:54.483Z,2026-12-09T17:20:47.792Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Saint Cloud Branch, Saint Cloud, FL",complete_scan
+orc:jpmc:210812667,2026-12-10T23:12:54.483Z,2026-12-09T17:20:47.792Z,1.2,JPMorgan Chase,"Associate Banker, 30 Hours, Bentonville, AR - South Walton Blvd Branch",complete_scan
+orc:jpmc:210813744,2026-12-10T23:12:54.483Z,2026-12-09T20:03:44.398Z,1.1,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Woodhaven, NY - Woodhaven Branch, Bilingual Spanish Required",complete_scan
+orc:jpmc:210814011,2026-12-10T23:12:54.483Z,2026-12-09T17:20:47.792Z,1.2,JPMorgan Chase,"Associate Banker, 30 Hours, Belmont, NC - Charlotte Belmont Branch",complete_scan
+orc:jpmc:210814392,2026-12-10T23:12:54.483Z,2026-12-09T20:03:44.398Z,1.1,JPMorgan Chase,"Associate Banker, 30 Hours, Yuma, AZ - Yuma Branch",complete_scan
+orc:jpmc:210814403,2026-12-10T23:12:54.483Z,2026-12-09T20:03:44.398Z,1.1,JPMorgan Chase,"Associate Banker, 30 Hours, San Luis, AZ - San Luis Branch",complete_scan
+orc:jpmc:210814409,2026-12-10T23:12:54.483Z,2026-12-09T17:20:47.792Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Phoenix, AZ - South Mountain Branch",complete_scan
+orc:jpmc:210814417,2026-12-10T23:12:54.483Z,2026-12-09T17:20:47.792Z,1.2,JPMorgan Chase,"Associate Banker, 30 Hours, Mesa, AZ - Gilbert and McKellips Branch",complete_scan
+orc:jpmc:210814528,2026-12-10T23:12:54.483Z,2026-12-09T19:12:52.287Z,1.2,JPMorgan Chase,"Associate Banker, 20 Hours, Hackettstown, NJ - Hackettstown Mountain Ave",complete_scan
+orc:jpmc:210814591,2026-12-10T23:12:54.483Z,2026-12-09T17:20:47.792Z,1.2,JPMorgan Chase,"Associate Banker, 20 Hours, Franklin, TN - Berry Farms Branch",complete_scan
+orc:jpmc:210814624,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Part Time (20 hour) Associate Banker, Greeley, CO - West Greeley Branch",complete_scan
+orc:jpmc:210814630,2026-12-10T23:12:54.483Z,2026-12-09T17:20:47.792Z,1.2,JPMorgan Chase,"Part Time (20 Hours) Associate Banker, Oro Valley, AZ - LaCanada and Lambert Branch",complete_scan
+orc:jpmc:210814632,2026-12-10T23:12:54.483Z,2026-12-09T20:03:44.398Z,1.1,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Plymouth, MN - Plymouth Branch",complete_scan
+orc:jpmc:210814669,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Part Time (20 hours) Associate Banker, Provo, UT - Provo University Ave Branch",complete_scan
+orc:jpmc:210814747,2026-12-10T23:12:54.483Z,2026-12-09T20:03:44.398Z,1.1,JPMorgan Chase,"Associate Banker, 20 Hours, Naples, FL - Radio Rd and Santa Barbara Blvd Branch",complete_scan
+orc:jpmc:210814834,2026-12-10T23:12:54.483Z,2026-12-09T19:12:52.287Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Amherst, NY - Eastview Plaza Branch",complete_scan
+orc:jpmc:210814934,2026-12-10T23:12:54.483Z,2026-12-09T19:12:52.287Z,1.2,JPMorgan Chase,"Associate Banker, 20 Hours, Downingtown, PA - Downingtown Brandywine Square Branch",complete_scan
+orc:jpmc:210815128,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Part Time (20 Hours) Associate Banker, Philadelphia, PA - Broad & Walnut Branch",complete_scan
+orc:jpmc:210781739,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Associate Banker, 30 Hours, Financial District San Francisco, CA Area - Multiple locations",complete_scan
+orc:jpmc:210804094,2026-12-10T23:12:54.483Z,2026-12-09T15:12:58.685Z,1.3,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, West Highland Branch, San Bernardino, CA Bilingual Spanish Required",complete_scan
+orc:jpmc:210805348,2026-12-10T23:12:54.483Z,2026-12-09T19:12:52.287Z,1.2,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Carmel Rancho Branch, Carmel, CA",complete_scan
+orc:jpmc:210813456,2026-12-10T23:12:54.483Z,2026-12-04T19:11:05.510Z,6.2,JPMorgan Chase,"Branch Operations Lead - La Mesa Branch, La Mesa, CA",complete_scan
+orc:jpmc:210813383,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,JPMorgan Chase,"Branch Operations Lead - Monticello, NY",complete_scan
+orc:jpmc:210813311,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,JPMorgan Chase,"Branch Operations Lead  - Saugus/Revere/Lynnfield Area, MA",complete_scan
+orc:jpmc:210812747,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,JPMorgan Chase,"Branch Operations Lead - Eastside South Market - Mercer Island, WA and Surrounding Areas",complete_scan
+orc:jpmc:210811863,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,JPMorgan Chase,Accounts Payable Supervisor - Chase Travel Procurement,complete_scan
+orc:jpmc:210802100,2026-12-10T23:12:54.483Z,2026-11-20T14:15:48.136Z,20.4,JPMorgan Chase,Lead Cybersecurity Architect,complete_scan
+orc:jpmc:210804571,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Branch Manager - Greater Philadelphia Market Hire - Philadelphia, PA",complete_scan
+orc:jpmc:210814233,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Branch Manager - East 18th Branch - Oakland, CA",complete_scan
+orc:jpmc:210814261,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Branch Manager Richmond, Berkeley, Oakland, CA",complete_scan
+orc:jpmc:210814968,2026-12-10T23:12:54.483Z,2026-12-09T15:12:58.685Z,1.3,JPMorgan Chase,"Branch Manager - South Preston Royal - Dallas, TX",complete_scan
+orc:jpmc:210815135,2026-12-10T23:12:54.483Z,2026-12-09T20:03:44.398Z,1.1,JPMorgan Chase,"Branch Manager- Olneyville, RI",complete_scan
+orc:jpmc:210815356,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Branch Manager- East Valley market- Gilbert, AZ",complete_scan
+orc:jpmc:210801408,2026-12-10T23:12:54.483Z,2026-12-09T19:12:52.287Z,1.2,JPMorgan Chase,"Relationship Banker, Central PA Market",complete_scan
+orc:jpmc:210810138,2026-12-10T23:12:54.483Z,2026-12-09T15:12:58.685Z,1.3,JPMorgan Chase,"Associate Relationship Banker- Rhode Island Area, RI",complete_scan
+orc:jpmc:210810168,2026-12-10T23:12:54.483Z,2026-12-09T19:12:52.287Z,1.2,JPMorgan Chase,"Associate Relationship Banker - Cantrell and Southridge Dr Branch - Little Rock, AR",complete_scan
+orc:jpmc:210810841,2026-12-10T23:12:54.483Z,2026-12-09T20:03:44.398Z,1.1,JPMorgan Chase,"Relationship Banker - Columbus East - Columbus, OH",complete_scan
+orc:jpmc:210813329,2026-12-10T23:12:54.483Z,2026-12-09T15:12:58.685Z,1.3,JPMorgan Chase,"Relationship Banker - Fishkill, NY",complete_scan
+orc:jpmc:210813773,2026-12-10T23:12:54.483Z,2026-12-09T15:12:58.685Z,1.3,JPMorgan Chase,"Relationship Banker- Metro Central Area, MA",complete_scan
+orc:jpmc:210814130,2026-12-10T23:12:54.483Z,2026-12-09T19:12:52.287Z,1.2,JPMorgan Chase,"Relationship Banker - Heritage South Market - Chicago, IL",complete_scan
+orc:jpmc:210814210,2026-12-10T23:12:54.483Z,2026-12-09T11:12:57.473Z,1.5,JPMorgan Chase,"Relationship Banker - Topanga Canyon - Canoga Park, CA",complete_scan
+orc:jpmc:210814235,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Relationship Banker Main St & Division Branch- Pleasanton, CA",complete_scan
+orc:jpmc:210814243,2026-12-10T23:12:54.483Z,2026-12-09T22:59:25.102Z,1,JPMorgan Chase,"Relationship Banker Castro Valley Branch- Castro Valley, CA",complete_scan
+orc:jpmc:210805920,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,JPMorgan Chase,"Strategy & Planning, Commerce Payments - Vice President",complete_scan
+orc:jpmc:210814327,2026-12-10T23:12:54.483Z,2026-12-07T20:31:45.422Z,3.1,JPMorgan Chase,"Early Careers Intern Program Management - Program Manager, Senior Associate",complete_scan
+orc:jpmc:210813307,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,JPMorgan Chase,Marketing AI Strategy & Transformation- Vice President,complete_scan
+orc:jpmc:210813223,2026-12-10T23:12:54.483Z,2026-12-01T18:30:11.426Z,9.2,JPMorgan Chase,Quantitative Trading & Research - Strategic Indices - Vice President,complete_scan
+orc:jpmc:210813237,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,JPMorgan Chase,Customer Success Manager,complete_scan
+orc:jpmc:210813100,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,JPMorgan Chase,"Senior Home Lending Advisor-Kenosha, WI",complete_scan
+orc:jpmc:210813133,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,JPMorgan Chase,Applied AI ML Lead,complete_scan
+wd:salesforce:JR366239,2026-12-10T23:12:54.483Z,2026-11-20T19:33:40.162Z,20.2,Salesforce,FINS IDO Manager,complete_search
+wd:salesforce:JR345876,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Salesforce,Technical Architect - Informatica MDM,complete_search
+wd:salesforce:JR367963-1,2026-12-10T23:12:54.483Z,2026-11-30T23:27:16.922Z,10,Salesforce,"Applied Learning, Labs & Delivery",complete_search
+wd:salesforce:JR366521-1,2026-12-10T23:12:54.483Z,2026-11-19T20:33:44.484Z,21.1,Salesforce,Community Manager,complete_search
+wd:salesforce:JR362886,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Salesforce,"Senior Software Engineer, Human Agent Interfaces (HAI)",complete_search
+wd:salesforce:JR367796,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Salesforce,"Senior Technical Consultant Informatica, MDM",complete_search
+wd:salesforce:JR362037,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Salesforce,Account SE - Enterprise Healthcare Payer,complete_search
+wd:salesforce:JR362176,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Salesforce,"Talent Attraction Partner, Futureforce AMER (Contract)",complete_search
+wd:salesforce:JR361910,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Salesforce,"Director of Product Management, Agentforce Voice Models",complete_search
+wd:salesforce:JR359820,2026-12-10T23:12:54.483Z,2026-11-21T21:58:58.541Z,19.1,Salesforce,"Senior Analyst/ Manager, Marketing Planning and Strategy",complete_search
+gh:adyen:8255695,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,Adyen,Senior Platform Engineer - Container Services,complete_scan
+gh:gitlab:8883597002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,GitLab,"Director of Engineering, Dedicated Infrastructure & Platforms",complete_scan
+gh:gitlab:8907694002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,GitLab,Ecosystem Operations Specialist,complete_scan
+gh:gitlab:8967026002,2026-12-10T23:12:54.483Z,2026-12-10T15:13:00.978Z,0.3,GitLab,Professional Services Technical Architect,complete_scan
+gh:orcasecurity:6163311004,2026-12-10T23:12:54.483Z,2026-12-03T01:01:20.817Z,7.9,Orca Security,Sales Development Representative ,complete_scan
+gh:zoominfo:8494771002,2026-12-10T23:12:54.483Z,2026-11-19T19:34:22.449Z,21.2,ZoomInfo,Sales Development Representative I,complete_scan
+gh:ethoslife:8919243002,2026-12-10T23:12:54.483Z,2026-12-08T13:53:14.470Z,2.4,Ethos,"Senior Director, Offline Marketing",complete_scan
+phenom:adobe:ADOBUSR172076EXTERNALENUS,2026-12-10T23:12:54.483Z,2026-11-22T15:57:15.604Z,18.3,Adobe,EHS Regional Manager (Americas),complete_pass
+phenom:adobe:ADOBUSR171521EXTERNALENUS,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,Adobe,"Head of Design, Adobe Creative",complete_pass
+phenom:adobe:ADOBUSR173920EXTERNALENUS,2026-12-10T23:12:54.483Z,2026-12-07T20:31:45.422Z,3.1,Adobe,Enterprise Sales Account Manager,complete_pass
+phenom:adobe:ADOBUSR172283EXTERNALENUS,2026-12-10T23:12:54.483Z,2026-11-22T02:50:32.012Z,18.8,Adobe,"Sr. Director, AI, Data Science & Engineering",complete_pass
+phenom:adobe:ADOBUSR173592EXTERNALENUS,2026-12-10T23:12:54.483Z,2026-12-07T20:31:45.422Z,3.1,Adobe,2027 University Graduate - Research Scientist/Engineer,complete_pass
