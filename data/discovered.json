@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-10T11:13:03.071Z",
+ "updated_at": "2026-12-10T15:13:00.978Z",
  "employers": [
   {
    "employer": "Slash",
@@ -6411,7 +6411,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 65 postings; ownership: postings mention pingidentity.com.",
       "date": "2026-12-10"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -6441,7 +6442,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 33 postings; ownership: linked from jamf.com.",
       "date": "2026-12-10"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -6471,7 +6473,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 5 postings; ownership: linked from conifers.ai.",
       "date": "2026-12-10"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -6501,7 +6504,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-10: board reachable with 6 postings; ownership: linked from andesite.ai.",
       "date": "2026-12-10"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },

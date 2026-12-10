@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 7 open roles first found 24 hours before 2026-12-10 11:32 (UTC). Updated after each collection, about 4 times a day.
+# 7 open roles first found 24 hours before 2026-12-10 15:31 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Pre-Sales Solutions Engineer - SIEM/Security Analytics / CTI (Central/West) | Anomali | Dallas, TX | remote | pay not stated | category: Sales & account management, Sales & solutions engineering, Threat intelligence & research, Data & analytics | level: Senior | posted 2026-10-26 | found 2026-12-10 | skills: SIEM / SOAR, SOC operations, Threat intelligence, SPL / Splunk, Scripting (Python / PowerShell), Data platforms (Snowflake, Databricks), Enterprise sales, Pipeline & revenue | https://jobs.lever.co/anomali/82cb2200-7b9c-45be-8a22-d8e4bd105515

@@ -1,5 +1,5 @@
 # Cache Flow: Product marketing (Marketing & GTM)
-# 22 open roles first found 24 hours before 2026-12-10 11:32 (UTC). Updated after each collection, about 4 times a day.
+# 22 open roles first found 24 hours before 2026-12-10 15:31 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Principal Product Marketing Manager, Firefly | Adobe | San Francisco, California, United States of A | onsite | pay $186,300–$269,900 | category: Product marketing, Brand, content & communications | level: Lead/principal | posted 2026-12-09 | found 2026-12-09 | req R173843 | skills: GRC & compliance, Go-to-market strategy, Product marketing, Positioning & messaging, Competitive intelligence, Demand generation, Brand, Social media | https://careers.adobe.com/us/en/job/R173843
