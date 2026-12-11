@@ -10848,3 +10848,317 @@ wd:crowdstrike:R30925,2026-12-11T19:12:54.335Z,2026-11-19T20:33:44.484Z,21.9,Cro
 wd:crowdstrike:R30622,2026-12-11T19:12:54.335Z,2026-11-19T23:55:25.225Z,21.8,CrowdStrike,Product Engineering Intern - Falcon Guardian,complete_search
 wd:crowdstrike:R30621,2026-12-11T19:12:54.335Z,2026-11-23T22:05:06.157Z,17.9,CrowdStrike,Product Engineering Intern - Threat Detection,complete_search
 phenom:adobe:ADOBUSR171442EXTERNALENUS,2026-12-11T19:12:54.335Z,2026-11-22T15:57:15.604Z,19.1,Adobe,Western Region Sr. Security Manager,complete_pass
+ashby:delinea:c5886f85-cfad-485a-a0f5-5216f864005d,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Delinea (incl. StrongDM),US and Canada Payroll Manager,complete_scan
+ashby:vclusterlabs:162791fa-8af3-4daf-9b71-de569d4bffdc,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,vCluster Labs,Enterprise Account Executive,complete_scan
+sr:checkpoint:744000154786960,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Check Point,Major Account Manager,complete_search
+ashby:slashfinancial:c69871af-77be-4047-8637-936af95a56b5,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Slash,"Software Engineer, Security",complete_scan
+gh:pindropsecurity:8403131,2026-12-11T23:12:57.231Z,2026-12-10T02:20:25.575Z,1.9,Pindrop,Staff Accountant,complete_scan
+gh:togetherai:5270409007,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,Together AI,Growth Marketing Intern (Summer 2027),complete_scan
+gh:coinbase:8265721,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Coinbase,Enterprise Engineer,complete_scan
+gh:coinbase:7739592,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Coinbase,Senior Machine Learning Engineer,complete_scan
+gh:coinbase:8054153,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Coinbase,"Staff Software Engineer, Customer Administration",complete_scan
+gh:guidepointsecurity:6284275004,2026-12-11T23:12:57.231Z,2026-12-08T22:22:09.784Z,3,GuidePoint Security,Office Manager (San Jose),complete_scan
+gh:gusto:8353774,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Gusto,"Channel Partnerships Manager, Investor Ecosystems (VC & PE)",complete_scan
+gh:gusto:8293217,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Gusto,Tax Resolution Advocate,complete_scan
+gh:harnessinc:5275254007,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Harness,Deployment Strategist - AppSec,complete_scan
+gh:gomotive:8811798002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Motive,"Director, Security Compliance and Trust",complete_scan
+gh:gomotive:8925055002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Motive,Lead Support Engineer,complete_scan
+gh:gomotive:8822731002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Motive,Senior Technical SEO Specialist,complete_scan
+ashby:crusoe:9f84d6cc-6efe-4fd3-aa22-80a5003cd924,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,Staff Cloud Support Engineer,complete_scan
+ashby:crusoe:cef69daa-ad08-4fd8-9680-f0e60f7936be,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,Manufacturing Engineering Manager,complete_scan
+ashby:crusoe:5d36a560-f2b1-4588-93d9-fa365794ab07,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,Senior Network Engineer,complete_scan
+ashby:crusoe:8e2f8cce-e727-484a-a8bf-c4c5b6a615a8,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,"Manager, Power Distribution Programs",complete_scan
+ashby:crusoe:59debd8a-2f96-4da3-98d8-4b4ef9497e79,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,Workplace Coordinator,complete_scan
+ashby:crusoe:70c0adde-d850-4f73-80b8-36d255f0beb0,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,"Project Manager II, Power Distribution (Switchboard Program)",complete_scan
+ashby:crusoe:93c99cb7-4528-49f0-a367-60013190a86e,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,"Project Manager II, Power Distribution (New Product LV/MV)",complete_scan
+ashby:crusoe:3184315a-93c6-4557-ace3-e561266761fe,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,"Senior Project Manager, Special Projects - Power Distribution",complete_scan
+ashby:crusoe:f3d7e76e-5356-48c2-968b-0c8b632a5d47,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,"Senior Staff Software Engineer, AI Model Lifecycle",complete_scan
+ashby:crusoe:042fbe44-edfa-4447-8982-0487c39078d7,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Crusoe,"Senior Network Production Engineer, Operations",complete_scan
+ashby:headway:ee410415-31ce-45ed-bc9a-662208900818,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Headway,"Director, Payer Marketing",complete_scan
+ashby:linear:b4df9dbe-618e-4a3b-874c-c9abf87ca5c0,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Linear,"Product Support Specialist, Eastern/Central Time",complete_scan
+gh:healthverity:5429683008,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,HealthVerity,Senior Security Engineer,complete_scan
+ashby:rogo:8acdb4ca-e0e4-4600-b012-ff850b145ebe,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Rogo,"Talent Acquisition | Recruiter, Financial Services ",complete_scan
+ashby:socket:9aaa8a72-afc5-4c09-a8bc-c2ad7705c1b2,2026-12-11T23:12:57.231Z,2026-12-04T00:34:05.186Z,7.9,Socket,Commercial Account Executive,complete_scan
+gh:andurilindustries:5219004007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Business Operations, Anduril",complete_scan
+gh:andurilindustries:5092442007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Channel Relationship Manager, Connected Warfare",complete_scan
+gh:andurilindustries:5286436007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,Environmental Health & Safety Manager,complete_scan
+gh:andurilindustries:5174848007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Manufacturing Test Engineer, Electrical/Mechanical",complete_scan
+gh:andurilindustries:5213099007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Material Planner III, Air Dominance & Strike",complete_scan
+gh:andurilindustries:5206585007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Program Finance Manager, AD&S",complete_scan
+gh:andurilindustries:5270172007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Senior Analyst, Proposal and Capture",complete_scan
+gh:andurilindustries:5308524007,2026-12-11T23:12:57.231Z,2026-11-24T20:42:14.987Z,17.1,Anduril,Senior Electrical Engineer,complete_scan
+gh:andurilindustries:5308540007,2026-12-11T23:12:57.231Z,2026-11-24T20:42:14.987Z,17.1,Anduril,Senior Electrical Engineer,complete_scan
+gh:andurilindustries:5242311007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Senior Manager, Growth Operations",complete_scan
+gh:andurilindustries:5255599007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,Senior Scientist,complete_scan
+gh:andurilindustries:5243308007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,Senior Supplier Quality Engineer - Sentry,complete_scan
+gh:andurilindustries:5289302007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Senior Systems Engineer, Marine Corp Vehicles",complete_scan
+gh:andurilindustries:5162764007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Senior Technical Sourcer, Manufacturing",complete_scan
+gh:andurilindustries:5162762007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Senior Technical Sourcer, Manufacturing",complete_scan
+gh:andurilindustries:5162765007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Senior Technical Sourcer, Manufacturing",complete_scan
+gh:andurilindustries:5253211007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Senior TPM, Mathematical Software & Algorithms",complete_scan
+gh:andurilindustries:5289311007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Systems Engineer, Ground Maneuver Programs",complete_scan
+gh:andurilindustries:5295460007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Technical Recruiter, Warehousing (Contract) ",complete_scan
+gh:andurilindustries:5162752007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Technical Sourcer, Manufacturing",complete_scan
+gh:andurilindustries:5162755007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Technical Sourcer, Manufacturing",complete_scan
+gh:andurilindustries:5162753007,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Anduril,"Technical Sourcer, Manufacturing",complete_scan
+gh:okta:8350336,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Okta,"Manager, Field Process & Systems",complete_scan
+gh:okta:8304288,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Okta,Senior Data Analyst (Auth0),complete_scan
+gh:stripe:8163183,2026-12-11T23:12:57.231Z,2026-12-09T22:59:25.102Z,2,Stripe,Technical Recruiter (Fixed Term Contract),complete_scan
+gh:tenableinc:5507839008,2026-12-11T23:12:57.231Z,2026-12-11T15:12:54.338Z,0.3,Tenable,Federal Territory Account Manager- FSI,complete_scan
+gh:usenourish:5471124008,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,Nourish,IT Operations Engineer,complete_scan
+ashby:1password:d8027704-aab7-41de-96f4-9b3ac005813e,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,1Password,"VP, Engineering",complete_scan
+ashby:benchling:8f47c31f-4fd1-4108-92c0-98fc85feb7b0,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Benchling,Enterprise Solutions Architect,complete_scan
+html:apple:k-12-education-business-development-executive,2026-12-11T23:12:57.231Z,2026-12-11T19:12:54.335Z,0.2,Apple,K-12 Education Business Development Executive,complete_scan
+html:apple:us-manager,2026-12-11T23:12:57.231Z,2026-12-10T19:12:50.731Z,1.2,Apple,US-Manager,complete_scan
+html:apple:us-operations-lead,2026-12-11T23:12:57.231Z,2026-12-04T19:11:05.510Z,7.2,Apple,US-Operations Lead,complete_scan
+html:apple:back-end-engineer-mso,2026-12-11T23:12:57.231Z,2026-12-11T19:12:54.335Z,0.2,Apple,Back End Engineer (MSO),complete_scan
+html:apple:senior-machine-learning-engineer-ads-bidding-pacing,2026-12-11T23:12:57.231Z,2026-12-11T19:12:54.335Z,0.2,Apple,Senior Machine Learning Engineer - Ads Bidding & Pacing,complete_scan
+html:apple:devices-hw-tools-and-ai-engineer,2026-12-11T23:12:57.231Z,2026-12-11T19:12:54.335Z,0.2,Apple,Devices HW Tools and AI Engineer,complete_scan
+html:apple:engineering-project-manager-sap-payments-trade-in-is-t-enterprise-systems,2026-12-11T23:12:57.231Z,2026-12-11T17:34:16.819Z,0.2,Apple,"Engineering Project Manager (SAP Payments & Trade In), IS&T Enterprise Systems",complete_scan
+html:apple:devops-engineer,2026-12-11T23:12:57.231Z,2026-12-11T17:34:16.819Z,0.2,Apple,DevOps Engineer,complete_scan
+html:apple:software-engineer-security-server-applications-enterprise-technology-services,2026-12-11T23:12:57.231Z,2026-12-11T17:34:16.819Z,0.2,Apple,"Software Engineer Security Server Applications, Enterprise Technology Services",complete_scan
+html:apple:senior-financial-associate-analyst,2026-12-11T23:12:57.231Z,2026-12-11T17:34:16.819Z,0.2,Apple,Senior Financial Associate/Analyst,complete_scan
+html:apple:us-technical-specialist,2026-12-11T23:12:57.231Z,2026-12-09T19:12:52.287Z,2.2,Apple,US-Technical Specialist,complete_scan
+html:apple:apple-ads-business-program-manager-sales-tools,2026-12-11T23:12:57.231Z,2026-12-11T17:34:16.819Z,0.2,Apple,"Apple Ads – Business Program Manager, Sales Tools",complete_scan
+html:apple:project-manager-americas-business-process-reengineering,2026-12-11T23:12:57.231Z,2026-12-11T15:12:54.338Z,0.3,Apple,Project Manager- Americas Business Process Reengineering,complete_scan
+html:apple:soc-physical-design-engineer-pnr,2026-12-11T23:12:57.231Z,2026-12-11T15:12:54.338Z,0.3,Apple,"SoC Physical Design Engineer, PnR",complete_scan
+html:apple:soc-validation-engineer,2026-12-11T23:12:57.231Z,2026-12-11T19:12:54.335Z,0.2,Apple,SoC Validation Engineer,complete_scan
+gh:omadahealth:8055515,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Omada Health,"Senior Software Engineer, Data & AI Platform",complete_scan
+orc:fortinet:25149,2026-12-11T23:12:57.231Z,2026-12-01T18:30:11.426Z,10.2,Fortinet,Inside Territory Account Manager,complete_scan
+gh:assemblyai:4758185005,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,AssemblyAI,Senior Security Engineer,complete_scan
+gh:alphasense:8904986002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,AlphaSense,Senior Accountant,complete_scan
+gh:databricks:8701067002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Databricks,Executive Assistant,complete_scan
+gh:databricks:8739484002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Databricks,Sr. Forward Deployed Engineer,complete_scan
+gh:databricks:8494142002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Databricks,Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences,complete_scan
+gh:databricks:8494148002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Databricks,Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences,complete_scan
+gh:databricks:8494146002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Databricks,Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences,complete_scan
+gh:databricks:8494145002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Databricks,Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences,complete_scan
+gh:databricks:8494144002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Databricks,Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences,complete_scan
+gh:databricks:8494143002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Databricks,Sr. Forward Deployed Engineer (FDE) - Healthcare & Life Sciences,complete_scan
+gh:knowbe4:8974960002,2026-12-11T23:12:57.231Z,2026-12-07T22:23:19.956Z,4,KnowBe4,Brand Marketing Summer Internship (Hybrid) ,complete_scan
+gh:mongodb:8395822,2026-12-11T23:12:57.231Z,2026-11-19T21:51:17.575Z,22.1,MongoDB,"Senior Program Manager, Governance, Risk and Compliance",complete_scan
+gh:mongodb:8457368,2026-12-11T23:12:57.231Z,2026-12-10T23:12:54.483Z,1,MongoDB,Senior Solutions Architect,complete_scan
+gh:mongodb:8340799,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,MongoDB,Senior Solutions Architect (Pre-Sales),complete_scan
+gh:spacex:8761271002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,"Automation & Controls Engineer, Launch Pad (Starship)",complete_scan
+gh:spacex:8553649002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Build Engineer (Starship),complete_scan
+gh:spacex:8563891002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Build Engineer (Starship) - Nights,complete_scan
+gh:spacex:8563890002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Build Engineer (Super Heavy Booster),complete_scan
+gh:spacex:8727564002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Facilities Specialist,complete_scan
+gh:spacex:8576029002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Integration Engineer (Starship),complete_scan
+gh:spacex:8567325002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Integration Engineer (Super Heavy Booster),complete_scan
+gh:spacex:8553658002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Integration & Test Engineer (Starship),complete_scan
+gh:spacex:8933529002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Lead MEP Design Engineer,complete_scan
+gh:spacex:8943809002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Lead Physical Security Hardware Specialist (Central Texas),complete_scan
+gh:spacex:8927481002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Lead Structural Engineer (MEP Design),complete_scan
+gh:spacex:8971791002,2026-12-11T23:12:57.231Z,2026-12-04T00:34:05.186Z,7.9,SpaceX,"Manager, Logistics",complete_scan
+gh:spacex:8584156002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Manufacturing Integration Engineer (Starship),complete_scan
+gh:spacex:8727922002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Sr. Facilities Specialist,complete_scan
+gh:spacex:8919699002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Starship Engineer,complete_scan
+gh:spacex:8563892002,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,SpaceX,Welding Build Engineer (Starship),complete_scan
+gh:zscaler:5292845007,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Zscaler,Partner Business Manager - Partner Sales,complete_scan
+gh:zscaler:5200877007,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Zscaler,Tax Manager,complete_scan
+cisco:rss:CISCISGLOBAL2031481EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-23T22:48:25.691Z,18,Cisco,Lead Product Designer - AI and Platform Experience,complete_pass
+cisco:rss:CISCISGLOBAL2031964EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-19T21:51:17.575Z,22.1,Cisco,Advanced Packaging Layout Engineering Team Leader (Substrate & Interposer) (Hybrid),complete_pass
+cisco:rss:CISCISGLOBAL2028992EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Cisco,Senior AI Operations Engineer,complete_pass
+cisco:rss:CISCISGLOBAL2030934EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Cisco,Product Lifecycle Supply Chain Project Specialist II (Full-Time) - United States,complete_pass
+cisco:rss:CISCISGLOBAL2029041EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-23T22:48:25.691Z,18,Cisco,"Director, Splunk Events",complete_pass
+cisco:rss:CISCISGLOBAL2028419EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-20T01:50:20.284Z,21.9,Cisco,Adoption Engineer - Federal - ThousandEyes (Remote),complete_pass
+cisco:rss:CISCISGLOBAL2032893EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-12-03T12:40:48.844Z,8.4,Cisco,"Leader, Solutions Engineer",complete_pass
+cisco:rss:CISCISGLOBAL2026092EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-12-08T22:22:09.784Z,3,Cisco,Software Engineer,complete_pass
+cisco:rss:CISCISGLOBAL2024804EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Cisco,Strategy and Planning Manager MBA (Intern) - United States,complete_pass
+cisco:rss:CISCISGLOBAL2028119EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-12-03T12:40:48.844Z,8.4,Cisco,Platform Software Engineer – AI/ML & GPU Infrastructure,complete_pass
+cisco:rss:CISCISGLOBAL2028994EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-12-03T12:40:48.844Z,8.4,Cisco,Senior Staff Software Engineer,complete_pass
+cisco:rss:CISCISGLOBAL2030981EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-12-01T18:30:11.426Z,10.2,Cisco,"Senior Manager, Architecture & Competitive Enablement",complete_pass
+cisco:rss:CISCISGLOBAL2030985EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-12-01T18:30:11.426Z,10.2,Cisco,Security Architecture Analyst,complete_pass
+cisco:rss:CISCISGLOBAL2029686EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-24T20:42:14.987Z,17.1,Cisco,Account Executive - Portfolio,complete_pass
+cisco:rss:CISCISGLOBAL2030893EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-12-08T18:48:44.767Z,3.2,Cisco,Consulting Engineer,complete_pass
+cisco:rss:CISCISGLOBAL2030439EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Cisco,ASIC Engineering Technical Leader,complete_pass
+cisco:rss:CISCISGLOBAL2032287EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-12-03T14:14:56.068Z,8.4,Cisco,Account Executive - Portfolio - Istanbul,complete_pass
+lever:lyrahealth:7ad7472c-2144-4109-9c50-6c2bd81517cb,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Lyra Health,"Director, Marketing - Health Plans & Health Systems",complete_scan
+lever:lyrahealth:34c559b1-5d70-4ced-8667-d270c454da64,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Lyra Health,Neurodiversity Navigator,complete_scan
+lever:zoox:a90cfd71-9434-4013-adf1-85111e5ce65f,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Zoox,Hardware Engineer,complete_scan
+ashby:lambda:061cf79b-0e95-4082-8805-5822499441f1,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Lambda,Senior Solution Engineer,complete_scan
+ashby:pika:ab076a0a-8abc-4110-a0ab-a56e276ac891,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Pika,Head of Growth,complete_scan
+ashby:secondfrontsystems:59afd994-6c52-4000-b24a-9f19d2102a14,2026-12-11T23:12:57.231Z,2026-12-10T11:13:03.071Z,1.5,Second Front Systems,Senior Forward Deployed Engineer - Implementation Focus,complete_scan
+ashby:skydio:e8c33c0d-fdaa-497b-9f2c-fce117e02ec9,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Skydio,"Key Account Director, Corrections",complete_scan
+ashby:skydio:09939c41-c52a-4427-bb35-9c8658424e57,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Skydio,Accounts Payable Accountant,complete_scan
+ashby:suno:7b81d3fa-8a84-4d3a-b681-a6b06974e01e,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Suno,"Senior / Staff Data Scientist, Growth Product",complete_scan
+ashby:suno:2b0cd5e3-0e97-4c85-a959-56a421300ea4,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Suno,"Senior / Staff Full-Stack Engineer, AI Visuals",complete_scan
+radancy:panw:102615664672,2026-12-11T23:12:57.231Z,2026-11-20T03:13:07.351Z,21.8,Palo Alto Networks,"Manager, Solutions Consulting",complete_scan
+gh:mavenclinic:8655899002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Maven Clinic,"Senior Director, Member Growth ",complete_scan
+gh:coreweave:4658647006,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,CoreWeave,Product Strategy Principal - Portfolio Business Cadences and Initiatives,complete_scan
+gh:coreweave:4715831006,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,CoreWeave,Senior GBS Financial Operations Manager,complete_scan
+gh:affirm:7999870003,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Affirm,"Manager, Software Engineering (Marketplace Performance)",complete_scan
+gh:affirm:8031022003,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Affirm,"Senior Director, Revenue Marketing Services",complete_scan
+gh:beyondtrust:8331655,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,BeyondTrust,Sr Security Technical Program Manager,complete_scan
+gh:doordashusa:7176076,2026-12-11T23:12:57.231Z,2026-12-08T20:29:22.738Z,3.1,DoorDash,"Advanced Specialist, NV Merchant Sentiment",complete_scan
+gh:doordashusa:8221803,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,DoorDash,"Engineering Manager, Parcel",complete_scan
+gh:doordashusa:8209236,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,DoorDash,"Senior Associate, Strategy & Operations, DoorDash for Business (Merchant)",complete_scan
+gh:doordashusa:8350324,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,DoorDash,"Senior Associate, Strategy & Operations, DoorDash for Business (Self Serve Meal Manager)",complete_scan
+gh:elastic:8266958,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Elastic,Inside Account Executive (Hunter AE) - Bay Area,complete_scan
+gh:elastic:8245817,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Elastic,Principal Software Engineer I - Platform Billing Core,complete_scan
+gh:elastic:8249255,2026-12-11T23:12:57.231Z,2026-11-19T21:51:17.575Z,22.1,Elastic,Senior Software Engineer - Platform Billing Core,complete_scan
+gh:elastic:8079517,2026-12-11T23:12:57.231Z,2026-11-25T04:15:57.751Z,16.8,Elastic,Sr. Solutions Architect - Mid Market West (Presales),complete_scan
+gh:recordedfuture:8917956002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Recorded Future,Senior Threat Intelligence Analyst,complete_scan
+gh:relativity:8547676002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Relativity,Launch Mechanical Engineer II ,complete_scan
+gh:relativity:8869613002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Relativity,"Master NDE Inspector, Eddy Current Testing, Second Shift",complete_scan
+gh:vercel:6201179004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Vercel,Partner Solutions Engineer,complete_scan
+ashby:abnormal:f74cd520-13c3-453e-962c-1105a7f09ea9,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,Abnormal AI,"Senior Director, Field Operations",complete_scan
+ashby:baseten:ddbd38d0-1914-4bac-9381-75a72f5023ca,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Baseten,Senior People Business Partner,complete_scan
+gh:chime:8840205002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Chime,Staff AI/ML Engineer,complete_scan
+ashby:snowflake:fbe9833c-f148-4f45-93ad-f34895a85b0a,2026-12-11T23:12:57.231Z,2026-11-20T17:30:27.385Z,21.2,Snowflake,Deal Desk Manager,complete_scan
+ashby:snowflake:da2d8c93-5d33-4fdc-8510-08126d3df5eb,2026-12-11T23:12:57.231Z,2026-11-20T17:30:27.385Z,21.2,Snowflake,Senior FP&A Manager - Partnerships & Investments,complete_scan
+sr:boschgroup:744000160738237,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Bosch,Principal Facilities Electrical Engineer (High Voltage),complete_search
+sr:boschgroup:744000155823279,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Bosch,Warehouse Associate II (2nd Shift),complete_search
+sr:boschgroup:744000154446959,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Bosch,Sheet Metal Team Lead (3rd Shift-10p),complete_search
+ashby:trm-labs:45166a6e-6337-4132-9429-930cde7fd499,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,TRM Labs,Technical Recruiter – Security,complete_scan
+ashby:trm-labs:05e0bd56-3b47-41b8-85fe-b883c1b62d2d,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,TRM Labs,Business Recruiter - Sales (United States),complete_scan
+ashby:trm-labs:d90d2ac3-d58d-4b63-b229-d2b09a4d8385,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,TRM Labs,Technical Recruiter - Engineering ,complete_scan
+ashby:trm-labs:d3621ca9-cf02-43dc-8695-2a71c3a089ee,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,TRM Labs,Technical Recruiter - Product (United States),complete_scan
+ashby:chariot:63ee391f-9ced-4c1d-a5e4-adcae52e88dd,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Chariot,Content Marketing,complete_scan
+gh:aircallioinc:4485411009,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Aircall,Customer Support Specialist,complete_scan
+gh:axon:8015261003,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Axon,Mechanical Engineer II (Onsite),complete_scan
+gh:axon:8222591003,2026-12-11T23:12:57.231Z,2026-12-03T01:01:20.817Z,8.9,Axon,Senior Roadshow Events Specialist,complete_scan
+gh:figma:6174190004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Figma,"Early Career, Inside Sales Representative (2027)",complete_scan
+gh:figma:6223693004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Figma,"Manager, Solutions Consulting",complete_scan
+gh:launchdarkly:7999776003,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,LaunchDarkly,Enterprise Acquisition Account Executive,complete_scan
+gh:launchdarkly:7803175003,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,LaunchDarkly,Mid-Market Account Executive,complete_scan
+gh:reddit:8399815,2026-12-11T23:12:57.231Z,2026-12-11T19:12:54.335Z,0.2,Reddit,"Client Account Manager, Large Customer Sales (Tech)",complete_scan
+gh:reddit:8212175,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Reddit,"Senior Product Manager, Go-To-Market Systems ",complete_scan
+gh:sentinellabs:8181989003,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,SentinelOne,"Account Executive, SMB (Mountain)",complete_scan
+gh:tanium:8126772,2026-12-11T23:12:57.231Z,2026-12-10T11:13:03.071Z,1.5,Tanium,Staff Identity and Access Management Engineer,complete_scan
+phenom:bcg:BCG1US54105EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Boston Consulting Group,AI Tech Associate - Istanbul | BCG Platinion,complete_pass
+phenom:bcg:BCG1US66383EXTERNALENGLOBAL,2026-12-11T23:12:57.231Z,2026-11-24T16:04:32.972Z,17.3,Boston Consulting Group,Oman Operations Junior Specialist,complete_pass
+ashby:airwallex:071a1daa-4dba-48dd-891c-f7f7848add3b,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Airwallex,"Manager, Global Controls & Obligations Management",complete_scan
+ashby:airwallex:f1940450-49c8-4423-87ed-a7684858be0a,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Airwallex,Global Sanctions Manager ,complete_scan
+ashby:amplitude:baf92c1c-621a-4c61-85da-d28142954bc7,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Amplitude,Emerging Enterprise Account Executive,complete_scan
+ashby:ashby:c62ec47a-8de9-4781-b1f7-563a229c4e90,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Ashby,GTM Systems Analyst,complete_scan
+ashby:harvey:85de4e2f-9ece-40a6-bea4-3ee94bba6c97,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Harvey,"Senior/Staff Product Manager, Vault",complete_scan
+ashby:harvey:d1669780-6956-4e5b-bc84-590267c565ea,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Harvey,"Senior/Staff Product Manager, Vault",complete_scan
+ashby:harvey:03b44b0d-d3a3-4c9f-8b16-f94614aea44d,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Harvey,"Business Development Manager, Cloud & AI",complete_scan
+ashby:harvey:e293b2cc-4269-4009-be34-850b000ef6c5,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Harvey,Staff Brand Designer,complete_scan
+ashby:harvey:0f28d396-8240-4caf-a8aa-18bb8c6d35bf,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Harvey,Staff Brand Designer,complete_scan
+ashby:deaa6ad2-d184-436b-b69e-17f761da1d94:c3b27940-12e8-4ba4-bb16-2baa1d98f44e,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Spring Health,Global Care Navigator - Spanish Speaking,complete_scan
+ashby:juicebox:3768f2bb-d808-4980-8528-e72fade11e5d,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Juicebox,Product Operations,complete_scan
+gh:yotpo:8303527,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Yotpo,SEO/AEO Client Strategist,complete_scan
+gh:yotpo:8303571,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Yotpo,SEO/AEO Client Strategists,complete_scan
+gh:yotpo:8159485,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Yotpo,"Upmarket Customer Success Manager, Discover ",complete_scan
+gh:yotpo:8159437,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Yotpo,"Upmarket Customer Success Manager, Discover ",complete_scan
+gh:oura:4433693009,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,Oura,Technical Revenue Accounting and Policy Manager,complete_scan
+gh:fivetran:8159614003,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Fivetran,Principal Partner Solutions Architect (GSI),complete_scan
+amazon:jobs:10620432,2026-12-11T23:12:57.231Z,2026-12-04T00:34:05.186Z,7.9,Amazon / AWS,"Cloud Technical Account Manager, ES - NAMER - US-ISV",complete_pass
+amazon:jobs:10570507,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,Operations Manager,complete_pass
+amazon:jobs:10534688,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Strategic Demand Gen Rep, Strategic Accounts",complete_pass
+amazon:jobs:10519875,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Senior Financial Analyst, Amazon Global Logistics",complete_pass
+amazon:jobs:10505363,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Global Program Manager, Data Center Safety, Security, and Environmental",complete_pass
+amazon:jobs:10502913,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Sr SDM, AWS Governance",complete_pass
+amazon:jobs:10492780,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Technical Program Manager, Availability Serviceability Team",complete_pass
+amazon:jobs:10492391,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Software Development Engineer II, AWS SageMaker AI",complete_pass
+amazon:jobs:10492238,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"AWS Technical Program Manager, Infrastructure, US West",complete_pass
+amazon:jobs:10517016,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Systems Development Engineer, GPU & AI Accelerator Servers, AWS Hardware Engineering",complete_pass
+amazon:jobs:10495910,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Assoc Delivery Cons, AI/ML, A2C ProServe Shared Delivery  ",complete_pass
+amazon:jobs:10491092,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,2027 MBA Pathways Full-time Operations Manager (Nationwide Opportunities),complete_pass
+amazon:jobs:10532228,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,ITS Support Engineer I,complete_pass
+amazon:jobs:10489027,2026-12-11T23:12:57.231Z,2026-11-22T22:02:50.277Z,19,Amazon / AWS,Delivery Trainer,complete_pass
+amazon:jobs:10494570,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Senior Software Engineer, AI & Strategic Partner Engineering",complete_pass
+amazon:jobs:10489265,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,Transportation Operations Manager,complete_pass
+amazon:jobs:10490705,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Software Development Engineer II, AWS Healthcare AI",complete_pass
+amazon:jobs:10501433,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Principal Data Scientist, AWS Analytics Engineering (AAE)",complete_pass
+amazon:jobs:10497666,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Senior Technical Program Manager, Secure Tools Foundation",complete_pass
+amazon:jobs:10568423,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Sr. Product Manager - Technical, AWS Governance",complete_pass
+amazon:jobs:10507411,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Simulation & Modeling Applied Scientist, Prime Air Flight Sciences High Fidelity Methods",complete_pass
+amazon:jobs:10497111,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Field Service Engineer, PSO, Amazon Prime Air",complete_pass
+amazon:jobs:10528824,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Principal Technical Program Manager , Annapurna ML",complete_pass
+amazon:jobs:10494904,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Senior Product Designer, Amazon Autos ",complete_pass
+amazon:jobs:10512045,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Senior Financial Analyst, Reverse Logistics Finance",complete_pass
+amazon:jobs:10512048,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Senior Financial Analyst, Reverse Logistics Finance",complete_pass
+amazon:jobs:10490716,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Applied Scientist II, Amazon Fulfillment Technology , Amazon Fulfillment Technologies (AFT)",complete_pass
+amazon:jobs:10491495,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Sr. Solutions Architect, Storage, Global Government",complete_pass
+amazon:jobs:10495923,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Delivery Consultant- AI/ML, WWPS ProServe Delivery Team",complete_pass
+amazon:jobs:10488468,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Delivery Consultant , WWPS ProServe",complete_pass
+amazon:jobs:10498477,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Sr. PCBA Manufacturing Test Engineer, Amazon Leo, Electronic Supply Chain",complete_pass
+amazon:jobs:10498093,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Sr. PCBA Manufacturing Test Engineer, Amazon Leo",complete_pass
+amazon:jobs:10495388,2026-12-11T23:12:57.231Z,2026-11-21T23:36:19.243Z,20,Amazon / AWS,"Lead SDE C/C++ Hardware/Software Co-Design, Machine Learning Acceleration Systems",complete_pass
+amazon:jobs:10572138,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Amazon / AWS,"Sr. Partner Growth Manager, Amazon Music",complete_pass
+amazon:jobs:10608190,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Amazon / AWS,"Sr. Program Manager, Staff & Inclusion Strategy, Reliability & Maintenance Engineering (RME) ",complete_pass
+amazon:jobs:10596022,2026-12-11T23:12:57.231Z,2026-11-21T20:30:03.357Z,20.1,Amazon / AWS,"Sr. Product Design Engineer, LV Power Distribution, Data Center Engineering, Electrical Products and Services",complete_pass
+amazon:jobs:10591824,2026-12-11T23:12:57.231Z,2026-11-21T20:30:03.357Z,20.1,Amazon / AWS,"Research Scientist, Pricing Science ",complete_pass
+amazon:jobs:10610560,2026-12-11T23:12:57.231Z,2026-12-07T20:31:45.422Z,4.1,Amazon / AWS,Operations Manager,complete_pass
+amazon:jobs:10595331,2026-12-11T23:12:57.231Z,2026-11-21T20:30:03.357Z,20.1,Amazon / AWS,"RAI Industry Specialist, Amazon Privacy",complete_pass
+amazon:jobs:10586451,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Amazon / AWS,"Sr Product Manager - Technical, Leave & Accommodations, DLS Tech",complete_pass
+amazon:jobs:10605389,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,"IT Support Engineer I, eero",complete_pass
+amazon:jobs:10580142,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,"Senior Applied Scientist, GEOS Science Team",complete_pass
+amazon:jobs:10590111,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,"Strategic Demand Gen Rep, Strategic Accounts",complete_pass
+amazon:jobs:10575146,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,"HR Business Partner, Rapid & Rural Logistics PXT (R2L)",complete_pass
+amazon:jobs:10568284,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,"Solutions Architect - AWS WWPS DoW, Joint DoD SA, Joint DoW",complete_pass
+amazon:jobs:10571127,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,"Sr. Technical Program Manager, Featured Merchant Algorithm",complete_pass
+amazon:jobs:10572785,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,"Data Engineer II, Product BI",complete_pass
+amazon:jobs:10560476,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,Transportation Operations Manager,complete_pass
+amazon:jobs:10565297,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Amazon / AWS,"Principal Product Manager Technical, Conversational Shopping AI",complete_pass
+gh:checkr:8457905,2026-12-11T23:12:57.231Z,2026-12-07T20:31:45.422Z,4.1,Checkr,"Senior Software Engineer (Ruby/Rails), MVR",complete_scan
+gh:checkr:8129194,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Checkr,"Staff Software Engineer, Screenings & Verifications",complete_scan
+ashby:hims-and-hers:ba59fb31-f0dd-4fe8-8b5a-d9a8329a60ff,2026-12-11T23:12:57.231Z,2026-12-03T01:01:20.817Z,8.9,Hims & Hers,"Lead, Shipping & Fulfillment",complete_scan
+ashby:hims-and-hers:cc6be524-7a0b-48d1-beec-d7a50cb0c8f5,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Hims & Hers,Safety Specialist,complete_scan
+ashby:openai:362a91cc-8e64-4922-a650-68161de60daa,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,OpenAI,"Support Delivery Lead, Government",complete_scan
+ashby:temporal:cc464a18-0431-42ff-acc3-25ddc644d798,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Temporal,Corporate Finance,complete_scan
+gh:pendo:8892621002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Pendo,Security Enablement Engineer,complete_scan
+gh:thenewyorktimes:4761243005,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,The New York Times,"Associate Video Producer, Opinion Shows",complete_scan
+gh:thenewyorktimes:4746663005,2026-12-11T23:12:57.231Z,2026-12-08T13:53:14.470Z,3.4,The New York Times,"Editor, NYT Wirecutter (Temporary)",complete_scan
+gh:robinhood:8406591,2026-12-11T23:12:57.231Z,2026-12-03T01:01:20.817Z,8.9,Robinhood,"Software Engineer, Agentic Trading",complete_scan
+gh:trace3:8306880,2026-12-11T23:12:57.231Z,2026-12-04T00:34:05.186Z,7.9,Trace3,Innovation Research & Development Lab Intern,complete_scan
+gh:trace3:8289403,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Trace3,Technology Sales Intern,complete_scan
+phenom:pwc:PUVPUIUS771061WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,PwC,Bank Platform Transformation - Core Banking Modernization - Manager,complete_pass
+phenom:pwc:PUVPUIUS774439WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,PwC,AI Data Governance Engineer- Manager,complete_pass
+phenom:pwc:PUVPUIUS777283WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-12-03T01:01:20.817Z,8.9,PwC,Data Strategy-Manager,complete_pass
+phenom:pwc:PUVPUIUS766322WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T15:57:15.604Z,19.3,PwC,Business Application Consulting - Program Risk & Quality Sr Associate,complete_pass
+phenom:pwc:PUVPUIUS768631WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-12-08T22:22:09.784Z,3,PwC,Healthcare Provider Backoffice Consulting - Experienced Associate,complete_pass
+phenom:pwc:PUVPUIUS767748WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-12-08T18:48:44.767Z,3.2,PwC,"Strategy& -  Operations Strategy Consultant, Senior Associate",complete_pass
+phenom:pwc:PUVPUIUS761949WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,PwC,Pricing and Revenue Data Science Senior Manager - Consumer Markets Sector,complete_pass
+phenom:pwc:PUVPUIUS746069WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,PwC,Forward Deployed Software Engineering - Senior Associate,complete_pass
+phenom:pwc:PUVPUIUS762393WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,PwC,Deals - CMAAS Project Management Advisory - Manager,complete_pass
+phenom:pwc:PUVPUIUS766324WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T23:39:07.041Z,19,PwC,Business Application Consulting - Program Risk & Quality Manager,complete_pass
+phenom:pwc:PUVPUIUS775489WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,PwC,"Senior Manager, Platform and Integration Architecture, PricewaterhouseCoopers Advisory Services LLC, Dallas, TX",complete_pass
+phenom:pwc:PUVPUIUS759381WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-12-04T19:11:05.510Z,7.2,PwC,Customer Managed Services - Senior Manager - Contact Center Operations,complete_pass
+phenom:pwc:PUVPUIUS774135WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-12-08T18:48:44.767Z,3.2,PwC,Communications Director,complete_pass
+phenom:pwc:PUVPUIUS746075WDEXTERNALENUS,2026-12-11T23:12:57.231Z,2026-12-07T20:31:45.422Z,4.1,PwC,Forward Deployed Software Engineering - Experienced Associate,complete_pass
+ashby:socure:ab9e2a02-628a-41cf-85d9-64118ec48e68,2026-12-11T23:12:57.231Z,2026-12-01T18:30:11.426Z,10.2,Socure,"Staff Software Engineer, New Ventures",complete_scan
+ashby:socure:af4287f1-41bc-4774-8f1f-072071d80590,2026-12-11T23:12:57.231Z,2026-12-01T18:30:11.426Z,10.2,Socure,"Staff Forward Deployment Engineer, New Ventures",complete_scan
+ashby:bland:649affe5-cec0-40f3-88cd-50d51ba48971,2026-12-11T23:12:57.231Z,2026-12-01T18:30:11.426Z,10.2,Bland AI,Internal Platform Engineer,complete_scan
+wd:salesforce:JR371290,2026-12-11T23:12:57.231Z,2026-12-11T11:12:55.225Z,0.5,Salesforce,Senior Software Engineer ( Managed Releases Team),complete_search
+wd:salesforce:JR371465,2026-12-11T23:12:57.231Z,2026-12-09T22:59:25.102Z,2,Salesforce,Senior Member of Technical Staff - AI Research (SMTS),complete_search
+wd:salesforce:JR367932-1,2026-12-11T23:12:57.231Z,2026-11-20T19:33:40.162Z,21.2,Salesforce,Senior Instructor - Marketing Cloud,complete_search
+wd:salesforce:JR364952,2026-12-11T23:12:57.231Z,2026-11-20T04:50:02.629Z,21.8,Salesforce,Software Security Engineer - SMTS/LMTS/PMTS,complete_search
+wd:salesforce:JR360234,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Salesforce,"Expert Agent Builder, Forward Deployed Engineering",complete_search
+gh:natera:6227034004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Natera,Associate Clinical Oncology Specialist,complete_scan
+gh:natera:6252770004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Natera,Associate Clinical Oncology Specialist (Miami East),complete_scan
+gh:natera:6252839004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Natera,Laboratory Automation Engineer,complete_scan
+gh:natera:6282916004,2026-12-11T23:12:57.231Z,2026-12-09T11:12:57.473Z,2.5,Natera,Senior Lab Systems Scientist,complete_scan
+gh:natera:6236354004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Natera,"Sr Phlebotomist - Kingsport, TN",complete_scan
+gh:natera:6216519004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Natera,"Sr Phlebotomist - Louisville, KY",complete_scan
+gh:natera:6216511004,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Natera,"Sr Phlebotomist - Springfield, MA",complete_scan
+gh:gitlab:8931179002,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,GitLab,"Lead, Community Growth Marketing Manager ",complete_scan
+gh:klaviyo:8041534003,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Klaviyo,"Order to Cash Track Lead, Finance Engineering",complete_scan
+gh:klaviyo:8017123003,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Klaviyo,"Order to Cash Track Lead, Finance Engineering",complete_scan
+gh:zoominfo:8963296002,2026-12-11T23:12:57.231Z,2026-12-04T19:11:05.510Z,7.2,ZoomInfo,Principal Software Engineer (Applied AI),complete_scan
+wd:qualys:R0005371,2026-12-11T23:12:57.231Z,2026-12-03T01:01:20.817Z,8.9,Qualys,Account Executive,complete_search
+wd:qualys:R0005370,2026-12-11T23:12:57.231Z,2026-12-03T01:01:20.817Z,8.9,Qualys,Account Executive,complete_search
+wd:qualys:R0005308,2026-12-11T23:12:57.231Z,2026-11-20T19:33:40.162Z,21.2,Qualys,Technical Support Engineer,complete_search
+wd:qualys:R0005263,2026-12-11T23:12:57.231Z,2026-12-10T15:13:00.978Z,1.3,Qualys,Channel Account Manager,complete_search
+phenom:adobe:ADOBUSR171712EXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Adobe,"Business Intelligence Engineer, Marketing Finance",complete_pass
+phenom:adobe:ADOBUSR171812EXTERNALENUS,2026-12-11T23:12:57.231Z,2026-11-22T02:50:32.012Z,19.8,Adobe,"Director, Employee Experience M&A",complete_pass
+phenom:adobe:ADOBUSR173576EXTERNALENUS,2026-12-11T23:12:57.231Z,2026-12-03T01:01:20.817Z,8.9,Adobe,2027 University Graduate - User Researcher,complete_pass
+orc:oracle:351167,2026-12-11T23:12:57.231Z,2026-11-30T23:27:16.922Z,11,Oracle,"(Senior) Director, Event Operations",complete_pass
+orc:oracle:348474,2026-12-11T23:12:57.231Z,2026-11-21T20:30:03.357Z,20.1,Oracle,Senior Site Reliability Engineer,complete_pass
+orc:oracle:347023,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Oracle,Program Manager 4,complete_pass
+orc:oracle:345223,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Oracle,OCI Core Infrastructure Engineer 2 - Nashville Campus,complete_pass
+google:careers:80933983944090310,2026-12-11T23:12:57.231Z,2026-11-25T19:14:28.472Z,16.2,Google,"ASIC CAD IP Engineer, Cloud TPU",complete_pass
+orc:oracle:352296,2026-12-11T23:12:57.231Z,2026-12-04T00:34:05.186Z,7.9,Oracle,Operations Program Manager 4,complete_pass
+orc:oracle:349875,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Oracle,"Manager, Data Center Support Services - Catalyst Military Program",complete_pass
+orc:oracle:351616,2026-12-11T23:12:57.231Z,2026-11-29T15:27:50.822Z,12.3,Oracle,Senior Program Manager,complete_pass
+orc:oracle:350885,2026-12-11T23:12:57.231Z,2026-11-19T19:34:22.449Z,22.2,Oracle,Lead Principal Platform Software Engineer,complete_pass
+orc:oracle:350148,2026-12-11T23:12:57.231Z,2026-11-21T20:30:03.357Z,20.1,Oracle,"Senior Manager, Core Infrastructure Engineering",complete_pass
+google:careers:84695193105638086,2026-12-11T23:12:57.231Z,2026-12-03T01:01:20.817Z,8.9,Google,"Technical Program Manager III, Fiber Construction, Cloud Networking",complete_pass
+google:careers:118500840158700230,2026-12-11T23:12:57.231Z,2026-11-21T21:58:58.541Z,20.1,Google,"Data Center Technician III, Hardware Operations",complete_pass
+google:careers:83696555495695046,2026-12-11T23:12:57.231Z,2026-11-20T03:13:07.351Z,21.8,Google,"Group Product Manager, Gemini Audio Delivery and Infrastructure, DeepMind",complete_pass
+google:careers:118222429372719814,2026-12-11T23:12:57.231Z,2026-12-03T12:40:48.844Z,8.4,Google,"Site Lead, Data Center Operations",complete_pass
+google:careers:124995998941356742,2026-12-11T23:12:57.231Z,2026-11-20T03:13:07.351Z,21.8,Google,"Research Engineer, Agentic Security for Gemini, DeepMind",complete_pass
