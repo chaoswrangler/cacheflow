@@ -1,5 +1,5 @@
 # Cache Flow: Instructional design & learning content (Learning & enablement)
-# 1 open roles first found 24 hours before 2026-12-11 11:30 (UTC). Updated after each collection, about 4 times a day.
+# 0 open roles first found 24 hours before 2026-12-11 15:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Senior Technical Writer | Zscaler | Remote - Croatia; Zagreb, HRV | remote | pay not stated | category: Instructional design & learning content | level: Senior | first published 2026-12-10 | found 2026-12-10 | req 261124_I32365 | skills: Zero trust, SASE / network security, Cloud security, Data security / DLP, APIs & platforms, Product marketing, Positioning & messaging, Product management | https://job-boards.greenhouse.io/zscaler/jobs/5308662007
+

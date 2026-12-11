@@ -1,5 +1,5 @@
 # Cache Flow: Product marketing (Marketing & GTM)
-# 7 open roles first found 24 hours before 2026-12-11 11:30 (UTC). Updated after each collection, about 4 times a day.
+# 7 open roles first found 24 hours before 2026-12-11 15:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Product Marketing Manager | Bosch | Oak Brook, IL, United States | hybrid | base $83,000–$100,000 | category: Product marketing, Brand, content & communications | level: Mid | posted 2026-12-10 | found 2026-12-10 | req REF295241Z | skills: New logo acquisition, Channel & partners, Go-to-market strategy, Product marketing, Positioning & messaging, Launches, Pricing & packaging, Competitive intelligence | https://jobs.smartrecruiters.com/BoschGroup/744000166532991
