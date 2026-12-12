@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 9 open roles first found 24 hours before 2026-12-12 11:30 (UTC). Updated after each collection, about 4 times a day.
+# 9 open roles first found 24 hours before 2026-12-12 15:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Intelligence Analyst, Recon+ (Remote, US East) | CrowdStrike | USA - Remote, VA | remote | pay not stated | category: Threat intelligence & research | level: Senior | approx. 2026-12-11 | found 2026-12-11 | req R31258 | https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-VA/Senior-Intelligence-Analyst--Recon---Remote--US-East-_R31258

@@ -1,5 +1,5 @@
 # Cache Flow: Demand generation & growth (Marketing & GTM)
-# 11 open roles first found 24 hours before 2026-12-12 11:30 (UTC). Updated after each collection, about 4 times a day.
+# 11 open roles first found 24 hours before 2026-12-12 15:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Marketing Operations Lead | Airbnb | San Francisco, CA; United States | onsite | base $156,000–$193,000 | category: Brand, content & communications, Demand generation & growth, Strategy, business operations & chief of staff | level: Lead/principal | first published 2026-07-23 | found 2026-12-11 | req MULTI | skills: Forecasting & deal desk, Channel & partners, Demand generation, Marketing operations & automation, Program management, Experimentation & metrics, Global & international (EMEA/APAC), MBA / business strategy | https://careers.airbnb.com/positions/8056124?gh_jid=8056124

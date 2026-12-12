@@ -1,5 +1,5 @@
 # Cache Flow: GTM strategy & revenue operations (Marketing & GTM)
-# 13 open roles first found 24 hours before 2026-12-12 11:30 (UTC). Updated after each collection, about 4 times a day.
+# 13 open roles first found 24 hours before 2026-12-12 15:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Sales Operations II - AMZ21965.5 | Amazon / AWS | Irvine, California, USA | onsite | pay $88,100–$154,100 | category: Sales & account management, GTM strategy & revenue operations | level: Mid | posted 2026-12-10 | found 2026-12-11 | req 10625859 | skills: GRC & compliance, RevOps & CRM, Sales enablement, Operating model & BizOps | https://www.amazon.jobs/en/jobs/10625859/sales-operations-ii-amz21965-5

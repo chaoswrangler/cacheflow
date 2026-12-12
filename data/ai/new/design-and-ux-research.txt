@@ -1,5 +1,5 @@
 # Cache Flow: Design & UX research (AI, engineering & data)
-# 9 open roles first found 24 hours before 2026-12-12 11:30 (UTC). Updated after each collection, about 4 times a day.
+# 9 open roles first found 24 hours before 2026-12-12 15:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Industrial Designer III - AMZ15522.10 | Amazon / AWS | Bellevue, Washington, USA | onsite | pay $153,858–$178,800 | category: Design & UX research | level: Senior | posted 2026-12-10 | found 2026-12-11 | req 10625858 | skills: Customer success & adoption, Product strategy & roadmap, Cross-functional leadership, Technical writing & blogs | https://www.amazon.jobs/en/jobs/10625858/industrial-designer-iii-amz15522-10
