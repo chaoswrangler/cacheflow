@@ -1,5 +1,7 @@
 # Cache Flow: Customer support (Corporate functions)
-# 1 open roles first found 24 hours before 2026-12-12 23:30 (UTC). Updated after each collection, about 4 times a day.
+# 3 open roles first found 24 hours before 2026-12-13 11:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
+ServiceNow Help Desk Support | Guidehouse | US - Remote (Any location) | remote | pay not stated | category: Customer support | level: Mid | approx. 2026-12-11 | found 2026-12-13 | req 47462 | skills: ServiceNow | https://guidehouse.wd1.myworkdayjobs.com/External/job/US---Remote-Any-location/ServiceNow-Help-Desk-Support_47462
 Support Engineer 2 | Oracle | United States | onsite | pay not stated | category: Customer support | level: Mid | posted 2026-11-24 | found 2026-12-12 | req 351376 | https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/351376
+Head of Customer Support | Reacher | Remote | remote | pay not stated | category: Customer support | level: Director/head | posted 2026-12-13 | found 2026-12-13 | skills: SaaS / B2B, Channel & partners, Technology ecosystem & integrations, Launches, Customer success & adoption, Escalation management, Training & certification programs, 0→1 incubation | https://jobs.ashbyhq.com/reacher/948c0526-1b30-469f-bb27-8a757bcd5c54
