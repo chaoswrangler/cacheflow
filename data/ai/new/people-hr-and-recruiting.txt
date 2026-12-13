@@ -1,6 +1,6 @@
 # Cache Flow: People, HR & recruiting (Corporate functions)
-# 2 open roles first found 24 hours before 2026-12-13 19:31 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-13 23:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
+Recruiting Coordinator | Axon | Scottsdale, Arizona, United States; United States | onsite | pay not stated | category: People, HR & recruiting | level: Entry/associate | first published 2026-04-28 | found 2026-12-13 | req EVGRC2026 | skills: Email security, Privacy, Technology ecosystem & integrations, Positioning & messaging, Brand, Webinars & events | https://job-boards.greenhouse.io/axon/jobs/7713776003
 Founding Talent Partner // GTM // New York | ClaimSorted | New York | hybrid | base $160,000–$210,000 | category: People, HR & recruiting | level: Mid | posted 2026-12-13 | found 2026-12-13 | skills: GRC & compliance, Sales development (SDR/BDR), Go-to-market strategy, Demand generation, Field & event marketing, AI / ML (general), Financial services | https://jobs.ashbyhq.com/claimsorted/7a151a87-666a-4202-bca2-0e9a77f5c85c
-People Operations Solutions Manager | Microsoft | Redmond, WA, US; Atlanta, GA, US +2 more | onsite | pay not stated | category: People, HR & recruiting | level: Mid | posted 2026-12-02 | found 2026-12-12 | req 200069518 | https://apply.careers.microsoft.com/careers/job/1970393557113290

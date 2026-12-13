@@ -1,5 +1,6 @@
 # Cache Flow: Customer success (Sales & customer success)
-# 1 open roles first found 24 hours before 2026-12-13 19:31 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-13 23:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
+Principal Software Engineer - Dynamics Customer Experience Applications team | Microsoft | Redmond, WA, US; United States, Washington, Redmond | onsite | pay not stated | category: Customer success, Software & infrastructure engineering | level: Lead/principal | posted 2026-10-02 | found 2026-12-13 | req 200048649 | https://apply.careers.microsoft.com/careers/job/1970393556961967
 Security Customer Experience Engineer II | Microsoft | Redmond, WA, US; United States, Washington, Redmond | onsite | pay not stated | category: Customer success | level: Mid | posted 2026-12-02 | found 2026-12-13 | req 200067997 | https://apply.careers.microsoft.com/careers/job/1970393557075591
