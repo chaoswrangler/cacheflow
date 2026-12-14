@@ -1,5 +1,6 @@
 # Cache Flow: Legal, policy & government affairs (Corporate functions)
-# 0 open roles first found 24 hours before 2026-12-13 23:30 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-14 11:35 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-
+Senior Legal Counsel - Data & AI | Legora | New York City | onsite | base $207,400–$244,000 | category: Legal, policy & government affairs | level: Senior | posted 2026-12-14 | found 2026-12-14 | skills: Pipeline & revenue, Demand generation, Sales enablement, AI / ML (general), AI governance, AI product & GTM, Financial services, Global & international (EMEA/APAC) | https://jobs.ashbyhq.com/legora/7eb23c60-bcf1-470f-b6ea-6c84fcb2196d
+Corporate Counsel: Americas Sales Legal (Hybrid) | Splunk | Fulton, Maryland, United States of America; Atlanta, Georgia, United States of America +3 more | hybrid | pay not stated | category: Legal, policy & government affairs | level: Mid | posted 2026-12-07 | found 2026-12-14 | req 2027254 | skills: Complex deals & negotiation, AI / ML (general) | https://careers.cisco.com/global/en/job/2027254
