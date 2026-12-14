@@ -1,5 +1,5 @@
 # Cache Flow: People, HR & recruiting (Corporate functions)
-# 3 open roles first found 24 hours before 2026-12-14 16:57 (UTC). Updated after each collection, about 4 times a day.
+# 3 open roles first found 24 hours before 2026-12-14 19:35 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Recruiting Coordinator | Axon | Scottsdale, Arizona, United States; United States | onsite | pay not stated | category: People, HR & recruiting | level: Entry/associate | first published 2026-04-28 | found 2026-12-13 | req EVGRC2026 | skills: Email security, Privacy, Technology ecosystem & integrations, Positioning & messaging, Brand, Webinars & events | https://job-boards.greenhouse.io/axon/jobs/7713776003
