@@ -1,9 +1,9 @@
-import * as C from './shared/core.mjs?v=2.1.2';
-import { CROSS, UNIVERSE } from './discovery.mjs?v=2.1.2';
-import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.1.2';
+import * as C from './shared/core.mjs?v=2.1.4';
+import { CROSS, UNIVERSE } from './discovery.mjs?v=2.1.4';
+import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.1.4';
 document.documentElement.dataset.build = C.BUILD_ID;
 if (document.getElementById('appVersion')) document.getElementById('appVersion').textContent = `Cache Flow v${C.VERSION}`;
-import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, statusToast } from './lcars-widgets.js?v=2.1.2';
+import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, clearArray, statusToast } from './lcars-widgets.js?v=2.1.4';
 
 /* ============================================================ state */
 const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || C.TZ;
@@ -561,7 +561,9 @@ function splitHome(raw = '') {
   return { city: city.replace(/\b(usa?|united states)\b/i, '').trim(), state };
 }
 const joinHome = (city, state) => [city, state].filter(Boolean).join(', ');
-function applyProfile(p, how) {
+// A new résumé sets seniority and job categories once. Editing your home location afterwards changes only the
+// location, so filters you adjusted by hand are never reset.
+function applyProfile(p, how, { fromResume = true } = {}) {
   S.profile = { ...p };
   if (p.location) {
     const { city, state } = splitHome(p.location);
@@ -569,12 +571,12 @@ function applyProfile(p, how) {
     if (state) S.crit.state = state;
     if (city) setHomePlace(city);
   }
-  if (p.maxSen) S.crit.sen = Math.max(2, Math.min(5, p.maxSen - 1));
-  if (p.suggestedFns?.length) S.crit.functions = [...p.suggestedFns];
+  if (fromResume && p.maxSen) S.crit.sen = Math.max(2, Math.min(5, p.maxSen - 1));
+  if (fromResume && p.suggestedFns?.length) S.crit.functions = [...p.suggestedFns];
   save(); renderProfile(); renderCriteria(); renderHud(); renderDiscover();
   logIngest(`<span class="g">✓</span> ${how}: ${p.skillsOn.length} skills · ${p.titles.length} titles · ${p.creds.length} credentials · ${p.employers.length} employers` +
     (p.location ? ` · home <span class="c">${esc(p.location)}</span>` : ' · <span class="y">no home location found; set it below</span>') +
-    (p.suggestedFns.length ? `<br><span class="p">cacheflow&gt;</span> job categories pre-selected from your résumé: <span class="c">${p.suggestedFns.map(f => C.FUNCTIONS[f].label).join(', ')}</span> (marked ◆; change them any time in Search criteria on the Matches page)` : '<br><span class="y">No job categories recognized; the defaults stay selected.</span>'));
+    (fromResume && p.suggestedFns.length ? `<br><span class="p">cacheflow&gt;</span> job categories pre-selected from your résumé: <span class="c">${p.suggestedFns.map(f => C.FUNCTIONS[f].label).join(', ')}</span> (marked ◆; change them any time in Search criteria on the Matches page)` : '<br><span class="y">No job categories recognized; the defaults stay selected.</span>'));
 }
 const SAMPLE = `Definitely Ahuman
 Senior Product Marketing Manager | Security GTM
@@ -605,7 +607,7 @@ function wireProfile() {
   $('#heroUpload').onclick = e => { e.preventDefault(); $('#drop').scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(() => $('#file').click(), 450); };
   for (const [id, key] of [['#pName', 'name'], ['#pHead', 'headline']]) $(id).onchange = e => { S.profile[key] = e.target.value.trim(); save(); renderHud(); };
   $('#pState').innerHTML = '<option value="">Choose your state…</option>' + Object.entries(C.STATES).sort((a, b) => a[1].localeCompare(b[1])).map(([k, v]) => `<option value="${k}">${esc(v)}</option>`).join('');
-  const homeChanged = () => { const city = $('#pCity').value.trim(), st = $('#pState').value; S.profile.location = joinHome(city, st); applyProfile({ ...S.profile }, 'Home location updated'); };
+  const homeChanged = () => { const city = $('#pCity').value.trim(), st = $('#pState').value; S.profile.location = joinHome(city, st); applyProfile({ ...S.profile }, 'Home location updated', { fromResume: false }); };
   $('#pState').onchange = homeChanged; $('#pCity').onchange = homeChanged;
   $('#skillFind').oninput = filterSkills;
   $('#skillOnly').onclick = e => { const b = e.currentTarget, v = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', String(v)); b.classList.toggle('on', v); filterSkills(); };
@@ -973,6 +975,13 @@ function funnelRows() {
   if (!c.lOther) rows.push({ k: 'Location', now: 'your locations', to: 'anywhere in the US', patch: { lOther: true, lUnlisted: true, lRemoteUnknown: true } });
   const nAll = Object.keys(C.FUNCTIONS).length;
   if ((c.functions || []).length < nAll) rows.push({ k: 'Job categories', now: `${c.functions.length} of ${nAll}`, to: 'all categories', patch: { functions: Object.keys(C.FUNCTIONS) }, noApply: true });
+  // the remaining filters also cut roles, so they get a row too (each only when it is set)
+  const allTypes = { big: true, security: true, advisory: true, growth: true, aggregator: true };
+  const offTypes = Object.keys(allTypes).filter(k => C.companyTypeFilter(c)[k] === false);
+  if (offTypes.length) rows.push({ k: 'Company types', now: `${offTypes.length} type${offTypes.length === 1 ? '' : 's'} off`, to: 'all types', patch: { types: allTypes } });
+  if ((c.sectors || []).length || (c.verticals || []).length) rows.push({ k: 'Industries', now: `${(c.sectors || []).length + (c.verticals || []).length} picked`, to: 'all industries', patch: { sectors: [], verticals: [] } });
+  if (csvList(c.exclude).length) rows.push({ k: 'Excluded title words', now: csvList(c.exclude).join(', '), to: 'none', patch: { exclude: '' } });
+  if ((c.blockEmp || []).length) rows.push({ k: 'Hidden employers', now: `${c.blockEmp.length} hidden`, to: 'none hidden', patch: { blockEmp: [] } });
   return rows;
 }
 function renderFunnel() {
@@ -1124,6 +1133,27 @@ function groupedRows(list) {
       (closed ? '' : ms.map(jobRow).join(''));
   }).join('');
 }
+// "Showing X of Y": the rest load below the last row without redrawing the list, so the page stays where it is.
+const PAGE = 200;
+const moreBar = (shown, total) => shown < total ? `<div class="more-bar" id="moreBar"><span>Showing ${shown.toLocaleString()} of ${total.toLocaleString()}</span><button type="button" class="btn sec sm" id="moreRows">Show ${Math.min(PAGE, total - shown).toLocaleString()} more</button>${total - shown > PAGE ? `<button type="button" class="linkbtn" id="allRows">Show all</button>` : ''}</div>` : '';
+function showMoreRows(all = false) {
+  const ms = S.lastMatches || [], from = S.showN || PAGE, to = all ? ms.length : Math.min(ms.length, from + PAGE);
+  const tbody = $('#jobGroups table.mt > tbody'), bar = $('#moreBar');
+  S.showN = to;
+  if (!tbody || S.groupBy) { // grouped lists rebuild their group headers; keep the last row where it was
+    const rows = $$('#jobGroups tr.mt-row'), last = rows[rows.length - 1];
+    return last ? keepPlace(last.dataset.uid, renderMatches) : renderMatches();
+  }
+  ms.slice(from, to).forEach((m, i) => { m._n = from + i + 1; });
+  const y = scrollY;
+  tbody.insertAdjacentHTML('beforeend', ms.slice(from, to).map(jobRow).join(''));
+  const nb = moreBar(to, ms.length);
+  if (bar) { if (nb) bar.outerHTML = nb; else bar.remove(); }
+  // the first new row takes focus without moving the page (a removed, focused button can make phones jump)
+  $$('#jobGroups tr.mt-row')[from]?.querySelector('.stbtn')?.focus({ preventScroll: true });
+  if (Math.abs(scrollY - y) > 1) scrollTo({ top: y, behavior: 'instant' });
+  requestAnimationFrame(() => { if (Math.abs(scrollY - y) > 1) scrollTo({ top: y, behavior: 'instant' }); });
+}
 function renderMatches() {
   S.matchesDirty = false;
   // the employer box always shows the employer lens that is actually applied, so a hidden filter can't zero the list
@@ -1161,7 +1191,8 @@ function renderMatches() {
   if (tf) ms = ms.filter(m => typeOf(m) === tf);
   const af = $('#applyFilter').value;
   if (af) ms = ms.filter(m => applyOf(m) === af);
-  const all = ms.filter(m => m.inFilters);
+  // a duplicate posting of a role is not another match (the funnel counts the same way)
+  const all = ms.filter(m => m.inFilters && !m.j.dup_of);
   S.lastInFilters = all.length;
   const stSel = $('#stFilter').value || 'active';
   S.stUniverse = ms.map(m => m.j.uid);
@@ -1171,6 +1202,7 @@ function renderMatches() {
     : stSel === 'none' ? ms.filter(m => m.inFilters && !stOf(m.j.uid))
     : stSel === 'all' ? ms
     : ms.filter(m => stOf(m.j.uid) === stSel);
+  const hidNo = stSel === 'active' ? all.filter(m => stOf(m.j.uid) === 'no').length : 0;
   if (!$('#showDups').checked) ms = ms.filter(m => !m.j.dup_of);
   if (searchExtra.length) ms = ms.concat(S.empOnly ? searchExtra.filter(m => m.j.employer === S.empOnly) : searchExtra);
   // One employer picked from "Any employer…": its whole collected board, not just the roles that pass your filters.
@@ -1226,10 +1258,20 @@ function renderMatches() {
   $('#tierChips').innerHTML = [['all', 'All', ms.length], ['starts', `Base starts ≥ ${money(S.crit.minBase)}`, tc('starts')], ['reaches', `Base reaches ${money(S.crit.minBase)}`, tc('reaches')], ['none', 'No base stated', tc('none')], ['below', 'Below minimum', tc('below')]]
     .filter(([k, , n]) => k === 'all' || n).map(([k, l, n]) => `<button class="chip ${tierSel === k ? 'on' : ''}" data-tier="${k}">${esc(l)} · ${n}</button>`).join('') +
     (S.empOnly ? `<button class="chip on m" data-clearemp="1" title="Show all employers again">Employer: ${esc(S.empOnly)} ✕</button>` : '');
+  const preTier = ms.length;
   if (tierSel !== 'all') ms = ms.filter(m => tierSel === 'none' ? ['unknown', 'ote_only', 'predicted'].includes(m.tier) : m.tier === tierSel);
+  const tierCut = preTier - ms.length;
   // Target Array filters (category bands, minimum fit, posting age) narrow the table too
   const arrBase = ms;
   if (arrayActive()) ms = ms.filter(arrayFilter);
+  const arrCut = arrBase.length - ms.length;
+  // Anything that shows fewer roles than "matches in window" says so here, with a one-click undo, so the list never
+  // looks cut short without a reason. (Search criteria themselves are explained in "See what each filter removes".)
+  const TIERN = { starts: 'base starts at your minimum', reaches: 'base reaches your minimum', none: 'no base stated', below: 'below your minimum' };
+  const cuts = [tierCut && [`${tierCut.toLocaleString()} hidden by the pay chip “${TIERN[tierSel] || tierSel}”`, 'tier'],
+    arrCut && [`${arrCut.toLocaleString()} hidden by the Target Array (${esc(arrayLabel())})`, 'array'],
+    hidNo && [`${hidNo.toLocaleString()} marked Not interested`, 'status']].filter(Boolean);
+  const narrowNote = cuts.length ? `<div class="finds-note narrow-note"><b>Showing ${ms.length.toLocaleString()} of ${all.length.toLocaleString()} matches.</b> ${cuts.map(([t, k]) => `${t} <button type="button" class="linkbtn" data-unnarrow="${k}">show</button>`).join(' · ')}</div>` : '';
   const { key, dir } = S.sort || { key: 'score', dir: -1 };
   if ($('#msort') && [...$('#msort').options].some(o => o.value === key)) $('#msort').value = key;
   // phones: the table header (tap a column to sort) is hidden, so the main sorts sit right above the results
@@ -1244,10 +1286,11 @@ function renderMatches() {
   const limit = S.showN || 200;
   ms.slice(0, limit).forEach((m, i) => { m._n = i + 1; });
   const th = (k, l, cls = '') => `<th class="${cls} ${key === k ? 'sorted' : ''}" data-sort="${k}">${l}${key === k ? (dir < 0 ? ' ▾' : ' ▴') : ''}</th>`;
-  $('#jobGroups').innerHTML = searchNote + findsNote + empNote + (ms.length ? `<div class="mt-wrap"><table class="mt"><thead><tr><th class="c-num">#</th><th class="c-save"></th>${th('role', 'Company / Role')}<th class="c-base ${key === 'base' || key === 'top' ? 'sorted' : ''}"><span data-sort="base">Base pay</span><span class="subsort"><button type="button" data-sort="base" class="${key === 'base' ? 'on' : ''}" title="Sort by where the range starts">start${key === 'base' ? (dir < 0 ? ' ▾' : ' ▴') : ''}</button><button type="button" data-sort="top" class="${key === 'top' ? 'on' : ''}" title="Sort by the top of the range">top${key === 'top' ? (dir < 0 ? ' ▾' : ' ▴') : ''}</button></span></th>${th('loc', 'Location', 'c-loc')}${th('posted', 'Posted', 'c-date')}${th('source', 'Source', 'c-src')}${th('score', 'Score', 'c-score')}<th class="c-act"></th></tr></thead><tbody>` +
-      (S.groupBy ? groupedRows(ms.slice(0, limit)) : ms.slice(0, limit).map(jobRow).join('')) + `</tbody></table></div>` + (ms.length > limit ? `<div class="row" style="justify-content:center;margin-top:14px"><button class="btn sec sm" id="moreRows">Show ${Math.min(200, ms.length - limit)} more of ${ms.length - limit}</button></div>` : '')
+  $('#jobGroups').innerHTML = searchNote + findsNote + empNote + narrowNote + (ms.length ? `<div class="mt-wrap"><table class="mt"><thead><tr><th class="c-num">#</th><th class="c-save"></th>${th('role', 'Company / Role')}<th class="c-base ${key === 'base' || key === 'top' ? 'sorted' : ''}"><span data-sort="base">Base pay</span><span class="subsort"><button type="button" data-sort="base" class="${key === 'base' ? 'on' : ''}" title="Sort by where the range starts">start${key === 'base' ? (dir < 0 ? ' ▾' : ' ▴') : ''}</button><button type="button" data-sort="top" class="${key === 'top' ? 'on' : ''}" title="Sort by the top of the range">top${key === 'top' ? (dir < 0 ? ' ▾' : ' ▴') : ''}</button></span></th>${th('loc', 'Location', 'c-loc')}${th('posted', 'Posted', 'c-date')}${th('source', 'Source', 'c-src')}${th('score', 'Score', 'c-score')}<th class="c-act"></th></tr></thead><tbody>` +
+      (S.groupBy ? groupedRows(ms.slice(0, limit)) : ms.slice(0, limit).map(jobRow).join('')) + `</tbody></table></div>` + moreBar(Math.min(limit, ms.length), ms.length)
     : STATUS[stSel] ? `<div class="empty-state"><b>NOTHING MARKED “${esc(STATUS[stSel].label.toUpperCase())}”</b>Use the ○ button at the left of any row, or the buttons in a row's details, to set Applied, To do or Not interested.</div>`
     : S.empOnly && !S.empFromFinds ? `<div class="empty-state"><b>NO OPEN US ROLES FROM ${esc(S.empOnly.toUpperCase())}</b>Nothing open in the US was collected for this employer. The note above says why; its job board link checks it directly.</div>`
+    : cuts.length ? `<div class="empty-state"><b>ALL ${all.length.toLocaleString()} MATCHES ARE HIDDEN</b>The note above says what is hiding them; “show” brings them back.</div>`
     : `<div class="empty-state"><b>NO MATCHES IN THIS WINDOW</b>${S.jobs.length} roles in the dataset, none pass every filter. Try widening the posting window, the salary rule or the location options.</div>`);
   S.lastMatches = ms;
   updatePayCount();
@@ -1331,7 +1374,14 @@ function wireMatches() {
   $('#jobGroups').addEventListener('click', e => {
     const h = e.target.closest('thead [data-sort]');
     if (h) { const k = h.dataset.sort; const cur = S.sort || { key: 'score', dir: -1 }; S.sort = { key: k, dir: cur.key === k ? -cur.dir : (['role', 'employer', 'source'].includes(k) ? 1 : -1) }; store.set('sort', S.sort); renderMatches(); return; }
-    if (e.target.id === 'moreRows') { S.showN = (S.showN || 200) + 200; renderMatches(); return; }
+    if (e.target.id === 'moreRows' || e.target.id === 'allRows') { e.preventDefault(); showMoreRows(e.target.id === 'allRows'); return; }
+    const un = e.target.closest('[data-unnarrow]')?.dataset.unnarrow;
+    if (un) {
+      if (un === 'tier') S.tierSel = 'all';
+      else if (un === 'array') { clearArray(); return; }
+      else if (un === 'status') { $('#stFilter').value = 'all'; store.set('stFilter', 'all'); }
+      S.showN = PAGE; renderMatches(); return;
+    }
     const g = e.target.closest('tr.mt-group');
     if (g) { S.collapsed ||= new Set(); const k = g.dataset.emp; S.collapsed.has(k) ? S.collapsed.delete(k) : S.collapsed.add(k); renderMatches(); return; }
     let b = e.target.closest('[data-act]');
@@ -1350,7 +1400,7 @@ function wireMatches() {
   { // prompt for your own AI
     const dlg = $('#promptDlg');
     const build = async () => {
-      const { buildPrompt } = await import('./prompt.mjs?v=2.1.2');
+      const { buildPrompt } = await import('./prompt.mjs?v=2.1.4');
       const typeLabels = Object.fromEntries(Object.entries(EMP_TYPE).map(([k, v]) => [k, v.label]));
       const pv = $('#pdEmp').value;
       const txt = buildPrompt({ crit: S.crit, profile: S.profile, registry: S.registry, track: Object.fromEntries(Object.keys(S.track).map(u => [u, { s: stOf(u) }])), jobs: S.jobs, typeLabels,

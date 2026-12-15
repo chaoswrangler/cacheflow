@@ -782,3 +782,8 @@ details.typehelp>summary::-webkit-details-marker{display:none}
 #aiAlerts .ai-steps{margin:0 0 4px 20px;color:var(--t2);font-size:14px;max-width:900px;display:grid;gap:6px}
 #aiAlerts textarea{font-size:12px;line-height:1.55;resize:vertical}
 #aiFiles a{color:var(--cy)}
+/* "Showing X of Y · Show 200 more": wraps on phones instead of overflowing */
+.more-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 14px;margin-top:14px;color:var(--faint,#8aa);font-size:.9em}
+.narrow-note .linkbtn{margin-left:2px}
+/* phone sort chips wrap onto a second line instead of scrolling sideways */
+@media (max-width:860px){.msortbar{flex-wrap:wrap;overflow-x:visible;row-gap:6px;gap:5px}.msortbar .chip{padding:7px 9px;letter-spacing:.02em}.msb-l{margin-right:2px}}

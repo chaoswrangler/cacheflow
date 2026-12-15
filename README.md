@@ -1,6 +1,6 @@
 # Cache Flow
 
-[![version v2.1.2](assets/badge-version.svg)](CHANGELOG.md)
+[![version v2.1.4](assets/badge-version.svg)](CHANGELOG.md)
 
 Résumé-aware job search served from GitHub Pages and refreshed by GitHub Actions. It reads jobs from employers' own hiring systems, scores them against a résumé, and ties every date and salary to its source.
 

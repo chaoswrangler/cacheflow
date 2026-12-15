@@ -5250,10 +5250,11 @@
      "slug": "keyfactorinc",
      "board_url": "https://job-boards.greenhouse.io/keyfactorinc",
      "verification": {
-      "status": "unverified_config",
-      "method": "Found by web search on 2026-11-19: https://job-boards.greenhouse.io/keyfactorinc/jobs/6002420004. The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs).",
-      "date": "2026-11-19"
-     }
+      "status": "verified_feed",
+      "method": "Found by web search on 2026-11-19: https://job-boards.greenhouse.io/keyfactorinc/jobs/6002420004. The next collector run confirms the feed (404 = wrong id, 'empty' = valid board with no jobs). Confirmed: the collector read this board successfully, most recently on 2026-12-10 (31 roles).",
+      "date": "2026-12-11"
+     },
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/keyfactorinc/jobs?content=true"
     }
    ],
    "id": "keyfactor",
@@ -14505,6 +14506,61 @@
    ],
    "id": "vulncheck",
    "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=VulnCheck",
+   "type": "growth"
+  },
+  {
+   "employer": "NinjaOne",
+   "sector": "Cybersecurity",
+   "vertical": "Endpoint & XDR",
+   "tier": "core",
+   "careers_url": null,
+   "careers_url_verified": false,
+   "notes": [
+    "2026-12-10: added at Raae's request; board confirmed from a posting she supplied."
+   ],
+   "sources": [
+    {
+     "id": "gh:ninjaone",
+     "ats": "greenhouse",
+     "slug": "ninjaone",
+     "board_url": "https://job-boards.greenhouse.io/ninjaone",
+     "feed_url": "https://boards-api.greenhouse.io/v1/boards/ninjaone/jobs?content=true",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Posting supplied on 2026-12-10: https://job-boards.greenhouse.io/ninjaone/jobs/4509118009. The next collector run confirms the feed.",
+      "date": "2026-12-10"
+     }
+    }
+   ],
+   "id": "ninjaone",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=NinjaOne",
+   "type": "growth"
+  },
+  {
+   "employer": "Saviynt",
+   "sector": "Cybersecurity",
+   "vertical": "Identity & access",
+   "tier": "core",
+   "careers_url": "https://saviynt.com/careers",
+   "careers_url_verified": true,
+   "notes": [
+    "2026-12-11: moved from automatic discovery into the curated list, filed under Identity & access."
+   ],
+   "sources": [
+    {
+     "id": "lever:saviynt",
+     "ats": "lever",
+     "slug": "saviynt",
+     "board_url": "https://jobs.lever.co/saviynt",
+     "verification": {
+      "status": "verified_feed",
+      "method": "Found by the seed probe on 2026-12-10 (its postings name saviynt.com); the collector run of 2026-12-10 15:13 UTC read 63 roles from this board.",
+      "date": "2026-12-11"
+     }
+    }
+   ],
+   "id": "saviynt",
+   "linkedin_jobs_url": "https://www.linkedin.com/jobs/search/?keywords=Saviynt",
    "type": "growth"
   }
  ],
