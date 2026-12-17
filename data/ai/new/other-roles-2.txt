@@ -1,6 +1,0 @@
-# Cache Flow: Other roles (Corporate functions) (part 2 of 2)
-# 432 open roles first found 24 hours before 2026-12-17 11:30 (UTC). Updated after each collection, about 4 times a day.
-# One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
-# This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Team Lead, Vehicle Operations (3rd Shift) | Zoox | Phoenix, AZ | onsite | pay $96,000–$116,000 | category: none | level: Lead/principal | posted 2026-12-17 | found 2026-12-17 | skills: GRC & compliance, Go-to-market strategy, Program management, Agents & agentic workflows, Cross-functional leadership, People leadership | https://jobs.lever.co/zoox/af58310e-4041-4363-a3cc-e4e1338e167a
-Product Regional Director 1 | Zscaler | USA - Update Location; Remote - USA | remote | pay not stated | category: none | level: Director/head | first published 2026-12-16 | found 2026-12-16 | req 261215_T95816 | skills: Zero trust, SASE / network security, Cloud security, Data security / DLP, Sales leadership, Agile delivery, AI / ML (general), Payer / provider | https://job-boards.greenhouse.io/zscaler/jobs/5326929007
