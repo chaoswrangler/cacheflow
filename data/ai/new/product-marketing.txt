@@ -1,5 +1,5 @@
 # Cache Flow: Product marketing (Marketing & GTM)
-# 11 open roles first found 24 hours before 2026-12-18 11:34 (UTC). Updated after each collection, about 4 times a day.
+# 11 open roles first found 24 hours before 2026-12-18 15:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Product Marketing Manager - AI | AlphaSense | Remote - United States; Remote - United States | remote | pay $134,000–$167,000 | category: Product marketing, Brand, content & communications, AI strategy & solutions | level: Senior | first published 2026-12-17 | found 2026-12-17 | req Req-104425 | skills: SaaS / B2B, Pipeline & revenue, RevOps & CRM, Sales leadership, Go-to-market strategy, Product marketing, Positioning & messaging, Launches | https://job-boards.greenhouse.io/alphasense/jobs/8980257002
