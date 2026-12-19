@@ -1,5 +1,5 @@
 # Cache Flow: SOC, detection & incident response (Security practitioners)
-# 10 open roles first found 24 hours before 2026-12-19 15:30 (UTC). Updated after each collection, about 4 times a day.
+# 10 open roles first found 24 hours before 2026-12-19 16:17 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior/Staff Threat Detection Engineer | Abridge | SF Office | hybrid | base $214,200–$252,000 | category: SOC, detection & incident response | level: Lead/principal | posted 2026-12-18 | found 2026-12-18 | skills: SOC operations, Threat intelligence, Detection engineering, Incident response, Digital forensics, Malware analysis & reverse engineering, Threat actor tracking, Red team / penetration testing | https://jobs.ashbyhq.com/Abridge/bd5ee8ba-0163-445b-aa1a-003108197bfb

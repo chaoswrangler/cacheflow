@@ -1,5 +1,5 @@
 # Cache Flow: Instructional design & learning content (Learning & enablement)
-# 5 open roles first found 24 hours before 2026-12-19 15:30 (UTC). Updated after each collection, about 4 times a day.
+# 5 open roles first found 24 hours before 2026-12-19 16:17 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Instructional Designer, Programmatic Ads, Support Products & Services | Amazon / AWS | New York, New York, USA | onsite | base $132,500–$185,000 | category: Instructional design & learning content | level: Mid | posted 2026-12-18 | found 2026-12-18 | req 10633508 | skills: Customer success & adoption, Training & certification programs, 0→1 incubation, Financial services | https://www.amazon.jobs/en/jobs/10633508/instructional-designer-programmatic-ads-support-products-services

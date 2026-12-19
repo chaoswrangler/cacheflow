@@ -1,5 +1,5 @@
 # Cache Flow: Product marketing (Marketing & GTM)
-# 10 open roles first found 24 hours before 2026-12-19 15:30 (UTC). Updated after each collection, about 4 times a day.
+# 10 open roles first found 24 hours before 2026-12-19 16:17 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Product Marketing Manager, Partnerships & Integrations | 1Password | Remote (United States Canada) | remote | base $152,000–$220,000 | category: Product marketing, Brand, content & communications, Partnerships, alliances & channel | level: Senior | posted 2026-12-18 | found 2026-12-18 | skills: Cybersecurity (general), Identity & access, Audit, SaaS / B2B, Pipeline & revenue, Alliances & co-sell, Technology ecosystem & integrations, Partner programs & incentives | https://jobs.ashbyhq.com/1password/191b649d-c6a7-4ccf-af16-9a739cc2a494

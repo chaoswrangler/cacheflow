@@ -1,5 +1,5 @@
 # Cache Flow: Product management (Product & program management)
-# 37 open roles first found 24 hours before 2026-12-19 15:30 (UTC). Updated after each collection, about 4 times a day.
+# 37 open roles first found 24 hours before 2026-12-19 16:17 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Staff Product Manager, Open Banking | Affirm | Remote US; Remote US | remote | base $230,000–$290,000 | category: Product management | level: Lead/principal | first published 2026-12-18 | found 2026-12-18 | req JR104755 | skills: Product management, Product strategy & roadmap, AI / ML (general), Financial services, Cross-functional leadership | https://job-boards.greenhouse.io/affirm/jobs/8237469003

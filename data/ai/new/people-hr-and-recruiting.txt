@@ -1,5 +1,5 @@
 # Cache Flow: People, HR & recruiting (Corporate functions)
-# 17 open roles first found 24 hours before 2026-12-19 15:30 (UTC). Updated after each collection, about 4 times a day.
+# 17 open roles first found 24 hours before 2026-12-19 16:17 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Employee Relations Manager, Ops HR-ER | Amazon / AWS | Los Angeles, California, USA | onsite | base $127,400–$172,300 | category: People, HR & recruiting | level: Mid | posted 2026-12-10 | found 2026-12-18 | req 10626006 | skills: Tabletop & crisis exercises, Audit, Positioning & messaging, Value engineering & ROI, Customer success & adoption, 0→1 incubation, Financial services, Operating model & BizOps | https://www.amazon.jobs/en/jobs/10626006/employee-relations-manager-ops-hr-er

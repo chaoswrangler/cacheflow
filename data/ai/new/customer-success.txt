@@ -1,5 +1,5 @@
 # Cache Flow: Customer success (Sales & customer success)
-# 15 open roles first found 24 hours before 2026-12-19 15:30 (UTC). Updated after each collection, about 4 times a day.
+# 15 open roles first found 24 hours before 2026-12-19 16:17 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Customer Success Manager - Strategic | Aidoc | US; US | onsite | pay not stated | category: Customer success | level: Mid | first published 2026-12-18 | found 2026-12-18 | req 148 | skills: SaaS / B2B, Enterprise sales, Pipeline & revenue, Account management & expansion, Renewals, Sales leadership, Positioning & messaging, Value engineering & ROI | https://job-boards.eu.greenhouse.io/aidocmedical/jobs/5073067101
