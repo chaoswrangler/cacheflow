@@ -18829,3 +18829,39 @@ orc:jpmc:210818133,2026-12-19T19:12:55.920Z,2026-12-19T12:40:24.757Z,0.3,JPMorga
 orc:jpmc:210818517,2026-12-19T19:12:55.920Z,2026-12-19T12:40:24.757Z,0.3,JPMorgan Chase,"Branch Manager - CO Metro Central - Denver, CO",complete_scan
 orc:jpmc:210810882,2026-12-19T19:12:55.920Z,2026-11-20T19:33:40.162Z,29,JPMorgan Chase,Data Owner Associate Senior - Data Analytics - Associate,complete_scan
 ashby:socure:03fa1a43-2341-400b-b43e-f3013e4c3188,2026-12-19T19:12:55.920Z,2026-12-16T19:12:55.748Z,3,Socure,"Account Executive Director, Big Tech + AI  ",complete_scan
+gh:doordashusa:8205677,2026-12-19T19:55:49.582Z,2026-11-20T04:50:02.629Z,29.6,DoorDash,"Enterprise Account Executive, DoorDash for Business",complete_scan
+wd:proofpoint:R14965,2026-12-19T19:55:49.582Z,2026-11-19T20:33:44.484Z,30,Proofpoint,Financial Analyst II - FP&A Topline,complete_search
+amazon:jobs:10627439,2026-12-19T19:55:49.582Z,2026-12-15T11:13:02.627Z,4.4,Amazon / AWS,Security Incident Response Engineer,complete_pass
+amazon:jobs:10629426,2026-12-19T19:55:49.582Z,2026-12-15T19:12:59.294Z,4,Amazon / AWS,"Applied Scientist, Center for Quantum Computing (CQC)",complete_pass
+amazon:jobs:10590739,2026-12-19T19:55:49.582Z,2026-11-19T19:34:22.449Z,30,Amazon / AWS,"Senior Product Manager - Technical, AWS Identity and Access Management",complete_pass
+amazon:jobs:10615818,2026-12-19T19:55:49.582Z,2026-11-30T23:27:16.922Z,18.9,Amazon / AWS,"Data Center Category Manager, Data Center Sourcing & Procurement",complete_pass
+amazon:jobs:10610621,2026-12-19T19:55:49.582Z,2026-11-21T01:22:16.425Z,28.8,Amazon / AWS,"Senior Program Manager, Relay Trust",complete_pass
+amazon:jobs:10626376,2026-12-19T19:55:49.582Z,2026-12-10T23:12:54.483Z,8.9,Amazon / AWS,"Senior Software Engineer, Elastic Container Service",complete_pass
+amazon:jobs:10623357,2026-12-19T19:55:49.582Z,2026-12-08T18:08:16.982Z,11.1,Amazon / AWS,"Applied Scientist II, Formal Verification",complete_pass
+amazon:jobs:10619443,2026-12-19T19:55:49.582Z,2026-12-03T01:01:20.817Z,16.8,Amazon / AWS,Sr. Operations Manager,complete_pass
+amazon:jobs:10617221,2026-12-19T19:55:49.582Z,2026-11-30T23:27:16.922Z,18.9,Amazon / AWS,"DC Robotics Engineering Manager, Data Center Robotics",complete_pass
+amazon:jobs:10625813,2026-12-19T19:55:49.582Z,2026-12-10T23:12:54.483Z,8.9,Amazon / AWS,"Live Sports Solutions Mngr II, Live Event Services",complete_pass
+amazon:jobs:10609394,2026-12-19T19:55:49.582Z,2026-11-19T19:34:22.449Z,30,Amazon / AWS,"Business Intelligence Engineer III, AMZL ORBIT ",complete_pass
+amazon:jobs:10606503,2026-12-19T19:55:49.582Z,2026-11-21T20:30:03.357Z,28,Amazon / AWS,"Software Dev Engineer, Amazon Leo Customer Terminal Software",complete_pass
+amazon:jobs:10615423,2026-12-19T19:55:49.582Z,2026-11-26T19:40:13.680Z,23,Amazon / AWS,"Program Manager - Global Procurement Operations, Global Procurement Operations ",complete_pass
+amazon:jobs:10624053,2026-12-19T19:55:49.582Z,2026-12-09T11:12:57.473Z,10.4,Amazon / AWS,"Sr. Technical Program Manager, AWS Manufacturing Operations ",complete_pass
+amazon:jobs:10602835,2026-12-19T19:55:49.582Z,2026-11-21T20:30:03.357Z,28,Amazon / AWS,"Sr. Design Technologist, Advertising UX Design Systems",complete_pass
+amazon:jobs:10621999,2026-12-19T19:55:49.582Z,2026-12-14T23:13:03.263Z,4.9,Amazon / AWS,"SR. Human Resources Business Partner, Pharmacy ",complete_pass
+amazon:jobs:10609192,2026-12-19T19:55:49.582Z,2026-11-21T20:30:03.357Z,28,Amazon / AWS,"Data Center Document Control Specialist, Data Center Lifecycle Configuration",complete_pass
+amazon:jobs:10606181,2026-12-19T19:55:49.582Z,2026-11-21T20:30:03.357Z,28,Amazon / AWS,"Systems Engineer, Relay Product and Tech",complete_pass
+amazon:jobs:10600418,2026-12-19T19:55:49.582Z,2026-11-19T19:34:22.449Z,30,Amazon / AWS,"Program Manager, Selling Partner Experience Core Services",complete_pass
+ashby:lance:d4acdb2f-2aa8-45df-9a15-ec5b72f37a94,2026-12-19T19:55:49.582Z,2026-12-14T11:12:54.762Z,5.4,Lance,GTM,complete_scan
+orc:oracle:354054,2026-12-19T19:55:49.582Z,2026-12-15T15:12:55.968Z,4.2,Oracle,"Executive Assistant to SVP, Treasury",complete_pass
+orc:oracle:347944,2026-12-19T19:55:49.582Z,2026-11-21T20:30:03.357Z,28,Oracle,Lead Principal Platform Software Engineer,complete_pass
+orc:oracle:326565,2026-12-19T19:55:49.582Z,2026-11-21T20:30:03.357Z,28,Oracle,"Senior Director- Data Center Readiness (Nashville, TN)",complete_pass
+orc:oracle:336105,2026-12-19T19:55:49.582Z,2026-11-21T21:58:58.541Z,27.9,Oracle,Federal Business Analyst,complete_pass
+google:careers:132514589106414278,2026-12-19T19:55:49.582Z,2026-11-20T03:13:07.351Z,29.7,Google,"Software Engineering Manager, Cloud DNS Authoritative Name Serving",complete_pass
+google:careers:116811008629973702,2026-12-19T19:55:49.582Z,2026-12-15T11:13:02.627Z,4.4,Google,"Senior Staff Software Engineer, Vectors Indexing, Google Cloud Storage",complete_pass
+google:careers:120896585801310918,2026-12-19T19:55:49.582Z,2026-11-20T03:13:07.351Z,29.7,Google,"Product Manager, CBRNE, DeepMind",complete_pass
+google:careers:83709936197870278,2026-12-19T19:55:49.582Z,2026-12-14T23:13:03.263Z,4.9,Google,"Lead, Event Security Operations, Americas",complete_pass
+google:careers:133910811033641670,2026-12-19T19:55:49.582Z,2026-12-03T12:40:48.844Z,16.3,Google,"Data Center Facilities Technician, Electrical",complete_pass
+google:careers:107591280434782918,2026-12-19T19:55:49.582Z,2026-11-20T03:13:07.351Z,29.7,Google,"Staff Software Engineer, Cloud Interconnect",complete_pass
+google:careers:73483962663477958,2026-12-19T19:55:49.582Z,2026-12-11T11:12:55.225Z,8.4,Google,"Area Leader, Google Cloud Logistics",complete_pass
+google:careers:135513115423843014,2026-12-19T19:55:49.582Z,2026-11-21T21:58:58.541Z,27.9,Google,"Group Product Manager, Architectural Advances, Frontier AI, DeepMind",complete_pass
+google:careers:83252192542106310,2026-12-19T19:55:49.582Z,2026-11-21T21:58:58.541Z,27.9,Google,"Product Manager, YouTube Creation Platform",complete_pass
+google:careers:113586450263352006,2026-12-19T19:55:49.582Z,2026-12-11T11:12:55.225Z,8.4,Google,"Senior Staff Research Scientist, DeepMind",complete_pass

@@ -1,5 +1,5 @@
 # Cache Flow: Data & analytics (AI, engineering & data)
-# 26 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 26 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Data Architecture & Engineering Senior Manager | Accenture | location not stated | unknown | pay not stated | category: Data & analytics | level: Lead/principal | approx. 2026-12-18 | found 2026-12-18 | req R00342727 | https://accenture.wd103.myworkdayjobs.com/AccentureCareers/job/Chicago-Accenture-Tower-Corp/Data-Architecture-Data-Fabric-Senior-Manager---Utilities_R00342727

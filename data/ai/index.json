@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:30:26.655Z",
+ "generated_at": "2026-12-19T20:13:09.673Z",
  "window_hours": 24,
  "files": [
   {
@@ -22,7 +22,7 @@
    "category": "pmm",
    "label": "Product marketing (Marketing & GTM)",
    "file": "data/ai/new/product-marketing.txt",
-   "roles": 6,
+   "roles": 7,
    "part": 1,
    "parts": 1
   },
@@ -30,7 +30,7 @@
    "category": "marketing",
    "label": "Brand, content & communications (Marketing & GTM)",
    "file": "data/ai/new/brand-content-and-communications.txt",
-   "roles": 33,
+   "roles": 34,
    "part": 1,
    "parts": 1
   },
@@ -62,7 +62,7 @@
    "category": "sales",
    "label": "Sales & account management (Sales & customer success)",
    "file": "data/ai/new/sales-and-account-management.txt",
-   "roles": 70,
+   "roles": 71,
    "part": 1,
    "parts": 1
   },
@@ -70,7 +70,7 @@
    "category": "se",
    "label": "Sales & solutions engineering (Sales & customer success)",
    "file": "data/ai/new/sales-and-solutions-engineering.txt",
-   "roles": 33,
+   "roles": 34,
    "part": 1,
    "parts": 1
   },
@@ -126,7 +126,7 @@
    "category": "threat",
    "label": "Threat intelligence & research (Security practitioners)",
    "file": "data/ai/new/threat-intelligence-and-research.txt",
-   "roles": 5,
+   "roles": 6,
    "part": 1,
    "parts": 1
   },
@@ -166,7 +166,7 @@
    "category": "mleng",
    "label": "ML engineering & research (AI, engineering & data)",
    "file": "data/ai/new/ml-engineering-and-research.txt",
-   "roles": 30,
+   "roles": 31,
    "part": 1,
    "parts": 1
   },
@@ -174,7 +174,7 @@
    "category": "eng",
    "label": "Software & infrastructure engineering (AI, engineering & data)",
    "file": "data/ai/new/software-and-infrastructure-engineering.txt",
-   "roles": 129,
+   "roles": 131,
    "part": 1,
    "parts": 1
   },

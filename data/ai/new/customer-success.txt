@@ -1,5 +1,5 @@
 # Cache Flow: Customer success (Sales & customer success)
-# 12 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 12 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Cloud Technical Account Manager--Austin, TX | Amazon / AWS | Herndon, Virginia, USA | onsite | base $153,600–$207,800 | category: Customer success | level: Mid | posted 2026-12-18 | found 2026-12-19 | req 10607496 | skills: OT / IoT security, AWS, Market research & segmentation, Customer success & adoption, Technical account management, AI / ML (general), AI product & GTM, Financial services | https://www.amazon.jobs/en/jobs/10607496/cloud-technical-account-manager-austin-tx

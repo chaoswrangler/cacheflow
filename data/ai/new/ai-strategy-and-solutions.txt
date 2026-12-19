@@ -1,5 +1,5 @@
 # Cache Flow: AI strategy & solutions (AI, engineering & data)
-# 36 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 36 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Applied Scientist, Sales AI | Amazon / AWS | Seattle, Washington, USA | onsite | base $142,800–$193,200 | category: Sales & account management, AI strategy & solutions | level: Mid | posted 2026-12-18 | found 2026-12-19 | req 10632435 | skills: Scripting (Python / PowerShell), SaaS / B2B, Alliances & co-sell, Customer success & adoption, Product strategy & roadmap, 0→1 incubation, Experimentation & metrics, AI / ML (general) | https://www.amazon.jobs/en/jobs/10632435/applied-scientist-sales-ai

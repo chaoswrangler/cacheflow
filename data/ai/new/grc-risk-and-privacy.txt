@@ -1,5 +1,5 @@
 # Cache Flow: GRC, risk & privacy (Security practitioners)
-# 27 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 27 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Sr Safety Design Engineer, RRL Governance Assurance and Compliance | Amazon / AWS | Greencastle, Pennsylvania, USA | onsite | base $139,300–$208,000 | category: GRC, risk & privacy | level: Senior | posted 2026-12-18 | found 2026-12-19 | req 10617302 | skills: GRC & compliance, Cyber risk & quantification, Audit, Positioning & messaging, Customer success & adoption, Product strategy & roadmap, Program management, Financial services | https://www.amazon.jobs/en/jobs/10617302/sr-safety-design-engineer-rrl-governance-assurance-and-compliance

@@ -1,5 +1,5 @@
 # Cache Flow: Program & project management (Product & program management)
-# 43 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 43 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Availability TPM, GDCO Availability- Field Services | Amazon / AWS | Herndon, Virginia, USA | onsite | base $127,100–$172,000 | category: Program & project management | level: Mid | posted 2026-12-18 | found 2026-12-18 | req 10633661 | skills: AWS, Observability, Customer success & adoption, 0→1 incubation, Program management, Financial services, Cross-functional leadership, Webinars & events | https://www.amazon.jobs/en/jobs/10633661/availability-tpm-gdco-availability-field-services

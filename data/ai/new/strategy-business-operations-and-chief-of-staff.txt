@@ -1,5 +1,5 @@
 # Cache Flow: Strategy, business operations & chief of staff (Strategy & business operations)
-# 42 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 42 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Sr. Director, Planning, Strategy & Operation | Adobe | San Jose, California, United States of Americ; San Francisco, California, United States of A | onsite | pay $242,400–$376,800 | category: Strategy, business operations & chief of staff | level: Director/head | posted 2026-12-18 | found 2026-12-19 | req R174305 | skills: GRC & compliance, Pipeline & revenue, Forecasting & deal desk, Go-to-market strategy, Marketing operations & automation, Customer marketing & references, Customer success & adoption, Agile delivery | https://careers.adobe.com/us/en/job/R174305

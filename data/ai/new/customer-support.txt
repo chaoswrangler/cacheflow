@@ -1,5 +1,5 @@
 # Cache Flow: Customer support (Corporate functions)
-# 9 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 9 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Sr. Applied Scientist, Amazon Customer Service | Amazon / AWS | Santa Clara, California, USA | onsite | base $192,200–$260,000 | category: Customer support | level: Senior | posted 2026-12-18 | found 2026-12-19 | req 10633825 | skills: Scripting (Python / PowerShell), Pipeline & revenue, Customer success & adoption, Product strategy & roadmap, Experimentation & metrics, AI / ML (general), Generative AI / LLMs, AI product & GTM | https://www.amazon.jobs/en/jobs/10633825/sr-applied-scientist-amazon-customer-service

@@ -1,5 +1,5 @@
 # Cache Flow: Product management (Product & program management)
-# 19 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 19 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Principal Product Manager - Technical, Fashion & Fitness, US Fashion & Fitness Tech | Amazon / AWS | Seattle, Washington, USA | onsite | base $179,900–$243,400 | category: Product management | level: Lead/principal | posted 2026-12-18 | found 2026-12-18 | req 10633657 | skills: Alliances & co-sell, Business development & strategic partner, Product marketing, Positioning & messaging, Customer success & adoption, Product management, Product strategy & roadmap, Technical / platform product | https://www.amazon.jobs/en/jobs/10633657/principal-product-manager-technical-fashion-fitness-us-fashion-fitness-tech

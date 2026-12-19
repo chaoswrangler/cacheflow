@@ -1,5 +1,5 @@
 # Cache Flow: Legal, policy & government affairs (Corporate functions)
-# 7 open roles first found 24 hours before 2026-12-19 19:30 (UTC). Updated after each collection, about 4 times a day.
+# 7 open roles first found 24 hours before 2026-12-19 20:13 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Corporate Counsel, AWS Legal | Amazon / AWS | Seattle, Washington, USA | onsite | base $153,900–$208,200 | category: Legal, policy & government affairs | level: Mid | posted 2026-12-18 | found 2026-12-18 | req 10633771 | skills: GRC & compliance, AWS, SaaS / B2B, Complex deals & negotiation, Customer success & adoption, Public sector & federal, Financial services, Cross-functional leadership | https://www.amazon.jobs/en/jobs/10633771/corporate-counsel-aws-legal
