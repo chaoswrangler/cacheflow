@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 7 open roles first found 24 hours before 2026-12-19 12:58 (UTC). Updated after each collection, about 4 times a day.
+# 7 open roles first found 24 hours before 2026-12-19 15:30 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Adversary Emulation Manager | Chainguard | United States - Remote; Remote - US | remote | base $205,000–$231,000 | category: Threat intelligence & research | level: Mid | first published 2026-12-18 | found 2026-12-18 | req POS-100466 | skills: Threat intelligence, Threat actor tracking, Red team / penetration testing, Purple team & adversary emulation, AppSec / DevSecOps, AI security, Security program & strategy, SaaS / B2B | https://job-boards.greenhouse.io/chainguard/jobs/4737502006
