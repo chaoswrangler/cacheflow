@@ -1,6 +1,6 @@
 # Cache Flow
 
-[![version v2.1.4](assets/badge-version.svg)](CHANGELOG.md)
+[![version v2.2.1](assets/badge-version.svg)](CHANGELOG.md)
 
 Résumé-aware job search served from GitHub Pages and refreshed by GitHub Actions. It reads jobs from employers' own hiring systems, scores them against a résumé, and ties every date and salary to its source.
 
@@ -65,7 +65,7 @@ A failed watchdog run triggers GitHub's standard failed-workflow notification (G
 | `assets/prompt.mjs` | Browser | "Prompt for your AI": turns the current criteria into a self-contained search brief for any web-browsing LLM (no name or contact details) |
 | `collector/gate.mjs` | Actions | Hourly check that collects only when a New York-time slot is due |
 | `collector/collect.mjs` | Actions | Fetches every source, normalizes, merges with history, writes `data/jobs.json` and `data/status.json` |
-| `collector/lib/adapters-server.mjs` | Actions | Server-only adapters: SmartRecruiters, Workable, Workday CXS, Eightfold, Oracle HCM, Phenom, Cisco RSS, Amazon, Comeet, Google Careers, Radancy, BambooHR (company careers list), Avature (IBM, Deloitte, Booz Allen, Bain; search page and fields discovered from a real job link), company HTML pages |
+| `collector/lib/adapters-server.mjs` | Actions | Server-only adapters: SmartRecruiters, Workable, Workday CXS, Eightfold, Oracle HCM, Phenom, Cisco RSS, Amazon, Comeet, Rippling, Google Careers, Radancy, BambooHR (company careers list), Avature (IBM, Deloitte, Booz Allen, Bain; search page and fields discovered from a real job link), company HTML pages |
 | `collector/lib/seeds.mjs` | Actions | Finds job boards for seed companies and checks they belong to the company |
 | `collector/lib/http.mjs` | Actions | Per-host pacing, retries, backoff |
 | `collector/digest.mjs` | Actions | Emails subscribers their new matches |
@@ -134,7 +134,9 @@ The Trends tab reads `data/trends.json`, which `collector/trends.mjs` rebuilds f
 - **Microsoft throttling.** Microsoft refuses after a handful of requests per run and gives no Retry-After. Each run asks at most 14 times (10 list pages, 2 searches, 2 details), 60-80 seconds apart, stops at the first refusal and saves its place, so the ~131-page US list is covered over successive runs. Sources can also opt into a rest after a throttled run (`throttle_cooldown_hours`, doubling to 24h); Microsoft doesn't, because each run starts fresh.
 - **Microsoft trial of /api/apply/v2/jobs.** Eightfold's other listing endpoint (undocumented; suggested in research) is tried for the full US list with 100 per request (`try_apply_v2`). If it answers with more than 10 roles per request it's kept, which would cover the whole list in about 14 requests; if it fails or returns 10 or fewer, it's switched off and the reader stays on `/api/pcsx/search`. The source note says which happened.
 - **Google Careers** treats the full US list (location = United States, about 88 pages) as the inventory, walked from a page checkpoint (95 pages a run, so normally one pass per run; one page of overlap on resume). Six priority searches top up between passes. Each record is schema-checked (numeric id, plain-text title, location strings). A pass closes roles only if it reached the end cleanly: a page that mostly fails the check, or a pass that ends well short of the page's own total or the last pass, is not used for closures.
-- Roles that fit no job category are stored as **Other roles** (off by default in the category picker), not dropped. AWS is the exception (`drop_uncategorized`) because of the size of its US list.
+- Roles that fit no job category are stored as **Other roles** (off by default in the category picker), not dropped. No source is exempt.
+- **Coverage is reported apart from success.** A source whose requests worked but that did not read every role (a search stopped at a result limit, a page left unread, a list read in slices) is marked `inventory: partial` with `coverage_gaps` in `status.json`, and the Sources page shows it as *Partial coverage*. `run.coverage_gap_sources` counts them; `run.link_only_sources` counts employers shown only as a careers link.
+- **Counts reconcile.** `jobs.json` `counts.open` = `unique_open` + `duplicates`; the app counts unique open roles. `counts.stale` counts open roles only. `status.json` `run.coverage_by_state` tracks New York roles by work style (on-site, hybrid, remote) and US-remote roles by whether New York is named as eligible, so a drop in one is visible.
 - Only base pay counts. OTE, bonus, equity and estimates are excluded. Ranges in other currencies, and implausible amounts (over $1.5M), are ignored.
 - Dates stay distinct: posted, updated (may be a refresh), relative ("3 days ago"), first observed, last seen, plus a repost flag.
 - Cross-source duplicates are grouped by requisition ID or by title plus a shared city.

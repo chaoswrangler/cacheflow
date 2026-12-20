@@ -1,9 +1,9 @@
-import * as C from './shared/core.mjs?v=2.1.4';
-import { CROSS, UNIVERSE } from './discovery.mjs?v=2.1.4';
-import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.1.4';
+import * as C from './shared/core.mjs?v=2.2.1';
+import { CROSS, UNIVERSE } from './discovery.mjs?v=2.2.1';
+import { extractResume, suggestFunctions } from './shared/resume.mjs?v=2.2.1';
 document.documentElement.dataset.build = C.BUILD_ID;
 if (document.getElementById('appVersion')) document.getElementById('appVersion').textContent = `Cache Flow v${C.VERSION}`;
-import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, clearArray, statusToast } from './lcars-widgets.js?v=2.1.4';
+import { initWidgets, updateWidgets, refreshWidgets, arrayFilter, arrayActive, arrayLabel, clearArray, statusToast } from './lcars-widgets.js?v=2.2.1';
 
 /* ============================================================ state */
 const LOCAL_TZ = Intl.DateTimeFormat().resolvedOptions().timeZone || C.TZ;
@@ -815,7 +815,8 @@ function wirePlaces() {
   $('#addPlace').onchange = e => {
     const v = e.target.value; e.target.value = '';
     if (v === '__city') { $('#addCityRow').hidden = false; $('#addCity').focus(); return; }
-    if (v.startsWith('st:')) { const r = stRow(c(), v.slice(3)); r.remote = true; }
+    // a new state starts with both Remote and In person on (the whole state); untick either to narrow it
+    if (v.startsWith('st:')) { const r = stRow(c(), v.slice(3)); r.remote = true; r.inPerson = true; }
     if (v === 'ra') c().places.push({ kind: 'remote_any', on: true });
     if (v === 'ul') c().places.push({ kind: 'unlisted', on: true });
     upd(); renderPlaces();
@@ -996,11 +997,20 @@ function renderFunnel() {
     if (token !== renderFunnel.t) return; // criteria changed; a newer run will finish
     if (base == null) { base = countWith({}); return setTimeout(step, 0); }
     if (i < rows.length) { const r = rows[i++]; out.push({ ...r, n: countWith(r.patch) }); return setTimeout(step, 0); }
+    // every filter loosened at once: the whole inventory your criteria could reach (categories included)
+    const allPatch = Object.assign({}, ...rows.map(r => r.patch)), nAll = rows.length > 1 ? countWith(allPatch) : null;
     out.sort((a, b) => b.n - a.n);
     $('#funnelBody').innerHTML = `<p class="hint">Your search criteria match <b>${base.toLocaleString()}</b> roles. Each row loosens one filter, with everything else unchanged:</p>
       <table class="ftab"><thead><tr><th>Filter</th><th>Now</th><th>If loosened to</th><th class="num">Roles</th><th></th></tr></thead><tbody>` +
       out.map((r, k) => `<tr><td>${esc(r.k)}</td><td>${esc(r.now)}</td><td>${esc(r.to)}</td><td class="num"><b>${r.n.toLocaleString()}</b> <span class="delta">${r.n > base ? '+' + (r.n - base).toLocaleString() : '±0'}</span></td>
-        <td>${r.noApply ? '<span class="hint">edit in Job categories</span>' : `<button type="button" class="linkbtn" data-loosen="${k}">Loosen</button>`}</td></tr>`).join('') + '</tbody></table>';
+        <td>${r.noApply ? '<span class="hint">edit in Job categories</span>' : `<button type="button" class="linkbtn" data-loosen="${k}">Loosen</button>`}</td></tr>`).join('') +
+      (nAll != null ? `<tr class="ftab-all"><td><b>All of the above</b></td><td>${rows.length} filters</td><td>every filter loosened</td><td class="num"><b>${nAll.toLocaleString()}</b> <span class="delta">+${(nAll - base).toLocaleString()}</span></td><td><button type="button" class="linkbtn" data-loosen-all>Loosen all</button></td></tr>` : '') + '</tbody></table>';
+    const loosenAll = $('#funnelBody').querySelector('[data-loosen-all]');
+    if (loosenAll) loosenAll.onclick = () => {
+      Object.assign(S.crit, allPatch);
+      if (allPatch.lOther) { const pl = S.crit.places ||= []; for (const kind of ['remote_any', 'unlisted']) if (!pl.some(p => p.kind === kind)) pl.push({ kind, on: true }); else pl.find(p => p.kind === kind).on = true; syncPlaces(); }
+      save(); renderCriteria(); renderHud(); queueMatches();
+    };
     $('#funnelBody').querySelectorAll('[data-loosen]').forEach(b => b.onclick = () => {
       const r = out[+b.dataset.loosen]; Object.assign(S.crit, r.patch);
       if (r.patch.lOther) { const pl = S.crit.places ||= []; for (const kind of ['remote_any', 'unlisted']) if (!pl.some(p => p.kind === kind)) pl.push({ kind, on: true }); else pl.find(p => p.kind === kind).on = true; syncPlaces(); }
@@ -1400,7 +1410,7 @@ function wireMatches() {
   { // prompt for your own AI
     const dlg = $('#promptDlg');
     const build = async () => {
-      const { buildPrompt } = await import('./prompt.mjs?v=2.1.4');
+      const { buildPrompt } = await import('./prompt.mjs?v=2.2.1');
       const typeLabels = Object.fromEntries(Object.entries(EMP_TYPE).map(([k, v]) => [k, v.label]));
       const pv = $('#pdEmp').value;
       const txt = buildPrompt({ crit: S.crit, profile: S.profile, registry: S.registry, track: Object.fromEntries(Object.keys(S.track).map(u => [u, { s: stOf(u) }])), jobs: S.jobs, typeLabels,
@@ -1618,11 +1628,12 @@ function coverage(rows) {
   const feeds = rows.filter(r => r.s.ats !== 'link_only' && r.s.ats !== 'unresolved' && (VERIFIED.has(r.s.verification?.status) || okIds.has(r.s.id)));
   const failed = rows.filter(r => !okIds.has(r.s.id) && (resultClass(r.result) === 'bad' || resultClass(r.result) === 'warn' || /unresolved/.test(r.s.verification?.status || '')));
   const checked = emps.filter(e => e.sources.some(s => okIds.has(s.id)));
-  return { emps: emps.length, verifiedEmp: verifiedEmp.length, feeds: feeds.length, cross: CROSS.length, failed: failed.length, checked: checked.length };
+  const gapped = rows.filter(r => r.run?.coverage_gaps?.length).length, linkOnly = rows.filter(r => r.s.ats === 'link_only').length;
+  return { emps: emps.length, verifiedEmp: verifiedEmp.length, feeds: feeds.length, cross: CROSS.length, failed: failed.length, checked: checked.length, gapped, linkOnly };
 }
 function renderSources() {
   const rows = sourceRows(), cov = coverage(rows);
-  $('#covTiles').innerHTML = [['c', cov.emps, 'unique employers'], ['g', cov.verifiedEmp, 'employers w/ verified source'], ['c', cov.feeds, 'verified feeds / APIs'], ['m', cov.cross, 'cross-employer sources'], ['r', cov.failed, 'failed / unresolved'], ['a', cov.checked, 'employers checked for vacancies']]
+  $('#covTiles').innerHTML = [['c', cov.emps, 'unique employers'], ['g', cov.verifiedEmp, 'employers w/ verified source'], ['c', cov.feeds, 'verified feeds / APIs'], ['m', cov.cross, 'cross-employer sources'], ['r', cov.failed, 'failed / unresolved'], ['a', cov.checked, 'employers checked for vacancies'], ['a', cov.gapped, 'sources read only in part'], ['r', cov.linkOnly, 'careers links, not collected']]
     .map(([c, n, l]) => `<div class="tile ${c}"><i class="cn tl"></i><i class="cn tr"></i><i class="cn bl"></i><i class="cn br"></i><div class="n">${Number(n).toLocaleString('en-US')}</div><div class="l">${l}</div></div>`).join('');
   const fill = (sel, label, vals) => { const cur = $(sel).value; $(sel).innerHTML = `<option value="">${label}</option>` + vals.map(v => `<option ${v === cur ? 'selected' : ''}>${esc(v)}</option>`).join(''); };
   fill('#sAts', 'All ATS', [...new Set(rows.map(r => r.s.ats))].sort());
@@ -1651,7 +1662,11 @@ function renderSources() {
       const n = held.get(r.s.id) || 0;
       return `${r.result === 'deferred' ? '' : n0 + '<br>'}<span class="st warn" title="Not every page or search was read; roles not reached are kept but unverified, and none are closed (${n.toLocaleString()} held)">Incomplete · previous results retained</span><div class="msg">Last full verification: ${full ? esc(full) : 'not yet'}${run.next_eligible_at ? ` · next try after ${esc(run.next_eligible_at.slice(0, 16).replace('T', ' '))} UTC` : ''}</div>`;
     }
-    return `${n0}${run.inventory && full ? `<div class="msg" title="Most recent scan that read this source's whole list; only such scans close roles">Last full verification: ${esc(full)}</div>` : ''}`;
+    // the requests worked but not every role was read (a search hit its result limit, a page was left unread)
+    const GAPN = { searches_unfinished: g => `${g.count} of ${g.of} searches not read to the end`, list_capped: g => g.detail || 'list stopped at a limit', full_pass_pending: () => 'full list not yet read end to end', partial_run: () => 'run stopped early' };
+    const gaps = (run.coverage_gaps || []).map(g => (GAPN[g.kind] || (() => g.kind))(g));
+    const gapHtml = gaps.length ? `<br><span class="st warn" title="${esc((run.coverage_gaps || []).map(g => g.detail || '').filter(Boolean).join(' · '))}">Partial coverage · roles past the limit are not collected</span><div class="msg">${esc(gaps.join(' · '))}</div>` : '';
+    return `${n0}${gapHtml}${run.inventory && full ? `<div class="msg" title="Most recent scan that read this source's whole list; only such scans close roles">Last full verification: ${esc(full)}</div>` : ''}`;
   };
   $('#srcTable').innerHTML = `<thead><tr><th>Employer</th><th>Sector / vertical</th><th>ATS</th><th>Verification</th><th>Last result</th><th>Jobs</th><th>Fields exposed</th><th>Last checked</th><th>Links</th><th></th></tr></thead><tbody>` +
     vis.map(r => {

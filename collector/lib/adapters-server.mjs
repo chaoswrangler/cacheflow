@@ -176,6 +176,38 @@ export function workdayUSFacet(facets) {
   };
   return walk(facets, '');
 }
+// Greenhouse embed page → role ids → each role's public page (JSON-LD). Role links on the embed page take either form
+// …/<token>/jobs/<id> or …job_app?for=<token>&token=<id>; nothing else is followed.
+async function greenhouseEmbed(src, emp, http, opt = {}, token) {
+  const r = await http.text(`https://boards.greenhouse.io/embed/job_board?for=${encodeURIComponent(token)}`);
+  if (!r.ok) return fail(r, { note: `embed page: ${r.status || r.error}` });
+  const ids = new Map(), H = String(r.data);
+  const re = new RegExp(`(?:/${token}/jobs/(\\d{5,})|[?&](?:amp;)?token=(\\d{5,}))[^"'<>]*["'][^>]*>([\\s\\S]{0,300}?)</a>`, 'gi');
+  for (const m of H.matchAll(re)) { const id = m[1] || m[2]; if (!ids.has(id)) ids.set(id, htmlToText(m[3]).split('\n')[0].trim()); }
+  if (!ids.size) return { result: /job_board|opening/i.test(H) ? 'empty' : 'no_links_found', status: r.status, jobs: [], note: `embed page read, ${/opening/i.test(H) ? 'no openings listed' : 'no role links found'}` };
+  const host = /\.eu\./.test(src.board_url || '') ? 'job-boards.eu.greenhouse.io' : 'job-boards.greenhouse.io';
+  const prev = opt.prevBySource?.get(src.id) || new Map();
+  const jobs = []; let details = 0, reused = 0;
+  for (const [id, linkText] of ids) {
+    const j = { source_id: src.id, ats: 'greenhouse', employer: emp.employer, ext_id: id, title: linkText || '', url: `https://${host}/${token}/jobs/${id}`, locations: [], posted_at: null, posted_kind: 'unknown', desc_text: '' };
+    const pj = prev.get(id);
+    if (pj && !detailStale(pj, opt) && pj.title) { j.title = pj.title; j.reuse = pj; reused++; jobs.push(j); continue; }
+    if (details < (src.detail_cap || opt.detailCap || 60)) {
+      details++;
+      const d = await http.text(j.url); const jp = d.ok ? jsonLdJob(d.data) : null;
+      if (jp) {
+        j.title = htmlToText(jp.title || '') || j.title; j.desc_text = htmlToText(jp.description || '');
+        const locs = [].concat(jp.jobLocation || []).map(l => [l?.address?.addressLocality, l?.address?.addressRegion, l?.address?.addressCountry?.name || l?.address?.addressCountry].filter(Boolean).join(', ')).filter(Boolean);
+        if (locs.length) j.locations = locs;
+        if (jp.datePosted) { j.posted_at = iso(jp.datePosted); j.posted_kind = 'json_ld_date_posted'; }
+      } else if (d.ok) { const h1 = d.data.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i); if (h1) j.title = htmlToText(h1[1]).trim() || j.title; }
+    }
+    if (j.title) jobs.push(j);
+  }
+  return { result: jobs.length ? 'ok' : 'empty', status: r.status, jobs, note: `${ids.size} roles on the embed page; ${details} role pages read, ${reused} reused from earlier runs`,
+    fields: { posted_date: 'JSON-LD datePosted (role page)', salary: 'description text', location: 'JSON-LD jobLocation', remote: 'from location text', req_id: 'no' } };
+}
+
 export const ADAPTERS = {
   ...BASE,
 
@@ -192,6 +224,14 @@ export const ADAPTERS = {
         return { ...page, note: `job-board API unreachable (${out.note || out.result}); read the public board page instead: ${page.note}` };
       }
       out = { ...out, note: `${out.note}; public board page also failed (${page.result}: ${page.note})` };
+      // Last try: Greenhouse's documented embed page (boards.greenhouse.io/embed/job_board?for=<token>), which serves
+      // boards that employers show on their own sites, then each listed role's own page. Only when both earlier
+      // addresses said 404, which is what a board looks like once its owner hides the hosted page and API.
+      if (page.result === 'http_404') {
+        const emb = await greenhouseEmbed(src, emp, http, opt, token);
+        if (['ok', 'partial', 'empty'].includes(emb.result)) return { ...emb, note: `job-board API and hosted page answer 404; read Greenhouse's embed page instead: ${emb.note}` };
+        out = { ...out, note: `${out.note}; embed page also failed (${emb.result}: ${emb.note}). Job pages for this board can still exist: this is not evidence of zero jobs` };
+      }
     }
     if (out.result !== 'ok' || !opt.ghPayTransparency) return out;
     let n = 0;
@@ -321,6 +361,72 @@ export const ADAPTERS = {
     });
     return { result: jobs.length ? 'ok' : 'empty', status: r.status, jobs, note: `${jobs.length} published positions from the hosted board`,
              fields: { posted_date: 'time_updated only (first-observed date used)', salary: 'description text', location: 'location object', remote: 'workplace_type / is_remote', req_id: 'internal_use_custom_id' } };
+  },
+
+  // Rippling Recruiting: public boards live at ats.rippling.com/{slug}/jobs, and each role's JSON at
+  // ats.rippling.com/api/v2/board/{slug}/jobs/{uuid} (both seen in public search results, Dec 2026). The role list is
+  // read from that path's parent; if it isn't JSON, the public board page's embedded Next.js data is used instead.
+  // Field names aren't documented, so roles are found by shape (uuid/id + name/title). If neither works the run
+  // says what it saw and nothing is guessed. Descriptions come from the per-role JSON: relevant titles only, capped
+  // per run and reused from earlier runs.
+  async rippling(src, emp, http, opt = {}) {
+    const base = 'https://ats.rippling.com', slug = encodeURIComponent(src.slug);
+    const api = `${base}/api/v2/board/${slug}/jobs`, page = `${base}/${slug}/jobs`;
+    const isRole = o => o && typeof o === 'object' && !Array.isArray(o) && (o.uuid || o.id) && typeof (o.name ?? o.title) === 'string';
+    const findRoles = (x, depth = 0) => { // the largest array of role-shaped objects anywhere in a JSON value
+      if (!x || typeof x !== 'object' || depth > 8) return null;
+      if (Array.isArray(x)) { if (x.length && x.every(isRole)) return x; let best = null; for (const v of x) { const f = findRoles(v, depth + 1); if (f && (!best || f.length > best.length)) best = f; } return best; }
+      let best = null; for (const v of Object.values(x)) { const f = findRoles(v, depth + 1); if (f && (!best || f.length > best.length)) best = f; } return best;
+    };
+    let list = null, via = '', status = 0, pages = 0, capped = false;
+    const r = await http.json(api); status = r.status;
+    if (r.ok) {
+      list = findRoles(r.data) || (Array.isArray(r.data) && !r.data.length ? [] : null); via = 'board API'; pages = 1;
+      // paged responses: follow page numbers while the server reports more (cap 20 pages)
+      const tp = Number(r.data?.totalPages ?? r.data?.total_pages ?? r.data?.pageCount ?? 0);
+      for (let p = 1; list && tp > 1 && p < tp; p++) {
+        if (p >= 20) { capped = true; break; }
+        const n = await http.json(`${api}?page=${p}`); if (!n.ok) { capped = true; break; }
+        const more = findRoles(n.data) || []; if (!more.length) break; list = list.concat(more); pages++;
+      }
+    }
+    if (!list) {
+      const t = await http.text(page); status = t.status;
+      if (!t.ok) return fail(t);
+      const m = String(t.data).match(/<script[^>]*id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
+      let data = null; try { data = m ? JSON.parse(m[1]) : null; } catch { data = null; }
+      list = data ? findRoles(data) : null; via = 'board page';
+      if (!list) return { result: 'parse_error', status, jobs: [], note: `Rippling board ${src.slug}: the board API answered HTTP ${r.status} without a role list, and the board page has ${m ? 'embedded data but no role list in it' : 'no embedded data'}; nothing guessed, not collected` };
+    }
+    const prev = opt.prevBySource?.get(src.id) || new Map();
+    const txt = v => v == null ? '' : typeof v === 'string' ? v : Array.isArray(v) ? v.map(txt).filter(Boolean).join(', ') : typeof v === 'object' ? (v.name || v.label || v.displayName || v.value || [v.city, v.state, v.country].filter(Boolean).join(', ')) : String(v);
+    let details = 0, reused = 0;
+    const seen = new Set(), jobs = [];
+    for (const p of list) {
+      const id = String(p.uuid || p.id); if (seen.has(id)) continue; seen.add(id);
+      const locs = [p.workLocations, p.locations, p.location, p.workLocation].flat().filter(Boolean).map(txt).map(s => s.trim()).filter(Boolean);
+      const wt = String(p.workplaceType || p.locationType || p.workplace_type || [p.workLocations, p.locations].flat().filter(Boolean).map(l => l?.workplaceType || '').join(' ')).toLowerCase();
+      const j = { source_id: src.id, ats: 'rippling', employer: emp.employer, ext_id: id, title: String(p.name ?? p.title).trim(), url: `${base}/${slug}/jobs/${id}`,
+        department: txt(p.department) || null, locations: [...new Set(locs)], remote_hint: /remote/.test(wt) || locs.some(l => /remote/i.test(l)),
+        workplace_hint: /remote/.test(wt) ? 'remote' : /hybrid/.test(wt) ? 'hybrid' : /site|office/.test(wt) ? 'onsite' : null,
+        posted_at: iso(p.createdOn || p.created_at || p.publishedAt || p.postedAt || null), posted_kind: (p.createdOn || p.created_at || p.publishedAt || p.postedAt) ? 'published' : 'unknown', desc_text: '' };
+      const pj = prev.get(j.ext_id);
+      if (pj && !detailStale(pj, opt) && pj.title === j.title) { j.reuse = pj; reused++; jobs.push(j); continue; }
+      if (relevantTitle(j.title) && details < (src.detail_cap || opt.detailCap || 40)) {
+        details++;
+        const d = await http.json(`${api}/${encodeURIComponent(id)}`);
+        if (d.ok && d.data && typeof d.data === 'object') {
+          const o = d.data, desc = o.description;
+          j.desc_text = htmlToText([typeof desc === 'object' && desc ? Object.values(desc).filter(v => typeof v === 'string').join('\n') : desc, txt(o.payRangeDetails || o.pay_range || o.compensation)].filter(Boolean).join('\n'));
+          if (!j.locations.length) j.locations = [o.workLocations, o.locations].flat().filter(Boolean).map(txt).filter(Boolean);
+          const pd = o.createdOn || o.created_at || o.publishedAt; if (!j.posted_at && pd) { j.posted_at = iso(pd); j.posted_kind = 'published'; }
+        }
+      }
+      jobs.push(j);
+    }
+    return { result: capped ? 'partial' : jobs.length ? 'ok' : 'empty', status, jobs,
+      note: `${jobs.length} postings from the Rippling ${via}${pages > 1 ? ` (${pages} pages)` : ''}; ${details} detail pages read, ${reused} reused from earlier runs${capped ? '; COVERAGE: stopped before the last page, roles kept, not closed' : ''}`,
+      fields: { posted_date: 'createdOn if present (else first observed)', salary: 'description text + pay range', location: 'yes', remote: 'workplace type / location text', req_id: 'no' } };
   },
 
   // Google Careers (experimental): the public results page embeds its job list in an AF_initDataCallback 'ds:1'
@@ -700,7 +806,9 @@ export const ADAPTERS = {
         const resumeHere = pend && pend.q === q && pend.slot % nRot === slot;
         const startedAt = resumeHere ? pend.started : nowIso;
         let state = 'capped', from = resumeHere ? Math.max(0, pend.offset - 20) : 0;
-        for (let offset = from; offset < maxPer; offset += 20) {
+        // query_caps: a broad search can be allowed further (up to Workday's 2,000 paging limit) without raising every search
+        const qCap = Math.min(2000, Number(src.query_caps?.[q]) || maxPer);
+        for (let offset = from; offset < qCap; offset += 20) {
           const { r, more, restart } = await page(q, offset);
           if (restart) { offset = -20; continue; }
           if (!r.ok) { lastFail = r; state = `failed at ${offset} (${r.status || r.detail || r.error})`;
@@ -709,7 +817,7 @@ export const ADAPTERS = {
           if (!more) { state = 'done'; break; }
         }
         if (state === 'done') U.done(q || '*', startedAt);
-        else U.incomplete(q || '*', state === 'capped' ? `stopped at the ${maxPer}-result limit` : state);
+        else U.incomplete(q || '*', state === 'capped' ? `stopped at the ${qCap}-result limit` : state);
         if (!anyOk && lastFail) break; // first search failed outright: config is wrong or site is refusing
       }
     }

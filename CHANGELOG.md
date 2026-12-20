@@ -2,6 +2,22 @@
 
 Versions follow major.minor.patch: a new major for a new part of the app, a minor for new features, a patch for fixes. The version shows on the About page and is stamped (as `build`) into every data file the collector writes.
 
+## 2.2.1 (2026-12-20)
+- Fix: an offline test ran on the real clock, so from December 20 its sample role (last seen November 20) aged out and the test failed. The workflow stops when a test fails, so no collection ran. The test now uses a fixed date; the whole suite was also run with the clock moved to January and June 2027.
+
+## 2.2.0 (2026-12-17)
+Fixes from the December 16 coverage audit.
+- Nothing is discarded any more: AWS roles that fit no job category (about 2,400) are kept as Other roles like every other source.
+- Coverage is reported apart from "the requests worked". A source that stopped at a search result limit, left pages unread or is read in slices is now `partial` with its gaps listed (Accenture, Splunk and others were wrongly counted as complete). The Sources page shows "Partial coverage" with the reason, and two new tiles count sources read only in part and employers shown only as a careers link.
+- Counts reconcile: `counts.open` = unique open roles + duplicate postings (51,353 = 48,789 + 2,564 on Dec 16); the stale count now counts open roles only (3,050, not 6,441).
+- New York coverage is tracked by work style (on-site, hybrid, remote) and US-remote eligibility in `status.json`.
+- New Rippling adapter: ThoughtSpot and Swimlane are collected instead of shown as links.
+- Greenhouse boards whose API and hosted page answer 404 (Darktrace, Postman, Runway, Hightouch, Veza) are read through Greenhouse's embed page and each role's own page.
+- CyberArk is collected from its SmartRecruiters board; Docusign from its iCIMS search page; Zoom starts from the paged search address; Securiti's link points to Veeam's Securiti jobs page.
+- Accenture's "partner" and "strategy" searches may read up to Workday's 2,000-result limit instead of 500.
+- Adding a state turns on both Remote and In person (the whole state). Untick either to narrow it.
+- "See what each filter removes" has a **Loosen all** row that shows and applies every filter loosened at once.
+
 ## 2.1.4 (2026-12-11)
 - "Show more" adds the next 200 roles under the last one without redrawing the list, so the page stays in place (it used to jump on phones). The bar now reads "Showing X of Y", and a "Show all" button appears when more than 200 are left.
 - The list never looks cut short without a reason: when the pay chips, the Target Array or "Not interested" hide matches, a note above the list says how many and gives a one-tap "show" to bring them back.

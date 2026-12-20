@@ -611,7 +611,6 @@
      "full_scan": true,
      "scan_pages_per_run": 40,
      "close_after_hours": 96,
-     "drop_uncategorized": true,
      "_drop_note": "AWS's US list is very large; roles that fit no job category are not stored for this source (all other sources store them as Other roles)."
     }
    ],
@@ -2627,8 +2626,23 @@
    "tier": "named",
    "careers_url": "https://jobs.paloaltonetworks.com/en/search-jobs/CyberArk",
    "careers_url_verified": false,
-   "notes": [],
+   "notes": [
+    "2026-12-17: CyberArk still posts on its own SmartRecruiters board; now collected (Palo Alto Networks link kept)."
+   ],
    "sources": [
+    {
+     "id": "sr:cyberark1",
+     "ats": "smartrecruiters",
+     "slug": "Cyberark1",
+     "country": "us",
+     "queries": [],
+     "board_url": "https://jobs.smartrecruiters.com/Cyberark1",
+     "verification": {
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-17 found postings on this SmartRecruiters board, e.g. https://jobs.smartrecruiters.com/Cyberark1/744000112763897; CyberArk names SmartRecruiters as its recruitment platform in its candidate privacy notice. The next collector run confirms the feed.",
+      "date": "2026-12-17"
+     }
+    },
     {
      "id": "link:cyberark",
      "ats": "link_only",
@@ -3110,17 +3124,21 @@
    "careers_url": "https://hubcareers-docusign.icims.com/jobs/search",
    "careers_url_verified": true,
    "notes": [
-    "2026-12-09: old board stopped working; now a careers link only."
+    "2026-12-09: old board stopped working; now a careers link only.",
+    "2026-12-17: iCIMS search page now read directly instead of a careers link."
    ],
    "sources": [
     {
-     "id": "link:docusign",
-     "ats": "link_only",
-     "careers_url": "https://hubcareers-docusign.icims.com/jobs/search",
+     "id": "html:docusign",
+     "ats": "company_html",
+     "list_url": "https://hubcareers-docusign.icims.com/jobs/search",
+     "link_pattern": "^/jobs/\\d+/[^/]+/job$",
+     "max_pages": 40,
+     "detail_cap": 60,
      "verification": {
-      "status": "link_only",
-      "method": "Docusign lists roles on iCIMS, which Cache Flow cannot read yet. Careers page found by web search on 2026-12-09: https://hubcareers-docusign.icims.com/jobs/search. Shown as a link; no roles are collected.",
-      "date": "2026-12-09"
+      "status": "unverified_config",
+      "method": "Docusign's iCIMS site: the search page https://hubcareers-docusign.icims.com/jobs/search and job pages like https://hubcareers-docusign.icims.com/jobs/29311/sr.-product-manager%2c-signing-apis/job seen in web search 2026-12-17. Read as an ordinary careers page (robots.txt honored); the first run confirms.",
+      "date": "2026-12-17"
      }
     }
    ],
@@ -8747,8 +8765,8 @@
    "sector": "Cybersecurity",
    "vertical": "Data security & privacy",
    "tier": "core",
-   "careers_url": null,
-   "careers_url_verified": false,
+   "careers_url": "https://careers.veeam.com/SecuritiAIjobs",
+   "careers_url_verified": true,
    "notes": [],
    "sources": [
     {
@@ -9782,17 +9800,19 @@
    "careers_url": "https://ats.rippling.com/swimlane/jobs",
    "careers_url_verified": true,
    "notes": [
-    "2026-12-09: old board stopped working; now a careers link only."
+    "2026-12-09: old board stopped working; now a careers link only.",
+    "2026-12-17: careers link replaced by its Rippling board, now collected."
    ],
    "sources": [
     {
-     "id": "link:swimlane",
-     "ats": "link_only",
-     "careers_url": "https://ats.rippling.com/swimlane/jobs",
+     "id": "rippling:swimlane",
+     "ats": "rippling",
+     "slug": "swimlane",
+     "board_url": "https://ats.rippling.com/swimlane/jobs",
      "verification": {
-      "status": "link_only",
-      "method": "Swimlane lists roles on Rippling, which Cache Flow cannot read yet. Careers page found by web search on 2026-12-09: https://ats.rippling.com/swimlane/jobs (board root of https://ats.rippling.com/swimlane/jobs/58c9a78b-1e73-47dd-b463-d09a452b6776). Shown as a link; no roles are collected.",
-      "date": "2026-12-09"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-17 found a posting on this Rippling board: https://ats.rippling.com/swimlane/jobs/58c9a78b-1e73-47dd-b463-d09a452b6776. The next collector run confirms the feed.",
+      "date": "2026-12-17"
      }
     }
    ],
@@ -10047,17 +10067,19 @@
    "careers_url": "https://www.thoughtspot.com/careers",
    "careers_url_verified": true,
    "notes": [
-    "2026-12-09: old board stopped working; now a careers link only."
+    "2026-12-09: old board stopped working; now a careers link only.",
+    "2026-12-17: careers link replaced by its Rippling board, now collected."
    ],
    "sources": [
     {
-     "id": "link:thoughtspot",
-     "ats": "link_only",
-     "careers_url": "https://www.thoughtspot.com/careers",
+     "id": "rippling:thoughtspot",
+     "ats": "rippling",
+     "slug": "thoughtspot",
+     "board_url": "https://ats.rippling.com/thoughtspot/jobs",
      "verification": {
-      "status": "link_only",
-      "method": "ThoughtSpot lists roles on its own careers site, not a hiring system Cache Flow reads. Careers page found by web search on 2026-12-09: https://www.thoughtspot.com/careers. Shown as a link; no roles are collected.",
-      "date": "2026-12-09"
+      "status": "verified_from_posting_url",
+      "method": "Web search on 2026-12-17 found a posting on this Rippling board: https://ats.rippling.com/thoughtspot/jobs/cbc46be6-77c9-4aef-bfbc-24aaa697d799. The next collector run confirms the feed.",
+      "date": "2026-12-17"
      }
     }
    ],
@@ -11613,7 +11635,11 @@
       "date": "2026-11-21"
      },
      "max_results": 500,
-     "_coverage_note": "Accenture's US list is far larger than Workday's 2,000-result paging limit, so it stays on keyword searches, now read up to 500 results each."
+     "_coverage_note": "Accenture's US list is far larger than Workday's 2,000-result paging limit, so it stays on keyword searches, now read up to 500 results each. 2026-12-17: \"partner\" and \"strategy\" hit 500 results, so those two searches may now read up to Workday's 2,000 limit.",
+     "query_caps": {
+      "partner": 2000,
+      "strategy": 2000
+     }
     }
    ],
    "id": "accenture",
@@ -12045,13 +12071,13 @@
     {
      "id": "html:zoom",
      "ats": "company_html",
-     "list_url": "https://careers.zoom.us/jobs/search",
+     "list_url": "https://careers.zoom.us/jobs/search?page=1",
      "link_pattern": "^/jobs/(?!search)[a-z0-9-]+/?$",
      "max_pages": 40,
      "detail_cap": 80,
      "verification": {
       "status": "unverified_config",
-      "method": "Zoom's job site careers.zoom.us: paged search results (/jobs/search?page=N) and job pages (/jobs/<title>-<place>) seen in web search 2026-11-21. The first run confirms.",
+      "method": "Zoom's job site careers.zoom.us: paged search results (/jobs/search?page=N) and job pages (/jobs/<title>-<place>) seen in web search 2026-11-21. The first run confirms. 2026-12-17: /jobs/search answered 404 to the collector; the paged address /jobs/search?page=1 is the one seen in web search, so the run starts there.",
       "date": "2026-11-21"
      }
     }

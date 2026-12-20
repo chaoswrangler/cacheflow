@@ -15,7 +15,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Http } from './lib/http.mjs';
 import { ADAPTERS, AGGREGATORS, atsLinks } from './lib/adapters-server.mjs';
-import { enrichJob, weekWindow, relativePosted, norm, classifyFunctions, roleBlurb, BUILD_ID, foreignTitle } from '../assets/shared/core.mjs';
+import { enrichJob, weekWindow, relativePosted, norm, classifyFunctions, roleBlurb, BUILD_ID, foreignTitle, homeFit } from '../assets/shared/core.mjs';
 import { archiveRun } from './archive.mjs';
 import { writeTrends } from './trends.mjs';
 import { seedProbe, isBrokenSource } from './lib/seeds.mjs';
@@ -163,18 +163,21 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
       }
       return e2;
     });
-    // Full-list sweeps (AWS, Google, Microsoft, Oracle) return every posting. Roles whose title fits no job category can
-    // never appear in results (the page re-checks titles), so they aren't stored; the next sweep picks them up if categories grow.
-    // Uncategorized roles are stored as "Other roles" (off in the app by default). A source can opt out with
-    // drop_uncategorized when its volume makes that impractical (AWS).
-    const outOfScope = j => out.rotated && s.drop_uncategorized && !j.eng_review && classifyFunctions(j.title).functions.every(f => f === 'other');
-    const skippedScope = enriched.filter(outOfScope).length;
-    const stored = enriched.filter(j => (cfg.store_non_us || j.us !== false) && !outOfScope(j));
-    if (skippedScope) out.note = `${out.note || ''}${out.note ? '; ' : ''}${skippedScope} roles outside every job category not stored (drop_uncategorized)`;
+    // Every US role is stored, including roles whose title fits no job category: they are kept as "Other roles"
+    // (off in the app by default, one click to show). Nothing is discarded for volume.
+    const stored = enriched.filter(j => cfg.store_non_us || j.us !== false);
     const otherN = out.rotated ? stored.filter(j => !j.eng_review && classifyFunctions(j.title).functions.every(f => f === 'other')).length : 0;
     if (otherN) out.note = `${out.note || ''}${out.note ? '; ' : ''}${otherN} roles fit no job category and are stored as "Other roles"`;
     const ok = out.result === 'ok' || out.result === 'empty' || out.result === 'partial';
     const complete = out.result === 'ok' || out.result === 'empty';
+    // Coverage is separate from "the requests worked": a run can finish cleanly and still not have read every role
+    // (a search stopped at a result limit, a page left unread, a list read in slices across runs).
+    const gaps = [];
+    const incU = out.units ? Object.keys(out.units.incomplete || {}) : [];
+    if (incU.length) gaps.push({ kind: 'searches_unfinished', count: incU.length, of: incU.length + Object.keys(out.units.done || {}).length, detail: incU.slice(0, 12).map(u => `${u}: ${out.units.incomplete[u]}`).join('; ') });
+    if (/result limit|hit the \d+-result|COVERAGE:|not read to the end|listing incomplete|stopped before the last page/i.test(out.note || '') && !incU.length) gaps.push({ kind: 'list_capped', detail: ((out.note || '').match(/(COVERAGE:[^;]*|[^;]*result limit[^;]*|[^;]*not read to the end[^;]*|listing incomplete[^;]*|stopped before the last page[^;]*)/i) || [''])[0].trim().slice(0, 240) });
+    if (out.rotated && out.checkpoint && !out.checkpoint.last_full_cycle_end) gaps.push({ kind: 'full_pass_pending', detail: 'the full list is read in slices across runs and no full pass has finished yet' });
+    if (out.result === 'partial') gaps.push({ kind: 'partial_run', detail: (out.note || '').slice(0, 240) });
     // A board that suddenly returns far fewer roles (a truncated or changed response) would close most of them at
     // once. Hold those closures for one run: if the next complete scan agrees, they close then.
     const prevTotal = pv?.jobs_total || 0, nowTotal = (out.jobs || []).length;
@@ -198,7 +201,7 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
       checkpoint: out.checkpoint ?? prev?.checkpoint ?? null,
       // complete = the run read everything it set out to read. A partial run still returned data (last_data_at)
       // but is not a successful sync and never closes roles by their absence.
-      inventory: complete ? 'complete' : out.result === 'partial' ? 'partial' : 'failed',
+      inventory: complete && !gaps.length ? 'complete' : ok ? 'partial' : 'failed', coverage_gaps: gaps.length ? gaps : null,
       can_close: complete && (!out.rotated || closeBefore.get(s.id) != null || !!out.units),
       last_success_at: complete ? base.checked_at : (prev?.last_success_at || null),
       last_data_at: ok ? base.checked_at : (prev?.last_data_at || prev?.last_success_at || null),
@@ -319,12 +322,27 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
 
   const summary = allStatus.reduce((acc, s) => { acc[s.result] = (acc[s.result] || 0) + 1; return acc; }, {});
   const finishedAt = new Date().toISOString();
-  const jobsOut = { schema: 1, build: BUILD_ID, generated_at: finishedAt, window: win, counts: { open: merged.filter(j => j.status === 'open').length, closed_recent: merged.filter(j => j.status === 'closed').length, stale: merged.filter(j => j.stale).length }, jobs: merged };
+  // counts reconcile: open = unique_open + duplicates (the app counts unique open roles); stale counts open roles only
+  const openJ = merged.filter(j => j.status === 'open');
+  const jobsOut = { schema: 1, build: BUILD_ID, generated_at: finishedAt, window: win, counts: { open: openJ.length, unique_open: openJ.filter(j => !j.dup_of).length, duplicates: openJ.filter(j => j.dup_of).length,
+    closed_recent: merged.filter(j => j.status === 'closed').length, stale: openJ.filter(j => j.stale).length, other_roles: openJ.filter(j => !j.dup_of && (j.functions || []).every(f => f === 'other')).length }, jobs: merged };
   const statusOut = { schema: 1, build: BUILD_ID, generated_at: finishedAt, run: { seq: runSeq, started_at: startedAt, finished_at: finishedAt, sources_run: tasks.length, http: http.stats,
     // selection_limited: this run was asked to collect only some sources (command-line flags).
     // incomplete_sources: sources that ran but did not finish (partial, refused, failed, deferred).
     selection_limited: !!(only || atsOnly || argv.tier || argv.limit),
-    incomplete_sources: allStatus.filter(x => x.inventory && x.inventory !== 'complete' || x.result === 'deferred').length }, summary, sources: allStatus };
+    incomplete_sources: allStatus.filter(x => x.inventory && x.inventory !== 'complete' || x.result === 'deferred').length,
+    // sources whose requests worked but that did not read every role (capped or unfinished searches, partial lists)
+    coverage_gap_sources: allStatus.filter(x => x.coverage_gaps?.length).length,
+    // per watched state (config coverage_states, default NY): open unique roles located there, by work style, and
+    // US-remote roles that name the state as eligible (or don't say). Tracked separately so a drop in one shows up.
+    coverage_by_state: Object.fromEntries((cfg.coverage_states || ['NY']).map(st => {
+      const open = merged.filter(j => j.status === 'open' && !j.dup_of && j.us !== false), c = { located: { onsite: 0, hybrid: 0, remote: 0, unknown: 0 }, us_remote: { eligible: 0, unknown: 0, excluded: 0 } };
+      for (const j of open) { const h = homeFit(j, { state: st, states: [st] });
+        if (h.in_metro) c.located[['onsite', 'hybrid', 'remote'].includes(j.workplace) ? j.workplace : 'unknown']++;
+        else if (j.remote_us) c.us_remote[h.eligibility === 'yes' || h.eligibility === 'likely' ? 'eligible' : h.eligibility === 'no' || h.eligibility === 'tied' ? 'excluded' : 'unknown']++; }
+      return [st, c]; })),
+    // sources that list a careers link only: nothing is collected from them
+    link_only_sources: registry.employers.flatMap(e => e.sources).filter(x => x.ats === 'link_only').length }, summary, sources: allStatus };
   await mkdir(dataDir, { recursive: true });
   // market archive: one row per posting when first seen, one when it closes (data/archive/, append-only)
   try { const a = await archiveRun({ dataDir, jobs: merged, nowIso, registry, sources: allStatus, prevById: new Map(prevJobs.jobs.map(j => [j.uid, j])) }); log(`archive: ${a.added} new, ${a.closed} closed, ${a.changes} changes${a.backfilled ? `, backfilled ${a.backfilled}` : ''}${a.rolled ? `, compressed ${a.rolled}` : ''}; weekly rollup ${a.weeks} week(s)`); }
@@ -346,7 +364,7 @@ export async function run({ fetchImpl, env = process.env, now = new Date(), data
 
 // ----- discovery probe: suggests boards, a human approves them into sources.json
 async function probe(registry, http, dataDir) {
-  const targets = registry.employers.filter(e => e.sources.every(s => !['greenhouse', 'lever', 'ashby', 'smartrecruiters', 'workable', 'workday', 'amazon', 'eightfold', 'oracle_hcm', 'cisco_rss', 'phenom', 'comeet', 'radancy', 'google_careers', 'company_html', 'bamboohr', 'avature'].includes(s.ats) || /unresolved|unverified/.test(s.verification?.status || '')));
+  const targets = registry.employers.filter(e => e.sources.every(s => !['greenhouse', 'lever', 'ashby', 'smartrecruiters', 'workable', 'workday', 'amazon', 'eightfold', 'oracle_hcm', 'cisco_rss', 'phenom', 'comeet', 'radancy', 'google_careers', 'company_html', 'bamboohr', 'avature', 'rippling'].includes(s.ats) || /unresolved|unverified/.test(s.verification?.status || '')));
   const results = [];
   for (const e of targets) {
     // Strongest evidence: ATS links on the employer's own careers page.

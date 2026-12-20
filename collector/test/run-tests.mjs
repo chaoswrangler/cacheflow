@@ -529,8 +529,9 @@ try {
   const go = async h => { const r = await run({ fetchImpl: f, env: {}, now: new Date(NOW.getTime() + h * 36e5), dataDir: dir, argv: {}, cfgOverride: { ...FAST, workday_max_per_query: 60 } });
     return { r, S: Object.fromEntries(r.statusOut.sources.map(x => [x.id, x])), J: Object.fromEntries(r.jobsOut.jobs.map(j => [j.uid, j])) }; };
   const A = await go(0);
-  t('cc: complete runs are "complete" with last_success_at; run reports no incomplete sources', () => { assert.equal(A.S['html:co'].inventory, 'complete'); assert.ok(A.S['gh:slow'].last_success_at); assert.equal(A.r.statusOut.run.incomplete_sources, 0); assert.equal(A.r.statusOut.run.selection_limited, false); });
-  t('cc: workday search capped at max_results is reported and not complete', () => { assert.match(A.S['wd:co'].message, /COVERAGE: partner hit the 60-result limit/); });
+  t('cc: complete runs are "complete" with last_success_at; only the capped search counts as incomplete', () => { assert.equal(A.S['html:co'].inventory, 'complete'); assert.ok(A.S['gh:slow'].last_success_at); assert.equal(A.r.statusOut.run.incomplete_sources, 1); assert.equal(A.r.statusOut.run.coverage_gap_sources, 1); assert.equal(A.r.statusOut.run.selection_limited, false); });
+  t('cc: workday search capped at max_results is reported and not complete', () => { assert.match(A.S['wd:co'].message, /COVERAGE: partner hit the 60-result limit/); assert.equal(A.S['wd:co'].inventory, 'partial'); assert.ok(A.S['wd:co'].coverage_gaps.length); assert.ok(A.S['wd:co'].last_success_at, 'requests worked: still a successful sync for closing roles it fully read'); });
+  t('cc: job counts reconcile (open = unique + duplicates; stale counts open roles only)', () => { const c = A.r.jobsOut.counts; assert.equal(c.open, c.unique_open + c.duplicates); assert.ok(c.stale <= c.open); });
   t('cc: same board, same title + city, different requisition ids = separate openings', () => { assert.ok(!A.J['gh:dup:1'].dup_count && !A.J['gh:dup:2'].dup_count); });
   // B: html page 2 fails; Workday "product manager" refused at offset 20; greenhouse asks for a 2-hour wait
   page2 = false; wdRefuseAt = { q: 'product manager', off: 20 }; slow = 'wait';
@@ -678,6 +679,33 @@ try {
     return { ok: true, status: 200, data: '<h1>Product Manager</h1><main>New York, NY</main>' }; } };
   const out = await SA4.avature({ id: 'avature:ex', ats: 'avature', seed_url: 'https://apply.ex.example/en_US/careers/JobDetail/Old/1', queries: ['product manager'] }, { employer: 'Ex', careers_url: 'https://apply.ex.example/en_US/careers' }, http, { now: NOW, prevBySource: new Map(), detailCap: 5 });
   t('avature: dead seed → careers page; search link used without its category filter', () => { assert.equal(out.result, 'ok', out.note); assert.match(out.note, /started from the careers page/); assert.ok(asked.some(u => u.startsWith('https://apply.ex.example/en_US/careers/SearchJobs') && !u.includes('3_5_3'))); assert.equal(out.jobs.length, 1); });
+}
+
+{ // Rippling: role list from the board API, else the board page's embedded data; never guessed
+  const { ADAPTERS: SR } = await import('../lib/adapters-server.mjs');
+  const roles = [{ uuid: 'a1', name: 'Senior Enterprise Account Executive', workLocations: [{ name: 'New York, NY' }], department: { name: 'Sales' } }, { uuid: 'b2', name: 'Commercial Account Executive', workLocations: ['Remote - NY'], workplaceType: 'REMOTE' }];
+  const asked = [];
+  const viaApi = { json: async u => { asked.push(u); if (u === 'https://ats.rippling.com/api/v2/board/acme/jobs') return { ok: true, status: 200, data: { items: roles, totalPages: 1 } }; if (u.startsWith('https://ats.rippling.com/api/v2/board/acme/jobs/')) return { ok: true, status: 200, data: { uuid: 'a1', name: 'x', description: { role: '<p>Base pay $180,000 - $220,000</p>' }, createdOn: '2026-12-10T00:00:00Z' } }; return { ok: false, status: 404 }; }, text: async () => ({ ok: false, status: 404 }) };
+  const A = await SR.rippling({ id: 'rippling:acme', ats: 'rippling', slug: 'acme' }, { employer: 'Acme' }, viaApi, { now: NOW });
+  t('rippling: board API list read; role URL is the public board page; remote read from workplace type', () => { assert.equal(A.result, 'ok', A.note); assert.equal(A.jobs.length, 2); assert.equal(A.jobs[0].url, 'https://ats.rippling.com/acme/jobs/a1'); assert.deepEqual(A.jobs[0].locations, ['New York, NY']); assert.equal(A.jobs[1].workplace_hint, 'remote'); assert.match(A.jobs[0].desc_text, /180,000/); assert.equal(A.jobs[0].posted_at, '2026-12-10T00:00:00.000Z'); });
+  const viaPage = { json: async () => ({ ok: false, status: 404 }), text: async u => u === 'https://ats.rippling.com/acme/jobs' ? { ok: true, status: 200, data: `<script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps: { jobs: { items: roles } } } })}</script>` } : { ok: false, status: 404 } };
+  const B = await SR.rippling({ id: 'rippling:acme', ats: 'rippling', slug: 'acme' }, { employer: 'Acme' }, viaPage, { now: NOW });
+  t('rippling: falls back to the board page embedded data', () => { assert.equal(B.result, 'ok', B.note); assert.equal(B.jobs.length, 2); assert.match(B.note, /board page/); });
+  const none = { json: async () => ({ ok: true, status: 200, data: { message: 'hi' } }), text: async () => ({ ok: true, status: 200, data: '<html>no data</html>' }) };
+  const C = await SR.rippling({ id: 'rippling:acme', ats: 'rippling', slug: 'acme' }, { employer: 'Acme' }, none, { now: NOW });
+  t('rippling: nothing recognisable → parse_error, no roles invented', () => { assert.equal(C.result, 'parse_error'); assert.equal(C.jobs.length, 0); assert.match(C.note, /nothing guessed/); });
+}
+
+{ // Greenhouse board whose API and hosted page say 404: Greenhouse's embed page, then each role page
+  const { ADAPTERS: SG } = await import('../lib/adapters-server.mjs');
+  const http = { json: async () => ({ ok: false, status: 404 }), text: async u => {
+    if (u.endsWith('/robots.txt')) return { ok: true, status: 200, data: '' };
+    if (u === 'https://boards.greenhouse.io/embed/job_board?for=veza') return { ok: true, status: 200, data: '<div class="opening"><a data-mapped="true" href="https://boards.greenhouse.io/embed/job_app?for=veza&amp;token=5575248004">Field Evangelist</a></div><div class="opening"><a href="https://job-boards.greenhouse.io/veza/jobs/5698099004">Sr. Security Engineer</a></div>' };
+    if (u === 'https://job-boards.greenhouse.io/veza/jobs/5575248004') return { ok: true, status: 200, data: '<script type="application/ld+json">{"@type":"JobPosting","title":"Senior Director, Field Evangelist","description":"<p>x</p>","datePosted":"2026-12-01","jobLocation":{"address":{"addressLocality":"New York","addressRegion":"NY"}}}</script>' };
+    if (u === 'https://job-boards.greenhouse.io/veza/jobs/5698099004') return { ok: true, status: 200, data: '<h1>Sr. Security Engineer</h1>' };
+    return { ok: false, status: 404 }; } };
+  const out = await SG.greenhouse({ id: 'gh:veza', ats: 'greenhouse', slug: 'veza', board_url: 'https://job-boards.greenhouse.io/veza' }, { employer: 'Veza' }, http, { now: NOW });
+  t('greenhouse: API + hosted page 404 → embed page roles, details from each role page', () => { assert.equal(out.result, 'ok', out.note); assert.equal(out.jobs.length, 2); const a = out.jobs.find(j => j.ext_id === '5575248004'); assert.equal(a.title, 'Senior Director, Field Evangelist'); assert.deepEqual(a.locations, ['New York, NY']); assert.equal(a.url, 'https://job-boards.greenhouse.io/veza/jobs/5575248004'); assert.match(out.note, /embed page/); });
 }
 
 { // Phenom full listing: pages from a saved offset; pass tracking; exclude words are whole words
@@ -1142,7 +1170,8 @@ t('functions: analyst-firm research roles land in market intelligence; finance a
   await writeFile(join(dir, 'sources.json'), JSON.stringify({ employers: [{ employer: 'Co', id: 'co', tier: 'core', sources: [{ id: 'wd:co', ats: 'workday', host: 'co.wd5.myworkdayjobs.com', tenant: 'co', site: 'Ext', queries: [''] }] }] }));
   await writeFile(join(dir, 'jobs.json'), JSON.stringify({ jobs: [{ uid: 'wd:co:1', source_id: 'wd:co', title: 'PMM', status: 'open', first_observed: '2026-11-01T00:00:00Z', last_seen: '2026-11-20T00:00:00Z', locations: ['NY'] }] }));
   let n = 0;
-  const r = await run({ fetchImpl: async () => (n++, new Response('x', { status: 429, headers: { 'cf-mitigated': 'challenge' } })), env: {}, now: new Date(), dataDir: dir, argv: {}, cfgOverride: FAST }).catch(e => ({ err: e }));
+  const r = await run({ fetchImpl: async () => (n++, new Response('x', { status: 429, headers: { 'cf-mitigated': 'challenge' } })), env: {}, now: new Date('2026-11-25T12:00:00Z'), dataDir: dir, argv: {}, cfgOverride: FAST }).catch(e => ({ err: e }));
+  // fixed clock: with the real date the fixture's role (last seen Nov 20) ages out after 30 days and the test fails
   t('collector: a bot-checked source is labelled blocked_challenge, makes one request, keeps its previous roles', () => {
     if (r.err) throw r.err;
     const st = r.statusOut.sources.find(x => x.id === 'wd:co');
