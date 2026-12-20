@@ -1,5 +1,5 @@
 # Cache Flow: Instructional design & learning content (Learning & enablement)
-# 1 open roles first found 24 hours before 2026-12-19 23:27 (UTC). Updated after each collection, about 4 times a day.
+# 0 open roles first found 24 hours before 2026-12-20 19:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Curriculum Developer | Tailscale | Remote (United States); Canada +1 more | remote | base $176,000–$198,000 | category: Instructional design & learning content | level: Mid | first published 2026-12-19 | found 2026-12-19 | req 592 | skills: Scripting (Python / PowerShell), Pipeline & revenue, Demos & workshops, Sales enablement, Customer success & adoption, Training & certification programs, Experimentation & metrics, AI / ML (general) | https://job-boards.greenhouse.io/tailscale/jobs/4766096005
+

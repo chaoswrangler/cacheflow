@@ -1,5 +1,5 @@
 # Cache Flow: Competitive & market intelligence (Marketing & GTM)
-# 0 open roles first found 24 hours before 2026-12-19 23:27 (UTC). Updated after each collection, about 4 times a day.
+# 1 open roles first found 24 hours before 2026-12-20 19:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-
+Associate Director / Director, Strategy, Competitive Intelligence and Business Operations, Molecular Therapeutics | Natera | US Remote; US | remote | pay $193,600–$242,000 | category: Strategy, business operations & chief of staff, Competitive & market intelligence | level: Director/head | first published 2026-12-20 | found 2026-12-20 | req JR116559 | skills: Dark web & cybercrime, Pipeline & revenue, Forecasting & deal desk, Business development & strategic partner, Competitive intelligence, Market research & segmentation, Sales enablement, Program management | https://job-boards.greenhouse.io/natera/jobs/6297477004

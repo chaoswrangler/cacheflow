@@ -1,7 +1,5 @@
 # Cache Flow: Design & UX research (AI, engineering & data)
-# 3 open roles first found 24 hours before 2026-12-19 23:27 (UTC). Updated after each collection, about 4 times a day.
+# 0 open roles first found 24 hours before 2026-12-20 19:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Product Designer, Wireless Networking | Cisco | San Francisco, California, United States of A; San Jose, California, United States of Americ | onsite | pay not stated | category: Design & UX research | level: Mid | posted 2026-12-18 | found 2026-12-19 | req 2032414 | skills: Cross-functional leadership | https://careers.cisco.com/global/en/job/2032414
-Visual Designer for Client-facing Design System – Private Bank Digital, Senior Associate | JPMorgan Chase | New York, NY, United States; Jersey City, NJ, United States +1 more | onsite | pay not stated | category: Design & UX research | level: Senior | posted 2026-12-18 | found 2026-12-19 | req 210808860 | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808860
-Senior Data Hall Designer | Oracle | Abilene, TX, United States; United States | onsite | pay not stated | category: Design & UX research | level: Senior | posted 2026-12-17 | found 2026-12-19 | req 354706 | skills: Customer success & adoption | https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354706
+

@@ -1,5 +1,5 @@
 # Cache Flow: Demand generation & growth (Marketing & GTM)
-# 2 open roles first found 24 hours before 2026-12-19 23:27 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-20 19:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Principal Product Manager - Voice AI Growth | Microsoft | Redmond, WA, US; Mountain View, CA, US +2 more | onsite | pay not stated | category: Product management, Demand generation & growth, AI strategy & solutions | level: Lead/principal | posted 2026-12-04 | found 2026-12-19 | req 200068688 | skills: Product management, AI / ML (general) | https://apply.careers.microsoft.com/careers/job/1970393557079353
