@@ -1,5 +1,5 @@
 # Cache Flow: Instructional design & learning content (Learning & enablement)
-# 1 open roles first found 24 hours before 2026-12-20 22:07 (UTC). Updated after each collection, about 4 times a day.
+# 1 open roles first found 24 hours before 2026-12-20 23:33 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Revenue Enablement Trainer - AEs | Podium | Lehi, Utah; Lehi, Utah, United States | onsite | pay not stated | category: Instructional design & learning content | level: Mid | first published 2026-11-05 | found 2026-12-20 | req 1422 | skills: SaaS / B2B, Pipeline & revenue, Sales leadership, Demos & workshops, Sales enablement, AI / ML (general), Agents & agentic workflows, AI platforms (OpenAI, Bedrock, Vertex) | https://job-boards.greenhouse.io/podium81/jobs/8354358
