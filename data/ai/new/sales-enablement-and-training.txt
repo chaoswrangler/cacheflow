@@ -1,5 +1,6 @@
 # Cache Flow: Sales enablement & training (Learning & enablement)
-# 0 open roles first found 24 hours before 2026-12-20 19:34 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-20 22:07 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-
+GTM Enablement Manager (Technical) | Apollo | United States (remote) | remote | base $175,000–$210,000 | category: Sales enablement & training, GTM strategy & revenue operations | level: Mid | posted 2026-09-10 | found 2026-12-20 | skills: OT / IoT security, Privacy, APIs & platforms, Sales methodology (MEDDICC, Challenger), RevOps & CRM, Go-to-market strategy, Product marketing, Positioning & messaging | https://jobs.ashbyhq.com/apollo-graphql/d897fed2-51b2-4d54-8e18-8d0afd5d30b5
+Sr. Enablement Manager - Customer Success | Podium | Lehi, Utah; Lehi, Utah, United States | onsite | pay not stated | category: Customer success, Sales enablement & training | level: Senior | first published 2026-12-08 | found 2026-12-20 | req 1437 | skills: Pipeline & revenue, Sales enablement, Customer success & adoption, Training & certification programs, AI / ML (general), Agents & agentic workflows, AI platforms (OpenAI, Bedrock, Vertex), Operating model & BizOps | https://job-boards.greenhouse.io/podium81/jobs/8443300
