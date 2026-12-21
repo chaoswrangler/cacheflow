@@ -1739,7 +1739,7 @@
    ]
   },
   "draftwise": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:draftwise=404",
@@ -1748,7 +1748,7 @@
    ]
   },
   "afriex": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:afriex=404",
@@ -1760,7 +1760,7 @@
    ]
   },
   "venavitals": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:venavitals=404",
@@ -1772,14 +1772,14 @@
    ]
   },
   "glimpse": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:glimpse",
    "tried": [
-    "ashby:glimpse=6 jobs"
+    "ashby:glimpse=3 jobs"
    ]
   },
   "zuddl": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:zuddl=404",
@@ -1788,26 +1788,23 @@
    ]
   },
   "finch": {
-   "at": "2026-11-21T17:11:32.830Z",
-   "result": "not_found",
+   "at": "2026-12-21T17:28:10.980Z",
+   "result": "lever:finch",
    "tried": [
-    "ashby:finch=3 jobs (rejected: postings don't name the company or its domain)",
+    "ashby:finch=4 jobs (rejected: postings don't name the company or its domain)",
     "greenhouse:finch=404",
-    "lever:finch=6 jobs (rejected: postings don't name the company or its domain)",
-    "ashby:tryfinch=404",
-    "greenhouse:tryfinch=404",
-    "lever:tryfinch=404"
+    "lever:finch=6 jobs"
    ]
   },
   "heron": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:herondata",
    "tried": [
     "ashby:herondata=2 jobs"
    ]
   },
   "siphoxhealth": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:siphoxhealth=404",
@@ -1819,7 +1816,7 @@
    ]
   },
   "atomicindustries": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:atomicindustries=0 jobs",
@@ -1828,27 +1825,27 @@
     "ashby:atomic-industries=404",
     "greenhouse:atomic-industries=404",
     "lever:atomic-industries=404",
-    "ashby:atomic=5 jobs (rejected: postings don't name the company or its domain)",
+    "ashby:atomic=6 jobs (rejected: postings don't name the company or its domain)",
     "greenhouse:atomic=404"
    ]
   },
   "authzed": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:authzed",
    "tried": [
     "ashby:authzed=5 jobs"
    ]
   },
   "albedo": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "greenhouse:albedo",
    "tried": [
     "ashby:albedo=404",
-    "greenhouse:albedo=10 jobs"
+    "greenhouse:albedo=13 jobs"
    ]
   },
   "medmehealth": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:medmehealth=404",
@@ -1860,7 +1857,7 @@
    ]
   },
   "hapi": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:hapi=404",
@@ -1869,10 +1866,10 @@
    ]
   },
   "signoz": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:SigNoz",
    "tried": [
-    "ashby:SigNoz=13 jobs"
+    "ashby:SigNoz=17 jobs"
    ]
   },
   "nourish": {
@@ -1883,14 +1880,14 @@
    ]
   },
   "spruceid": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:spruceid",
    "tried": [
     "ashby:spruceid=8 jobs"
    ]
   },
   "pesto": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:pesto=0 jobs",
@@ -1902,7 +1899,7 @@
    ]
   },
   "fractional": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:fractional=404",
@@ -1911,7 +1908,7 @@
    ]
   },
   "prequel": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:prequel=404",
@@ -1920,14 +1917,14 @@
    ]
   },
   "axlehealth": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:axle-health",
    "tried": [
     "ashby:axle-health=6 jobs"
    ]
   },
   "cyble": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:cyble=404",
@@ -1936,14 +1933,14 @@
    ]
   },
   "gridware": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "lever:gridware",
    "tried": [
-    "lever:gridware=19 jobs"
+    "lever:gridware=20 jobs"
    ]
   },
   "firstbaseio": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:firstbaseio=404",
@@ -1955,7 +1952,7 @@
    ]
   },
   "perdiem": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:perdiem=404",
@@ -1969,14 +1966,14 @@
    ]
   },
   "camber": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:camber",
    "tried": [
-    "ashby:camber=14 jobs"
+    "ashby:camber=7 jobs"
    ]
   },
   "alinea": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:alinea=404",
@@ -1988,14 +1985,14 @@
    ]
   },
   "vapi": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:vapi",
    "tried": [
-    "ashby:vapi=5 jobs"
+    "ashby:vapi=4 jobs"
    ]
   },
   "quadranthealth": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:quadranthealth=404",
@@ -2009,7 +2006,7 @@
    ]
   },
   "topkey": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:topkey=404",
@@ -2018,14 +2015,14 @@
    ]
   },
   "popl": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:popl",
    "tried": [
     "ashby:popl=6 jobs"
    ]
   },
   "measured": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:measured=404",
@@ -2037,21 +2034,21 @@
    ]
   },
   "liveflow": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:liveflow",
    "tried": [
-    "ashby:liveflow=3 jobs"
+    "ashby:liveflow=1 jobs"
    ]
   },
   "greatquestion": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:greatquestion",
    "tried": [
-    "ashby:greatquestion=5 jobs"
+    "ashby:greatquestion=7 jobs"
    ]
   },
   "datrics": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:datrics=404",
@@ -2060,7 +2057,7 @@
    ]
   },
   "textblaze": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:textblaze=404",
@@ -2074,21 +2071,21 @@
    ]
   },
   "toplinepro": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:topline-pro",
    "tried": [
-    "ashby:topline-pro=9 jobs"
+    "ashby:topline-pro=7 jobs"
    ]
   },
   "quicknode": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "ashby:quicknode",
    "tried": [
-    "ashby:quicknode=2 jobs"
+    "ashby:quicknode=3 jobs"
    ]
   },
   "resquared": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:resquared=404",
@@ -2100,7 +2097,7 @@
    ]
   },
   "tractian": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:tractian=404",
@@ -2109,7 +2106,7 @@
    ]
   },
   "solo": {
-   "at": "2026-11-21T17:11:32.830Z",
+   "at": "2026-12-21T17:28:10.980Z",
    "result": "not_found",
    "tried": [
     "ashby:solo=404",
@@ -7846,10 +7843,10 @@
    ]
   }
  },
- "updated_at": "2026-12-21T15:13:35.894Z",
+ "updated_at": "2026-12-21T17:28:10.980Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
-  "found": 323
+  "found": 339
  }
 }

@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 1 open roles first found 24 hours before 2026-12-21 15:34 (UTC). Updated after each collection, about 4 times a day.
+# 1 open roles first found 24 hours before 2026-12-21 17:50 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Security Research Engineering Technical Leader | Splunk | Research Triangle Park, North Carolina, Unite; Atlanta, Georgia, United States of America +2 more | onsite | pay $186,900–$307,800 | category: Threat intelligence & research, Software & infrastructure engineering | level: Mid | posted 2026-12-15 | found 2026-12-20 | req 2031560 | skills: Threat modeling, Security research, Identity & access, AppSec / DevSecOps, Supply chain & SBOM, Data security / DLP, Encryption, PKI & secrets, AI security | https://careers.cisco.com/global/en/job/2031560
