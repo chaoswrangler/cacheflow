@@ -1,48 +1,41 @@
-# Cache Flow new-roles files, 2026-12-21 17:50 UTC
+# Cache Flow new-roles files, 2026-12-21 19:32 UTC
 # Roles first found in the last 24 hours, one file per job category. Paths are relative to the site address.
-data/ai/new-roles.csv | All categories in one CSV table | 6962 roles
-data/ai/new/product-management.txt | Product management (Product & program management) | 51 roles
-data/ai/new/program-and-project-management.txt | Program & project management (Product & program management) | 51 roles
-data/ai/new/product-marketing.txt | Product marketing (Marketing & GTM) | 7 roles
-data/ai/new/brand-content-and-communications.txt | Brand, content & communications (Marketing & GTM) | 57 roles
-data/ai/new/demand-generation-and-growth.txt | Demand generation & growth (Marketing & GTM) | 26 roles
-data/ai/new/gtm-strategy-and-revenue-operations.txt | GTM strategy & revenue operations (Marketing & GTM) | 30 roles
-data/ai/new/competitive-and-market-intelligence.txt | Competitive & market intelligence (Marketing & GTM) | 2 roles
-data/ai/new/sales-and-account-management.txt | Sales & account management (Sales & customer success) | 198 roles
-data/ai/new/sales-and-solutions-engineering.txt | Sales & solutions engineering (Sales & customer success) | 39 roles
-data/ai/new/partnerships-alliances-and-channel.txt | Partnerships, alliances & channel (Sales & customer success) | 51 roles
-data/ai/new/customer-success.txt | Customer success (Sales & customer success) | 52 roles
-data/ai/new/sales-enablement-and-training.txt | Sales enablement & training (Learning & enablement) | 9 roles
-data/ai/new/instructional-design-and-learning-content.txt | Instructional design & learning content (Learning & enablement) | 1 roles
-data/ai/new/strategy-business-operations-and-chief-of-staff.txt | Strategy, business operations & chief of staff (Strategy & business operations) | 50 roles
-data/ai/new/consulting-and-advisory.txt | Consulting & advisory (Consulting & advisory) | 16 roles
+data/ai/new-roles.csv | All categories in one CSV table | 4727 roles
+data/ai/new/product-management.txt | Product management (Product & program management) | 61 roles
+data/ai/new/program-and-project-management.txt | Program & project management (Product & program management) | 59 roles
+data/ai/new/product-marketing.txt | Product marketing (Marketing & GTM) | 8 roles
+data/ai/new/brand-content-and-communications.txt | Brand, content & communications (Marketing & GTM) | 64 roles
+data/ai/new/demand-generation-and-growth.txt | Demand generation & growth (Marketing & GTM) | 30 roles
+data/ai/new/gtm-strategy-and-revenue-operations.txt | GTM strategy & revenue operations (Marketing & GTM) | 33 roles
+data/ai/new/competitive-and-market-intelligence.txt | Competitive & market intelligence (Marketing & GTM) | 1 roles
+data/ai/new/sales-and-account-management.txt | Sales & account management (Sales & customer success) | 234 roles
+data/ai/new/sales-and-solutions-engineering.txt | Sales & solutions engineering (Sales & customer success) | 55 roles
+data/ai/new/partnerships-alliances-and-channel.txt | Partnerships, alliances & channel (Sales & customer success) | 56 roles
+data/ai/new/customer-success.txt | Customer success (Sales & customer success) | 61 roles
+data/ai/new/sales-enablement-and-training.txt | Sales enablement & training (Learning & enablement) | 10 roles
+data/ai/new/instructional-design-and-learning-content.txt | Instructional design & learning content (Learning & enablement) | 2 roles
+data/ai/new/strategy-business-operations-and-chief-of-staff.txt | Strategy, business operations & chief of staff (Strategy & business operations) | 52 roles
+data/ai/new/consulting-and-advisory.txt | Consulting & advisory (Consulting & advisory) | 21 roles
 data/ai/new/threat-intelligence-and-research.txt | Threat intelligence & research (Security practitioners) | 1 roles
-data/ai/new/soc-detection-and-incident-response.txt | SOC, detection & incident response (Security practitioners) | 10 roles
+data/ai/new/soc-detection-and-incident-response.txt | SOC, detection & incident response (Security practitioners) | 9 roles
 data/ai/new/security-engineering-and-architecture.txt | Security engineering & architecture (Security practitioners) | 22 roles
-data/ai/new/grc-risk-and-privacy.txt | GRC, risk & privacy (Security practitioners) | 17 roles
-data/ai/new/ai-strategy-and-solutions.txt | AI strategy & solutions (AI, engineering & data) | 27 roles
-data/ai/new/ml-engineering-and-research.txt | ML engineering & research (AI, engineering & data) | 60 roles
-data/ai/new/software-and-infrastructure-engineering.txt | Software & infrastructure engineering (AI, engineering & data) | 203 roles
-data/ai/new/data-and-analytics.txt | Data & analytics (AI, engineering & data) | 36 roles
-data/ai/new/design-and-ux-research.txt | Design & UX research (AI, engineering & data) | 19 roles
+data/ai/new/grc-risk-and-privacy.txt | GRC, risk & privacy (Security practitioners) | 21 roles
+data/ai/new/ai-strategy-and-solutions.txt | AI strategy & solutions (AI, engineering & data) | 31 roles
+data/ai/new/ml-engineering-and-research.txt | ML engineering & research (AI, engineering & data) | 67 roles
+data/ai/new/software-and-infrastructure-engineering.txt | Software & infrastructure engineering (AI, engineering & data) | 245 roles
+data/ai/new/data-and-analytics.txt | Data & analytics (AI, engineering & data) | 34 roles
+data/ai/new/design-and-ux-research.txt | Design & UX research (AI, engineering & data) | 23 roles
 data/ai/new/customer-support.txt | Customer support (Corporate functions) | 17 roles
-data/ai/new/finance-and-accounting.txt | Finance & accounting (Corporate functions) | 50 roles
-data/ai/new/people-hr-and-recruiting.txt | People, HR & recruiting (Corporate functions) | 30 roles
-data/ai/new/legal-policy-and-government-affairs.txt | Legal, policy & government affairs (Corporate functions) | 28 roles
-data/ai/new/other-roles.txt | Other roles (Corporate functions) part 1/17 | 414 roles
-data/ai/new/other-roles-2.txt | Other roles (Corporate functions) part 2/17 | 353 roles
-data/ai/new/other-roles-3.txt | Other roles (Corporate functions) part 3/17 | 376 roles
-data/ai/new/other-roles-4.txt | Other roles (Corporate functions) part 4/17 | 383 roles
-data/ai/new/other-roles-5.txt | Other roles (Corporate functions) part 5/17 | 374 roles
-data/ai/new/other-roles-6.txt | Other roles (Corporate functions) part 6/17 | 382 roles
-data/ai/new/other-roles-7.txt | Other roles (Corporate functions) part 7/17 | 422 roles
-data/ai/new/other-roles-8.txt | Other roles (Corporate functions) part 8/17 | 372 roles
-data/ai/new/other-roles-9.txt | Other roles (Corporate functions) part 9/17 | 361 roles
-data/ai/new/other-roles-10.txt | Other roles (Corporate functions) part 10/17 | 332 roles
-data/ai/new/other-roles-11.txt | Other roles (Corporate functions) part 11/17 | 348 roles
-data/ai/new/other-roles-12.txt | Other roles (Corporate functions) part 12/17 | 336 roles
-data/ai/new/other-roles-13.txt | Other roles (Corporate functions) part 13/17 | 330 roles
-data/ai/new/other-roles-14.txt | Other roles (Corporate functions) part 14/17 | 325 roles
-data/ai/new/other-roles-15.txt | Other roles (Corporate functions) part 15/17 | 346 roles
-data/ai/new/other-roles-16.txt | Other roles (Corporate functions) part 16/17 | 427 roles
-data/ai/new/other-roles-17.txt | Other roles (Corporate functions) part 17/17 | 108 roles
+data/ai/new/finance-and-accounting.txt | Finance & accounting (Corporate functions) | 59 roles
+data/ai/new/people-hr-and-recruiting.txt | People, HR & recruiting (Corporate functions) | 35 roles
+data/ai/new/legal-policy-and-government-affairs.txt | Legal, policy & government affairs (Corporate functions) | 30 roles
+data/ai/new/other-roles.txt | Other roles (Corporate functions) part 1/10 | 399 roles
+data/ai/new/other-roles-2.txt | Other roles (Corporate functions) part 2/10 | 350 roles
+data/ai/new/other-roles-3.txt | Other roles (Corporate functions) part 3/10 | 365 roles
+data/ai/new/other-roles-4.txt | Other roles (Corporate functions) part 4/10 | 381 roles
+data/ai/new/other-roles-5.txt | Other roles (Corporate functions) part 5/10 | 363 roles
+data/ai/new/other-roles-6.txt | Other roles (Corporate functions) part 6/10 | 339 roles
+data/ai/new/other-roles-7.txt | Other roles (Corporate functions) part 7/10 | 332 roles
+data/ai/new/other-roles-8.txt | Other roles (Corporate functions) part 8/10 | 327 roles
+data/ai/new/other-roles-9.txt | Other roles (Corporate functions) part 9/10 | 369 roles
+data/ai/new/other-roles-10.txt | Other roles (Corporate functions) part 10/10 | 378 roles

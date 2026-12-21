@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-21T17:28:10.980Z",
+ "updated_at": "2026-12-21T19:13:04.640Z",
  "employers": [
   {
    "employer": "Slash",
@@ -9898,7 +9898,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-21: board reachable with 13 postings; ownership: postings mention albedo.com.",
       "date": "2026-12-21"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
