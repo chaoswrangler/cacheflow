@@ -1,5 +1,5 @@
 # Cache Flow: Sales enablement & training (Learning & enablement)
-# 8 open roles first found 24 hours before 2026-12-21 00:40 (UTC). Updated after each collection, about 4 times a day.
+# 8 open roles first found 24 hours before 2026-12-21 11:32 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 GTM Enablement Manager (Technical) | Apollo | United States (remote) | remote | base $175,000–$210,000 | category: Sales enablement & training, GTM strategy & revenue operations | level: Mid | posted 2026-09-10 | found 2026-12-20 | skills: OT / IoT security, Privacy, APIs & platforms, Sales methodology (MEDDICC, Challenger), RevOps & CRM, Go-to-market strategy, Product marketing, Positioning & messaging | https://jobs.ashbyhq.com/apollo-graphql/d897fed2-51b2-4d54-8e18-8d0afd5d30b5
