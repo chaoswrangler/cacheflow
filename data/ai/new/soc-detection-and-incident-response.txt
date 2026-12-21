@@ -1,5 +1,5 @@
 # Cache Flow: SOC, detection & incident response (Security practitioners)
-# 10 open roles first found 24 hours before 2026-12-21 11:32 (UTC). Updated after each collection, about 4 times a day.
+# 10 open roles first found 24 hours before 2026-12-21 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Staff Engineer, Detection and Response | Apollo.io | US - Remote | remote | base $225,000–$324,000 | category: SOC, detection & incident response | level: Lead/principal | posted 2026-10-16 | found 2026-12-20 | skills: SIEM / SOAR, Threat intelligence, Threat hunting, Detection engineering, Incident response, Digital forensics, MITRE ATT&CK, Tabletop & crisis exercises | https://jobs.ashbyhq.com/apollo/56e5f46c-83e4-423c-82fe-e4a57405c0d3

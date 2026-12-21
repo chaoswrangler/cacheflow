@@ -1,5 +1,5 @@
 # Cache Flow: Customer support (Corporate functions)
-# 15 open roles first found 24 hours before 2026-12-21 11:32 (UTC). Updated after each collection, about 4 times a day.
+# 15 open roles first found 24 hours before 2026-12-21 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Technical Support Manager (Hybrid) | Cisco | San Jose, California, United States of Americ; Research Triangle Park, North Carolina, Unite | hybrid | pay not stated | category: Customer support | level: Mid | posted 2026-12-21 | found 2026-12-21 | req 2026958 | skills: Change & transformation | https://careers.cisco.com/global/en/job/2026958

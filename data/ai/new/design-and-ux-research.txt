@@ -1,5 +1,5 @@
 # Cache Flow: Design & UX research (AI, engineering & data)
-# 18 open roles first found 24 hours before 2026-12-21 11:32 (UTC). Updated after each collection, about 4 times a day.
+# 18 open roles first found 24 hours before 2026-12-21 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Staff Product Designer | Apollo | United States or Canada (remote); San Francisco | remote | base $180,000–$220,000 | category: Design & UX research | level: Lead/principal | posted 2026-12-17 | found 2026-12-20 | skills: APIs & platforms, Program management, AI / ML (general), Agents & agentic workflows, Thought leadership | https://jobs.ashbyhq.com/apollo-graphql/51e65fff-f254-4423-b9b4-bd1da4eade7b

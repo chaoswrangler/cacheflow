@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-21T11:13:00.143Z",
+ "updated_at": "2026-12-21T15:13:35.894Z",
  "employers": [
   {
    "employer": "Slash",
@@ -9116,7 +9116,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-21: board reachable with 8 postings; ownership: postings mention generalproximity.bio.",
       "date": "2026-12-21"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -9506,7 +9507,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-21: board reachable with 22 postings; ownership: linked from pave.com.",
       "date": "2026-12-21"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },

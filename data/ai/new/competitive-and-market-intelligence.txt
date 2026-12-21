@@ -1,5 +1,5 @@
 # Cache Flow: Competitive & market intelligence (Marketing & GTM)
-# 2 open roles first found 24 hours before 2026-12-21 11:32 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-21 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 AMER: Senior Analyst Relations Manager | Algolia | Remote - United States; Remote - USA | remote | base $132,000–$181,500 | category: Brand, content & communications, Competitive & market intelligence | level: Senior | first published 2026-12-19 | found 2026-12-20 | req 2379-1 | skills: SaaS / B2B, APIs & platforms, Pipeline & revenue, Hyperscaler partnerships, Technology ecosystem & integrations, Product marketing, Positioning & messaging, Competitive intelligence | https://job-boards.greenhouse.io/algolia/jobs/6288671004
