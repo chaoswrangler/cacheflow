@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-21T19:13:04.640Z",
+ "updated_at": "2026-12-21T23:13:03.307Z",
  "employers": [
   {
    "employer": "Slash",
@@ -10228,6 +10228,36 @@
      "verification": {
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-21: board reachable with 3 postings; ownership: linked from quicknode.com.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Tint",
+   "sector": "Fintech & financial services",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 40,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/tint",
+   "careers_url": "http://www.tint.ai",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:tintai",
+     "ats": "greenhouse",
+     "slug": "tintai",
+     "board_url": "https://job-boards.greenhouse.io/tintai",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 0 postings; ownership: linked from tint.ai.",
       "date": "2026-12-21"
      }
     }
