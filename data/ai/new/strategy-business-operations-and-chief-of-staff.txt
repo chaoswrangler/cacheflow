@@ -1,5 +1,5 @@
 # Cache Flow: Strategy, business operations & chief of staff (Strategy & business operations)
-# 36 open roles first found 24 hours before 2026-12-20 23:33 (UTC). Updated after each collection, about 4 times a day.
+# 36 open roles first found 24 hours before 2026-12-21 00:40 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Customer Operations Lead, Elaborate | Athelas | Mountain View, CA; New York City, NY | remote | base $120,000–$160,000 | category: Strategy, business operations & chief of staff | level: Lead/principal | posted 2026-12-09 | found 2026-12-20 | skills: Cybersecurity (general), GRC & compliance, Account management & expansion, Value engineering & ROI, Sales enablement, Customer success & adoption, Product strategy & roadmap, AI / ML (general) | https://jobs.ashbyhq.com/Commure/dc5369c5-4e0a-47fd-8f95-47b4277b4003

@@ -1072,7 +1072,7 @@
    ]
   },
   "landed": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:landed=404",
@@ -1084,7 +1084,7 @@
    ]
   },
   "deel": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:deel=0 jobs",
@@ -1093,7 +1093,7 @@
    ]
   },
   "pno": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:pno=404",
@@ -1102,14 +1102,14 @@
    ]
   },
   "voltalabsinc": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "lever:voltalabs",
    "tried": [
-    "lever:voltalabs=3 jobs"
+    "lever:voltalabs=5 jobs"
    ]
   },
   "upsolve": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:upsolve=404",
@@ -1118,15 +1118,14 @@
    ]
   },
   "alpaca": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "greenhouse:alpaca",
    "tried": [
-    "ashby:alpaca=404",
-    "greenhouse:alpaca=67 jobs"
+    "greenhouse:alpaca=75 jobs"
    ]
   },
   "dover": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:dover=404",
@@ -1135,7 +1134,7 @@
    ]
   },
   "first": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:first=404",
@@ -1147,14 +1146,14 @@
    ]
   },
   "atlas": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "ashby:atlas",
    "tried": [
-    "ashby:atlas=8 jobs"
+    "ashby:atlas=9 jobs"
    ]
   },
   "vouch": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:vouch=404",
@@ -1163,7 +1162,7 @@
    ]
   },
   "aperohealth": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:aperohealth=404",
@@ -1175,26 +1174,26 @@
    ]
   },
   "methodfinancial": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "ashby:method",
    "tried": [
-    "ashby:method=11 jobs"
+    "ashby:method=13 jobs"
    ]
   },
   "odeko": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:odeko=404",
-    "greenhouse:odeko=29 jobs (rejected: postings don't name the company or its domain)",
+    "greenhouse:odeko=31 jobs (rejected: postings don't name the company or its domain)",
     "lever:odeko=404"
    ]
   },
   "pairteam": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "greenhouse:pairteam",
    "tried": [
-    "greenhouse:pairteam=2 jobs"
+    "greenhouse:pairteam=12 jobs"
    ]
   },
   "trmlabs": {
@@ -1208,7 +1207,7 @@
    ]
   },
   "yummyfuture": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:yummyfuture=404",
@@ -1220,14 +1219,14 @@
    ]
   },
   "rutter": {
-   "at": "2026-11-20T19:05:34.427Z",
-   "result": "ashby:rutter",
+   "at": "2026-12-21T00:18:03.907Z",
+   "result": "not_found",
    "tried": [
-    "ashby:rutter=0 jobs"
+    "ashby:rutter=404"
    ]
   },
   "directshifts": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:directshifts=404",
@@ -1236,7 +1235,7 @@
    ]
   },
   "wasmer": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:wasmer=404",
@@ -1245,14 +1244,14 @@
    ]
   },
   "recidiviz": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "greenhouse:recidiviz",
    "tried": [
     "greenhouse:recidiviz=13 jobs"
    ]
   },
   "inevent": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:inevent=404",
@@ -1261,14 +1260,14 @@
    ]
   },
   "freshpaint": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "ashby:freshpaint",
    "tried": [
-    "ashby:freshpaint=4 jobs"
+    "ashby:freshpaint=6 jobs"
    ]
   },
   "taskade": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:taskade=404",
@@ -1277,21 +1276,23 @@
    ]
   },
   "vorticity": {
-   "at": "2026-11-20T19:05:34.427Z",
-   "result": "ashby:vorticity",
+   "at": "2026-12-21T00:18:03.907Z",
+   "result": "not_found",
    "tried": [
-    "ashby:vorticity=1 jobs"
+    "ashby:vorticity=0 jobs",
+    "greenhouse:vorticity=404",
+    "lever:vorticity=404"
    ]
   },
   "wonderly": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "ashby:wonderly",
    "tried": [
-    "ashby:wonderly=9 jobs"
+    "ashby:wonderly=10 jobs"
    ]
   },
   "karatfinancial": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:karatfinancial=404",
@@ -1305,43 +1306,45 @@
    ]
   },
   "accord": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "ashby:accord",
    "tried": [
-    "ashby:accord=3 jobs"
+    "ashby:accord=2 jobs"
    ]
   },
   "paragon": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "ashby:Paragon",
    "tried": [
-    "ashby:Paragon=0 jobs"
+    "ashby:Paragon=1 jobs"
    ]
   },
   "porter": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "greenhouse:porter",
    "tried": [
     "ashby:porter=404",
-    "greenhouse:porter=5 jobs"
+    "greenhouse:porter=10 jobs"
    ]
   },
   "pulley": {
-   "at": "2026-11-20T19:05:34.427Z",
-   "result": "greenhouse:pulley",
+   "at": "2026-12-21T00:18:03.907Z",
+   "result": "not_found",
    "tried": [
-    "greenhouse:pulley=0 jobs"
+    "ashby:pulley=404",
+    "greenhouse:pulley=0 jobs",
+    "lever:pulley=404"
    ]
   },
   "ophelia": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "greenhouse:ophelia",
    "tried": [
-    "greenhouse:ophelia=13 jobs"
+    "greenhouse:ophelia=15 jobs"
    ]
   },
   "taiv": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:taiv=404",
@@ -1350,7 +1353,7 @@
    ]
   },
   "openunit": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:openunit=404",
@@ -1359,10 +1362,10 @@
    ]
   },
   "ditto": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
-    "ashby:ditto=6 jobs (rejected: postings don't name the company or its domain)",
+    "ashby:ditto=8 jobs (rejected: postings don't name the company or its domain)",
     "greenhouse:ditto=404",
     "lever:ditto=404",
     "ashby:dittowords=404",
@@ -1371,11 +1374,11 @@
    ]
   },
   "haven": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "not_found",
    "tried": [
     "ashby:haven=404",
-    "greenhouse:haven=3 jobs (rejected: postings don't name the company or its domain)",
+    "greenhouse:haven=1 jobs (rejected: postings don't name the company or its domain)",
     "lever:haven=404",
     "ashby:havenservicing=404",
     "greenhouse:havenservicing=404",
@@ -1383,10 +1386,10 @@
    ]
   },
   "farcast": {
-   "at": "2026-11-20T19:05:34.427Z",
+   "at": "2026-12-21T00:18:03.907Z",
    "result": "lever:Farcast",
    "tried": [
-    "lever:Farcast=3 jobs"
+    "lever:Farcast=1 jobs"
    ]
   },
   "eze": {
@@ -7846,10 +7849,10 @@
    ]
   }
  },
- "updated_at": "2026-12-20T23:13:00.711Z",
+ "updated_at": "2026-12-21T00:18:03.907Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
-  "found": 287
+  "found": 300
  }
 }

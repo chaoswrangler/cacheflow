@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-20T23:13:00.711Z",
+ "updated_at": "2026-12-21T00:18:03.907Z",
  "employers": [
   {
    "employer": "Slash",
@@ -8146,7 +8146,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-20: board reachable with 2 postings; ownership: linked from treasuryprime.com.",
       "date": "2026-12-20"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -8206,7 +8207,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-20: board reachable with 9 postings; ownership: linked from swayable.com.",
       "date": "2026-12-20"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -8416,7 +8418,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-20: board reachable with 2 postings; ownership: linked from meruhealth.com.",
       "date": "2026-12-20"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -8446,7 +8449,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-20: board reachable with 7 postings; ownership: linked from prodigaltech.com.",
       "date": "2026-12-20"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -8596,7 +8600,8 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-20: board reachable with 12 postings; ownership: linked from nabis.com.",
       "date": "2026-12-20"
-     }
+     },
+     "_ghHost": "boards-api.greenhouse.io"
     }
    ]
   },
@@ -8656,6 +8661,396 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-20: board reachable with 7 postings; ownership: linked from bunkerhillhealth.com.",
       "date": "2026-12-20"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Volta Labs, Inc.",
+   "sector": "Healthcare & life sciences",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 50,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/volta-labs-inc",
+   "careers_url": "http://voltalabs.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "lever:voltalabs",
+     "ats": "lever",
+     "slug": "voltalabs",
+     "board_url": "https://jobs.lever.co/voltalabs",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 5 postings; ownership: linked from voltalabs.com.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Alpaca",
+   "sector": "Fintech & financial services",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 150,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/alpaca",
+   "careers_url": "https://alpaca.markets/",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:alpaca",
+     "ats": "greenhouse",
+     "slug": "alpaca",
+     "board_url": "https://job-boards.greenhouse.io/alpaca",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 75 postings; ownership: linked from alpaca.markets.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Atlas",
+   "sector": "Fintech & financial services",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 25,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/atlas-3",
+   "careers_url": "https://atlascard.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:atlas",
+     "ats": "ashby",
+     "slug": "atlas",
+     "board_url": "https://jobs.ashbyhq.com/atlas",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 9 postings; ownership: linked from atlascard.com.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Method Financial",
+   "sector": "Fintech & financial services",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 50,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/method-financial",
+   "careers_url": "https://methodfi.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:method",
+     "ats": "ashby",
+     "slug": "method",
+     "board_url": "https://jobs.ashbyhq.com/method",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 13 postings; ownership: linked from methodfi.com.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Pair Team",
+   "sector": "Healthcare & life sciences",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 500,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/pair-team",
+   "careers_url": "https://pairteam.com/",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:pairteam",
+     "ats": "greenhouse",
+     "slug": "pairteam",
+     "board_url": "https://job-boards.greenhouse.io/pairteam",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 12 postings; ownership: linked from pairteam.com.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Recidiviz",
+   "sector": "Industrial, mobility & govtech",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 120,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/recidiviz",
+   "careers_url": "https://www.recidiviz.org/",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:recidiviz",
+     "ats": "greenhouse",
+     "slug": "recidiviz",
+     "board_url": "https://job-boards.greenhouse.io/recidiviz",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 13 postings; ownership: linked from recidiviz.org.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Freshpaint",
+   "sector": "Cloud, data & dev tools",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 120,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/freshpaint",
+   "careers_url": "https://freshpaint.io",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:freshpaint",
+     "ats": "ashby",
+     "slug": "freshpaint",
+     "board_url": "https://jobs.ashbyhq.com/freshpaint",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 6 postings; ownership: linked from freshpaint.io.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Wonderly",
+   "sector": "AI",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 75,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/wonderly",
+   "careers_url": "https://www.wonderly.com/",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:wonderly",
+     "ats": "ashby",
+     "slug": "wonderly",
+     "board_url": "https://jobs.ashbyhq.com/wonderly",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 10 postings; ownership: postings name Wonderly.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Accord",
+   "sector": "Enterprise SaaS",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 20,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/accord",
+   "careers_url": "https://inaccord.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:accord",
+     "ats": "ashby",
+     "slug": "accord",
+     "board_url": "https://jobs.ashbyhq.com/accord",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 2 postings; ownership: postings mention inaccord.com.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Paragon",
+   "sector": "Cloud, data & dev tools",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 48,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/paragon",
+   "careers_url": "http://useparagon.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:paragon",
+     "ats": "ashby",
+     "slug": "Paragon",
+     "board_url": "https://jobs.ashbyhq.com/Paragon",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 1 postings; ownership: linked from useparagon.com.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Porter",
+   "sector": "Cloud, data & dev tools",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 18,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/porter",
+   "careers_url": "https://porter.run",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:porter",
+     "ats": "greenhouse",
+     "slug": "porter",
+     "board_url": "https://job-boards.greenhouse.io/porter",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 10 postings; ownership: postings name Porter.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Ophelia",
+   "sector": "Healthcare & life sciences",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 250,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/ophelia",
+   "careers_url": "https://ophelia.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "gh:ophelia",
+     "ats": "greenhouse",
+     "slug": "ophelia",
+     "board_url": "https://job-boards.greenhouse.io/ophelia",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 15 postings; ownership: linked from ophelia.com.",
+      "date": "2026-12-21"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Farcast",
+   "sector": "Industrial, mobility & govtech",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 12,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/farcast",
+   "careers_url": "https://www.farcast.com/",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "lever:farcast",
+     "ats": "lever",
+     "slug": "Farcast",
+     "board_url": "https://jobs.lever.co/Farcast",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-21: board reachable with 1 postings; ownership: linked from farcast.com.",
+      "date": "2026-12-21"
      }
     }
    ]
