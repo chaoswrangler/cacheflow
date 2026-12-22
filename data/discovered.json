@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-21T23:13:03.307Z",
+ "updated_at": "2026-12-22T11:13:17.874Z",
  "employers": [
   {
    "employer": "Slash",
@@ -10259,6 +10259,97 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-21: board reachable with 0 postings; ownership: linked from tint.ai.",
       "date": "2026-12-21"
+     },
+     "_ghHost": "boards-api.greenhouse.io"
+    }
+   ]
+  },
+  {
+   "employer": "Craniometrix",
+   "sector": "Healthcare & life sciences",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 64,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/craniometrix",
+   "careers_url": "https://craniometrix.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:craniometrix",
+     "ats": "ashby",
+     "slug": "craniometrix",
+     "board_url": "https://jobs.ashbyhq.com/craniometrix",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-22: board reachable with 5 postings; ownership: postings name Craniometrix.",
+      "date": "2026-12-22"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Reality Defender",
+   "sector": "Cybersecurity",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 54,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/reality-defender",
+   "careers_url": "http://www.realitydefender.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:realitydefender",
+     "ats": "ashby",
+     "slug": "realitydefender",
+     "board_url": "https://jobs.ashbyhq.com/realitydefender",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-22: board reachable with 1 postings; ownership: postings name Reality Defender.",
+      "date": "2026-12-22"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Pasito",
+   "sector": "Fintech & financial services",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 20,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/pasito",
+   "careers_url": "https://pasito.ai",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:pasito",
+     "ats": "ashby",
+     "slug": "pasito",
+     "board_url": "https://jobs.ashbyhq.com/pasito",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-22: board reachable with 6 postings; ownership: postings name Pasito.",
+      "date": "2026-12-22"
      }
     }
    ]
