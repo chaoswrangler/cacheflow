@@ -3927,7 +3927,7 @@
    ]
   },
   "shastahealth": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:shastahealth=404",
@@ -3948,7 +3948,7 @@
    ]
   },
   "margin": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:margin=404",
@@ -3960,7 +3960,7 @@
    ]
   },
   "skyvern": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:skyvern=404",
@@ -3976,7 +3976,7 @@
    ]
   },
   "numen": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:numen=404",
@@ -3985,7 +3985,7 @@
    ]
   },
   "governgpt": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:governgpt=404",
@@ -3994,7 +3994,7 @@
    ]
   },
   "maintouch": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:maintouch=404",
@@ -4003,7 +4003,7 @@
    ]
   },
   "surfacelabs": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:surfacelabs=404",
@@ -4017,7 +4017,7 @@
    ]
   },
   "mavenbio": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:mavenbio=404",
@@ -4046,7 +4046,7 @@
    ]
   },
   "guac": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:guac=404",
@@ -4055,7 +4055,7 @@
    ]
   },
   "letterai": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:letterai=0 jobs",
@@ -4069,7 +4069,7 @@
    ]
   },
   "kobaltlabs": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:kobaltlabs=404",
@@ -4083,7 +4083,7 @@
    ]
   },
   "bolto": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:bolto=404",
@@ -4092,7 +4092,7 @@
    ]
   },
   "converge": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:converge=404",
@@ -4118,7 +4118,7 @@
    ]
   },
   "vectorshift": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:vectorshift=404",
@@ -4141,7 +4141,7 @@
    ]
   },
   "silimate": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:silimate=404",
@@ -4150,7 +4150,7 @@
    ]
   },
   "sendblue": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:sendblue=404",
@@ -4159,7 +4159,7 @@
    ]
   },
   "syntheticfi": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:syntheticfi=404",
@@ -4168,7 +4168,7 @@
    ]
   },
   "sant": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:sant=404",
@@ -4194,7 +4194,7 @@
    ]
   },
   "paradedb": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:paradedb=404",
@@ -4203,7 +4203,7 @@
    ]
   },
   "cairhealth": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:cairhealth=404",
@@ -4215,7 +4215,7 @@
    ]
   },
   "trayd": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:trayd=404",
@@ -4227,10 +4227,10 @@
    ]
   },
   "dili": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
-    "ashby:dili=404",
+    "ashby:dili=1 jobs (rejected: postings don't name the company or its domain)",
     "greenhouse:dili=404",
     "lever:dili=404"
    ]
@@ -4250,7 +4250,7 @@
    ]
   },
   "simbieai": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:simbieai=404",
@@ -4271,7 +4271,7 @@
    ]
   },
   "coba": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:coba=404",
@@ -4290,7 +4290,7 @@
    ]
   },
   "navierai": {
-   "at": "2026-11-22T22:02:50.277Z",
+   "at": "2026-12-22T23:13:01.003Z",
    "result": "not_found",
    "tried": [
     "ashby:navierai=404",
@@ -7830,7 +7830,7 @@
    ]
   }
  },
- "updated_at": "2026-12-22T19:13:05.792Z",
+ "updated_at": "2026-12-22T23:13:01.003Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
