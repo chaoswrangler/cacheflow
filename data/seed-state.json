@@ -3593,7 +3593,7 @@
    ]
   },
   "truewind": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:truewind=404",
@@ -3605,7 +3605,7 @@
    ]
   },
   "1stcollab": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:1stcollab=404",
@@ -3614,7 +3614,7 @@
    ]
   },
   "icepanel": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:icepanel=404",
@@ -3630,7 +3630,7 @@
    ]
   },
   "boundary": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:boundary=404",
@@ -3642,7 +3642,7 @@
    ]
   },
   "hadrius": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:hadrius=0 jobs",
@@ -3658,7 +3658,7 @@
    ]
   },
   "inbuild": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:inbuild=404",
@@ -3667,7 +3667,7 @@
    ]
   },
   "diffusebio": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:diffusebio=404",
@@ -3681,10 +3681,10 @@
    ]
   },
   "rivet": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
-    "ashby:rivet=31 jobs (rejected: postings don't name the company or its domain)",
+    "ashby:rivet=38 jobs (rejected: postings don't name the company or its domain)",
     "greenhouse:rivet=404",
     "lever:rivet=404"
    ]
@@ -3697,7 +3697,7 @@
    ]
   },
   "berry": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:berry=404",
@@ -3709,7 +3709,7 @@
    ]
   },
   "untetherlabs": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:untetherlabs=404",
@@ -3730,7 +3730,7 @@
    ]
   },
   "metal": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:metal=1 jobs (rejected: postings don't name the company or its domain)",
@@ -3746,7 +3746,7 @@
    ]
   },
   "speedylabs": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:speedylabs=404",
@@ -3760,7 +3760,7 @@
    ]
   },
   "yumaai": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:yumaai=0 jobs",
@@ -3781,10 +3781,10 @@
    ]
   },
   "artie": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
-    "ashby:artie=5 jobs (rejected: postings don't name the company or its domain)",
+    "ashby:artie=4 jobs (rejected: postings don't name the company or its domain)",
     "greenhouse:artie=404",
     "lever:artie=404"
    ]
@@ -3797,7 +3797,7 @@
    ]
   },
   "clearesthealth": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:clearesthealth=404",
@@ -3816,7 +3816,7 @@
    ]
   },
   "aivideocom": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:aivideocom=404",
@@ -3842,7 +3842,7 @@
    ]
   },
   "readily": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:readily=404",
@@ -3858,7 +3858,7 @@
    ]
   },
   "cedana": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:cedana=404",
@@ -3888,7 +3888,7 @@
    ]
   },
   "sid": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:sid=404",
@@ -3911,7 +3911,7 @@
    ]
   },
   "corgea": {
-   "at": "2026-11-22T15:57:15.604Z",
+   "at": "2026-12-22T19:13:05.792Z",
    "result": "not_found",
    "tried": [
     "ashby:corgea=404",
@@ -7830,7 +7830,7 @@
    ]
   }
  },
- "updated_at": "2026-12-22T15:13:03.074Z",
+ "updated_at": "2026-12-22T19:13:05.792Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
