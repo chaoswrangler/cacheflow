@@ -3366,12 +3366,10 @@
    ]
   },
   "avoca": {
-   "at": "2026-11-22T02:50:32.012Z",
-   "result": "not_found",
+   "at": "2026-12-22T15:13:03.074Z",
+   "result": "ashby:avoca",
    "tried": [
-    "ashby:avoca=11 jobs (rejected: postings don't name the company or its domain)",
-    "greenhouse:avoca=404",
-    "lever:avoca=404"
+    "ashby:avoca=8 jobs"
    ]
   },
   "infisical": {
@@ -3382,7 +3380,7 @@
    ]
   },
   "middleware": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:middleware=404",
@@ -3391,7 +3389,7 @@
    ]
   },
   "finn": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:finn=404",
@@ -3411,7 +3409,7 @@
    ]
   },
   "syncly": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:syncly=404",
@@ -3455,7 +3453,7 @@
    ]
   },
   "flexdesk": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:flexdesk=404",
@@ -3464,7 +3462,7 @@
    ]
   },
   "hammr": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:hammr=404",
@@ -3487,7 +3485,7 @@
    ]
   },
   "ohm": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:ohm=404",
@@ -3510,7 +3508,7 @@
    ]
   },
   "omnistrate": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:omnistrate=404",
@@ -3519,7 +3517,7 @@
    ]
   },
   "loopfour": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:loopfour=404",
@@ -3542,7 +3540,7 @@
    ]
   },
   "vooma": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:vooma=11 jobs (rejected: postings don't name the company or its domain)",
@@ -3558,7 +3556,7 @@
    ]
   },
   "gooseworks": {
-   "at": "2026-11-22T02:50:32.012Z",
+   "at": "2026-12-22T15:13:03.074Z",
    "result": "not_found",
    "tried": [
     "ashby:gooseworks=404",
@@ -7832,10 +7830,10 @@
    ]
   }
  },
- "updated_at": "2026-12-22T11:13:17.874Z",
+ "updated_at": "2026-12-22T15:13:03.074Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
-  "found": 343
+  "found": 344
  }
 }

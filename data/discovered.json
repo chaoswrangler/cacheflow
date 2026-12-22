@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-22T11:13:17.874Z",
+ "updated_at": "2026-12-22T15:13:03.074Z",
  "employers": [
   {
    "employer": "Slash",
@@ -10349,6 +10349,36 @@
      "verification": {
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-22: board reachable with 6 postings; ownership: postings name Pasito.",
+      "date": "2026-12-22"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Avoca",
+   "sector": "Enterprise SaaS",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 85,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/avoca",
+   "careers_url": "https://www.avoca.ai/",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:avoca",
+     "ats": "ashby",
+     "slug": "avoca",
+     "board_url": "https://jobs.ashbyhq.com/avoca",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-22: board reachable with 8 postings; ownership: linked from avoca.ai.",
       "date": "2026-12-22"
      }
     }
