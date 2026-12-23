@@ -1,5 +1,5 @@
 # Cache Flow: Threat intelligence & research (Security practitioners)
-# 5 open roles first found 24 hours before 2026-12-22 23:39 (UTC). Updated after each collection, about 4 times a day.
+# 5 open roles first found 24 hours before 2026-12-23 00:52 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Security Researcher | BeyondTrust | Remote Canada Remote United States; Remote United States | remote | pay not stated | category: Threat intelligence & research | level: Mid | first published 2026-12-22 | found 2026-12-22 | req 4260 | skills: SIEM / SOAR, Red team / penetration testing, Security research, Scripting (Python / PowerShell), SQL, Cybersecurity (general), Identity & access, Cloud security | https://job-boards.greenhouse.io/beyondtrust/jobs/8507063

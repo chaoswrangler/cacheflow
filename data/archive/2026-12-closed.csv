@@ -22095,3 +22095,86 @@ wd:gartner:114594-1,2026-12-22T23:13:01.003Z,2026-11-21T23:36:19.243Z,31,Gartner
 wd:gartner:114570,2026-12-22T23:13:01.003Z,2026-11-22T02:50:32.012Z,30.8,Gartner,"Business Development Executive, LE",complete_search
 wd:gartner:113421,2026-12-22T23:13:01.003Z,2026-11-22T02:50:32.012Z,30.8,Gartner,"Corporate Compliance & Ethics Expert (Director, Analyst- Fully remote United States)",complete_search
 wd:gartner:113424-1,2026-12-22T23:13:01.003Z,2026-11-21T23:36:19.243Z,31,Gartner,"Client Executive, GTS",complete_search
+wd:accenture:R00373556,2026-12-23T00:32:15.323Z,2026-11-22T02:50:32.012Z,30.9,Accenture,Program and Project Management Specialist,complete_search
+ashby:crusoe:9e94c3c9-9941-42a8-9638-bb862532ba7a,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,Crusoe,"Principal Product Manager, AI Infrastructure (Storage)",complete_scan
+ashby:crusoe:b0a39581-eb77-4a2e-a0d9-d9d273477704,2026-12-23T00:32:15.323Z,2026-12-10T02:20:25.575Z,12.9,Crusoe,"Staff Product Manager, AI Infrastructure (Fleet Management)",complete_scan
+ashby:crusoe:f5f34b7c-5225-42de-9189-b889e95f8007,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Crusoe,"Enterprise Account Executive, Emerging AI",complete_scan
+ashby:illumio:e83e88c5-f853-42db-b69b-70ccb481f75d,2026-12-23T00:32:15.323Z,2026-12-14T19:12:53.347Z,8.2,Illumio," Inside Sales Representative, Commercial",complete_scan
+gh:andurilindustries:5254377007,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,Anduril,Senior Electrical Engineer (Sensor Systems),complete_scan
+html:apple:software-development-engineer-in-test,2026-12-23T00:32:15.323Z,2026-12-15T19:12:59.294Z,7.2,Apple,Software Development Engineer in Test,complete_scan
+html:apple:applied-ai-engineer-sales-engineering,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,"Applied AI Engineer, Sales Engineering",complete_scan
+html:apple:sr-applied-ai-engineer-sales-engineering,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,"Sr. Applied AI Engineer, Sales Engineering",complete_scan
+html:apple:silicon-validation-engineering-program-manager,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,Silicon Validation Engineering Program Manager,complete_scan
+html:apple:job-title-software-development-engineer-in-test-charging-inductive-power,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,Job Title Software Development Engineer in Test - Charging & Inductive Power,complete_scan
+html:apple:software-engineer-device-management-partners-coreos,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,"Software Engineer - Device Management & Partners, CoreOS",complete_scan
+html:apple:software-development-engineer-in-test-energy-technologies,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,Software Development Engineer in Test - Energy Technologies,complete_scan
+html:apple:machine-learning-research-engineer-graphics-compute-accel,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,"Machine Learning Research Engineer, Graphics & Compute Accel",complete_scan
+html:apple:regional-manager-channel-retail,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,"Regional Manager, Channel Retail",complete_scan
+html:apple:wpc-apple-card-data-scientist,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,WPC Apple Card Data Scientist,complete_scan
+html:apple:physical-design-engineer,2026-12-23T00:32:15.323Z,2026-12-18T11:12:59.766Z,4.6,Apple,Physical Design Engineer,complete_scan
+html:apple:computational-photography-computer-vision-machine-learning-engineer,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,Apple,Computational Photography/Computer Vision Machine Learning Engineer,complete_scan
+ashby:plaid:cbcbf629-9386-4a05-898f-2b26bca33c1d,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,Plaid,"Account Executive - Banking and Wealth, Territory Accounts",complete_scan
+orc:fortinet:24305,2026-12-23T00:32:15.323Z,2026-11-20T17:30:27.385Z,32.3,Fortinet,Major Account Manager,complete_scan
+orc:fortinet:24816,2026-12-23T00:32:15.323Z,2026-11-20T17:30:27.385Z,32.3,Fortinet,Regional Account Manager,complete_scan
+ashby:january:97c6a019-5176-415d-8f77-4ed481d1a5ee,2026-12-23T00:32:15.323Z,2026-12-08T13:53:14.470Z,14.4,January,Senior Analytics Engineer,complete_scan
+gh:spacex:8989908002,2026-12-23T00:32:15.323Z,2026-12-17T11:12:51.763Z,5.6,SpaceX,HRIS Coordinator - Temporary,complete_scan
+gh:spacex:8884556002,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,SpaceX,"Mechanical Integration & Test Engineer, User Products (Starshield)",complete_scan
+ashby:artemis:1c1704ea-037e-4bd4-92e2-e9f3641f85c3,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,Artemis,Principal GTM Engineer,complete_scan
+ashby:skydio:50bce7db-bc6f-435e-a7e1-f01e76fa1bf0,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,Skydio,"Program Manager, DFR - New Jersey",complete_scan
+radancy:panw:101688255584,2026-12-23T00:32:15.323Z,2026-11-22T23:39:07.041Z,30,Palo Alto Networks,Sr. Professional Services Engineer,complete_scan
+gh:doordashusa:7983583,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,DoorDash,Enterprise Security Engineer,complete_scan
+gh:doordashusa:8143072,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,DoorDash,Regional Merchant Lead - Baton Rouge,complete_scan
+gh:doordashusa:7473132,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,DoorDash,Regional Merchant Lead - Dallas,complete_scan
+gh:relativity:8968660002,2026-12-23T00:32:15.323Z,2026-12-04T00:34:05.186Z,19,Relativity,"Avionics Production Supervisor, Electro Mechanical",complete_scan
+wd:mimecast:R6952-1,2026-12-23T00:32:15.323Z,2026-12-03T01:01:20.817Z,20,Mimecast,Channel Account Manager - Southeast US Territory,complete_search
+avature:deloitte:375644,2026-12-23T00:32:15.323Z,2026-11-22T02:50:32.012Z,30.9,Deloitte,US E-Consulting Services-P&C Actuary Consulting Manager HC/IIO (375644),unverified_expired
+avature:deloitte:371579,2026-12-23T00:32:15.323Z,2026-11-22T02:50:32.012Z,30.9,Deloitte,"Project Manager, Global CoRe Talent Operations",unverified_expired
+avature:deloitte:372638,2026-12-23T00:32:15.323Z,2026-11-22T02:50:32.012Z,30.9,Deloitte,"Manager, Medicaid Integrity Operations, Financial Crime and Fraud",unverified_expired
+avature:deloitte:375905,2026-12-23T00:32:15.323Z,2026-11-22T02:50:32.012Z,30.9,Deloitte,"Specialist Manager, Records & Contracts",unverified_expired
+wd:proofpoint:R15037,2026-12-23T00:32:15.323Z,2026-11-24T16:04:32.972Z,28.4,Proofpoint,"Regional Director, Sales Specialists Digital Communications Governance (DCG)",complete_search
+ashby:snowflake:d73f3a68-19ee-4710-9d99-fbb2bfe4f931,2026-12-23T00:32:15.323Z,2026-11-20T17:30:27.385Z,32.3,Snowflake,"Account Executive, Commercial Acquisition",complete_scan
+gh:axon:8225512003,2026-12-23T00:32:15.323Z,2026-12-05T01:52:45.002Z,17.9,Axon,Marketing Data & Insights Lead,complete_scan
+gh:axon:8082307003,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,Axon,"Senior Product Builder, Field Experience and GTM, Fusus",complete_scan
+gh:dragos:5421806008,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,Dragos,Senior Financial Analyst ,complete_scan
+ashby:ashby:206c6a86-74e3-4fcf-9175-fdfe07858676,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,Ashby,"Manager of Renewals, SMB",complete_scan
+ashby:elevenlabs:9aca205e-b2bc-405b-85d6-3d2aadbe49b1,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,ElevenLabs,IT Engineer,complete_scan
+ashby:lovable:e8085310-ce77-4412-931c-2cf7297c37ed,2026-12-23T00:32:15.323Z,2026-11-20T04:50:02.629Z,32.8,Lovable,Strategic Account Executive,complete_scan
+ashby:juicebox:f145c6d5-d250-46d3-894b-88d6691138a8,2026-12-23T00:32:15.323Z,2026-11-22T02:50:32.012Z,30.9,Juicebox,Customer Success Programs Lead (Education),complete_scan
+amazon:jobs:10610714,2026-12-23T00:32:15.323Z,2026-11-26T02:35:05.784Z,26.9,Amazon / AWS,"Sr. Technical Product Manager, Forward Deployed Engineering GTM",complete_pass
+amazon:jobs:10581732,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,Amazon / AWS,"Sr. UX Designer, IMDb",complete_pass
+amazon:jobs:10612111,2026-12-23T00:32:15.323Z,2026-11-23T22:05:06.157Z,29.1,Amazon / AWS,"AI Technical Sales - Account Manager, DoW , DOW Account Team",complete_pass
+amazon:jobs:10611442,2026-12-23T00:32:15.323Z,2026-11-23T22:05:06.157Z,29.1,Amazon / AWS,"Strategy Lead, Professional Services Strategy and Operations, Global Strategy, Strategy and Operations",complete_pass
+amazon:jobs:10632153,2026-12-23T00:32:15.323Z,2026-12-17T19:12:59.841Z,5.2,Amazon / AWS,"Member of Technical Staff - Science, Frontier AI & Robotics (FAR)",complete_pass
+amazon:jobs:10598056,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,Amazon / AWS,"Product Manager III, ASP Insights",complete_pass
+amazon:jobs:10621409,2026-12-23T00:32:15.323Z,2026-12-05T01:52:45.002Z,17.9,Amazon / AWS,"Senior Technical Program Manager, Global Systems Integration",complete_pass
+amazon:jobs:10571452,2026-12-23T00:32:15.323Z,2026-11-21T21:58:58.541Z,31.1,Amazon / AWS,"Studio Ops Program Manager, Studios Strategy and Operations",complete_pass
+amazon:jobs:10572362,2026-12-23T00:32:15.323Z,2026-11-21T21:58:58.541Z,31.1,Amazon / AWS,Principal SAP Solution Architect,complete_pass
+amazon:jobs:10553016,2026-12-23T00:32:15.323Z,2026-11-21T23:36:19.243Z,31,Amazon / AWS,"Brand Analytics Manager, Brand Innovation Lab",complete_pass
+amazon:jobs:10529997,2026-12-23T00:32:15.323Z,2026-11-21T23:36:19.243Z,31,Amazon / AWS,"DevOps Engineer, Fulfillment Optimization",complete_pass
+cisco:splunk:CISCISGLOBAL2018240EXTERNALENGLOBAL,2026-12-23T00:32:15.323Z,2026-11-22T23:39:07.041Z,30,Splunk,ASIC DFT Technical Leader- MBIST,unverified_expired
+cisco:splunk:CISCISGLOBAL2030436EXTERNALENGLOBAL,2026-12-23T00:32:15.323Z,2026-11-22T23:39:07.041Z,30,Splunk,Account Executive - Services & Software Buying Programs,unverified_expired
+cisco:splunk:CISCISGLOBAL2030124EXTERNALENGLOBAL,2026-12-23T00:32:15.323Z,2026-11-19T23:55:25.225Z,33,Splunk,Strategy & Planning Manager - ASP,unverified_expired
+ashby:openai:c114b3b0-6b33-4027-b6a3-6d4ef39a1b25,2026-12-23T00:32:15.323Z,2026-12-17T23:12:57.299Z,5.1,OpenAI,Global Safety Investigations Specialist,complete_scan
+gh:attentive:4504231009,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,Attentive,Senior Strategic Partner Development Manager,complete_scan
+orc:jpmc:210794186,2026-12-23T00:32:15.323Z,2026-12-22T15:13:03.074Z,0.4,JPMorgan Chase,Senior Lead Software Engineer - Agentic AI/Java/Python,complete_scan
+orc:jpmc:210808386,2026-12-23T00:32:15.323Z,2026-12-14T15:12:52.491Z,8.4,JPMorgan Chase,Quality Control Automation Senior Associate,complete_scan
+orc:jpmc:210819326,2026-12-23T00:32:15.323Z,2026-12-22T15:13:03.074Z,0.4,JPMorgan Chase,U.S. Private Bank – Program Analyst,complete_scan
+orc:jpmc:210819654,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,JPMorgan Chase,"Software Engineer III - Java, Springboot and AI",complete_scan
+orc:jpmc:210818748,2026-12-23T00:32:15.323Z,2026-12-22T15:13:03.074Z,0.4,JPMorgan Chase,Quantitative Developer - Wholesale Credit Risk - Vice President,complete_scan
+orc:jpmc:210782862,2026-12-23T00:32:15.323Z,2026-12-22T19:13:05.792Z,0.2,JPMorgan Chase,Asset Management Portfolio Management Program Analyst (Equities),complete_scan
+orc:jpmc:210779937,2026-12-23T00:32:15.323Z,2026-12-19T12:40:24.757Z,3.5,JPMorgan Chase,"Lead Software Engineer - Java, Blockchain",complete_scan
+orc:jpmc:210800663,2026-12-23T00:32:15.323Z,2026-12-22T11:13:17.874Z,0.6,JPMorgan Chase,Solution Analyst III,complete_scan
+orc:jpmc:210787270,2026-12-23T00:32:15.323Z,2026-12-22T19:13:05.792Z,0.2,JPMorgan Chase,"Lead Software Engineer - Java, Prime Financial Services Technology",complete_scan
+orc:jpmc:210815605,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,JPMorgan Chase,Asset Management - Private Equity LP Secondaries - Executive Director,complete_scan
+orc:jpmc:210785529,2026-12-23T00:32:15.323Z,2026-12-22T15:13:03.074Z,0.4,JPMorgan Chase,Lead Software Engineer - Databricks,complete_scan
+orc:jpmc:210819339,2026-12-23T00:32:15.323Z,2026-12-22T23:13:01.003Z,0.1,JPMorgan Chase,Asset Management - Private Equity Secondaries - Program Analyst,complete_scan
+orc:jpmc:210803483,2026-12-23T00:32:15.323Z,2026-12-15T22:11:00.009Z,7.1,JPMorgan Chase,Vice President- Product Delivery Stakeholder Engagement,complete_scan
+gh:axonius:7815968003,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,Axonius,"Enterprise Account Executive, Ohio/Michigan",complete_scan
+orc:oracle:350395,2026-12-23T00:32:15.323Z,2026-11-21T20:30:03.357Z,31.2,Oracle,Senior Associate Adoption Consultant,complete_pass
+orc:oracle:353714,2026-12-23T00:32:15.323Z,2026-12-18T11:12:59.766Z,4.6,Oracle,Program Manager 5,complete_pass
+orc:oracle:331595,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,Oracle,"Senior Critical Facilities Manager (Abilene, TX)",complete_pass
+orc:oracle:350791,2026-12-23T00:32:15.323Z,2026-11-19T19:34:22.449Z,33.2,Oracle,Principal Program Manager – Demand Planning,complete_pass
+orc:oracle:350299,2026-12-23T00:32:15.323Z,2026-11-21T21:58:58.541Z,31.1,Oracle,Principal Data Center Low Voltage Engineer,complete_pass
+orc:oracle:350300,2026-12-23T00:32:15.323Z,2026-11-21T21:58:58.541Z,31.1,Oracle,Senior Data Center Low Voltage Engineer,complete_pass
+orc:oracle:348949,2026-12-23T00:32:15.323Z,2026-11-21T23:36:19.243Z,31,Oracle,Senior Data Center Support Services Technician,complete_pass
+google:careers:83460016345883334,2026-12-23T00:32:15.323Z,2026-12-18T15:12:59.450Z,4.4,Google,"Platform Customer Engineer, Startups, Google Cloud",complete_pass

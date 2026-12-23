@@ -4311,7 +4311,7 @@
    ]
   },
   "ubicloud": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:ubicloud=404",
@@ -4320,7 +4320,7 @@
    ]
   },
   "sonia": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:sonia=404",
@@ -4332,7 +4332,7 @@
    ]
   },
   "pokalabs": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:pokalabs=404",
@@ -4342,7 +4342,7 @@
     "greenhouse:poka-labs=404",
     "lever:poka-labs=404",
     "ashby:poka=404",
-    "greenhouse:poka=3 jobs (rejected: postings don't name the company or its domain)"
+    "greenhouse:poka=1 jobs (rejected: postings don't name the company or its domain)"
    ]
   },
   "reducto": {
@@ -4409,7 +4409,7 @@
    ]
   },
   "roe": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:roe=404",
@@ -4435,7 +4435,7 @@
    ]
   },
   "trellisai": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:trellisai=404",
@@ -4449,7 +4449,7 @@
    ]
   },
   "atopile": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:atopile=404",
@@ -4458,7 +4458,7 @@
    ]
   },
   "cloudcruise": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:cloudcruise=404",
@@ -4467,7 +4467,7 @@
    ]
   },
   "meticulate": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:meticulate=404",
@@ -4476,7 +4476,7 @@
    ]
   },
   "zaymo": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:zaymo=404",
@@ -4485,7 +4485,7 @@
    ]
   },
   "respan": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:respan=404",
@@ -4494,7 +4494,7 @@
    ]
   },
   "monumint": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:monumint=404",
@@ -4517,7 +4517,7 @@
    ]
   },
   "codeantai": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:codeantai=404",
@@ -4538,7 +4538,7 @@
    ]
   },
   "carma": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:carma=404",
@@ -4550,7 +4550,7 @@
    ]
   },
   "shiboleth": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:shiboleth=404",
@@ -4559,19 +4559,19 @@
    ]
   },
   "hazel": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:hazel=0 jobs",
     "greenhouse:hazel=19 jobs (rejected: postings don't name the company or its domain)",
     "lever:hazel=404",
     "ashby:hazelai=404",
-    "greenhouse:hazelai=404",
+    "greenhouse:hazelai=5 jobs (rejected: postings don't name the company or its domain)",
     "lever:hazelai=404"
    ]
   },
   "andyai": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:andyai=404",
@@ -4592,7 +4592,7 @@
    ]
   },
   "prosights": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:prosights=404",
@@ -4608,7 +4608,7 @@
    ]
   },
   "yondu": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:yondu=404",
@@ -4617,7 +4617,7 @@
    ]
   },
   "justai": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:justai=404",
@@ -4636,7 +4636,7 @@
    ]
   },
   "betterbasket": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:betterbasket=404",
@@ -4645,7 +4645,7 @@
    ]
   },
   "artos": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:artos=404",
@@ -4657,7 +4657,7 @@
    ]
   },
   "openmart": {
-   "at": "2026-11-22T23:39:07.041Z",
+   "at": "2026-12-23T00:32:15.323Z",
    "result": "not_found",
    "tried": [
     "ashby:openmart=404",
@@ -7830,7 +7830,7 @@
    ]
   }
  },
- "updated_at": "2026-12-22T23:13:01.003Z",
+ "updated_at": "2026-12-23T00:32:15.323Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
