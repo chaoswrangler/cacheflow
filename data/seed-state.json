@@ -5646,7 +5646,7 @@
    ]
   },
   "closure": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:closure=404",
@@ -5658,7 +5658,7 @@
    ]
   },
   "contrario": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:contrario=404",
@@ -5667,7 +5667,7 @@
    ]
   },
   "toothyai": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:toothyai=404",
@@ -5681,7 +5681,7 @@
    ]
   },
   "maritimefusion": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:maritimefusion=404",
@@ -5715,7 +5715,7 @@
    ]
   },
   "healthkey": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:healthkey=404",
@@ -5734,7 +5734,7 @@
    ]
   },
   "paxmarkets": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:paxmarkets=404",
@@ -5748,7 +5748,7 @@
    ]
   },
   "liquidcompute": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:liquidcompute=404",
@@ -5760,7 +5760,7 @@
    ]
   },
   "trata": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:trata=404",
@@ -5779,7 +5779,7 @@
    ]
   },
   "confidentai": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:confidentai=404",
@@ -5793,7 +5793,7 @@
    ]
   },
   "nitrode": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:nitrode=404",
@@ -5802,7 +5802,7 @@
    ]
   },
   "calltree": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:calltree=404",
@@ -5825,7 +5825,7 @@
    ]
   },
   "fuseai": {
-   "at": "2026-11-23T22:48:25.691Z",
+   "at": "2026-12-24T11:13:04.901Z",
    "result": "not_found",
    "tried": [
     "ashby:fuseai=404",
@@ -5834,7 +5834,7 @@
     "ashby:fuse-ai=404",
     "greenhouse:fuse-ai=404",
     "lever:fuse-ai=404",
-    "ashby:fuse=44 jobs (rejected: postings don't name the company or its domain)",
+    "ashby:fuse=43 jobs (rejected: postings don't name the company or its domain)",
     "greenhouse:fuse=404"
    ]
   },
@@ -7835,7 +7835,7 @@
    ]
   }
  },
- "updated_at": "2026-12-23T23:04:07.997Z",
+ "updated_at": "2026-12-24T11:13:04.901Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
