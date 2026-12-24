@@ -23034,3 +23034,25 @@ orc:oracle:354614,2026-12-24T11:13:04.901Z,2026-12-19T12:40:24.757Z,4.9,Oracle,"
 orc:oracle:354341,2026-12-24T11:13:04.901Z,2026-12-18T11:12:59.766Z,6,Oracle,Field Marketing Specialist,complete_pass
 orc:oracle:354519,2026-12-24T11:13:04.901Z,2026-12-18T23:13:03.794Z,5.5,Oracle,Platform Software Engineer,complete_pass
 orc:oracle:351392,2026-12-24T11:13:04.901Z,2026-12-01T18:30:11.426Z,22.7,Oracle,Client Success Specialist,complete_pass
+ashby:n8n:592d917f-8dfc-4207-af49-ef48572fe3d2,2026-12-24T15:13:02.947Z,2026-11-20T04:50:02.629Z,34.4,n8n,Enterprise Account Executive US Central (Remote US Central),complete_scan
+ashby:stream:18eb3f06-961f-4360-b0cc-7f37d8027767,2026-12-24T15:13:02.947Z,2026-11-22T02:50:32.012Z,32.5,Stream,"Marketing Operations Analyst, Revenue Operations",complete_scan
+ashby:stream:1b519f5d-d456-4d36-b6a7-e7a25df8d7d8,2026-12-24T15:13:02.947Z,2026-11-22T02:50:32.012Z,32.5,Stream,"Manager, Sales Development & Enablement",complete_scan
+wd:accenture:14864682,2026-12-24T15:13:02.947Z,2026-11-21T23:36:19.243Z,32.7,Accenture,*Full Stack Java Developer 6566277,complete_search
+gh:vulncheck:4398907009,2026-12-24T15:13:02.947Z,2026-12-08T18:48:44.767Z,15.9,VulnCheck,Senior Security Engineer - US,complete_scan
+gh:iterativehealth:4735813006,2026-12-24T15:13:02.947Z,2026-12-11T23:12:57.231Z,12.7,Iterative Health,Staff Accountant,complete_scan
+gh:gongio:4702902006,2026-12-24T15:13:02.947Z,2026-11-25T04:15:57.751Z,29.5,Gong,Sr. SEO/AEO Manager,complete_scan
+gh:icapitalnetwork:8929962002,2026-12-24T15:13:02.947Z,2026-11-19T19:34:22.449Z,34.8,iCapital,Registered Fund Attorney - Senior Vice President,complete_scan
+gh:icapitalnetwork:8929961002,2026-12-24T15:13:02.947Z,2026-11-19T19:34:22.449Z,34.8,iCapital,Registered Fund Attorney - Senior Vice President,complete_scan
+gh:rubrik:8417733,2026-12-24T15:13:02.947Z,2026-12-07T22:23:19.956Z,16.7,Rubrik,Field Marketing Manager - Great Lakes,complete_scan
+gh:stripe:8112448,2026-12-24T15:13:02.947Z,2026-11-19T19:34:22.449Z,34.8,Stripe,Fraud Strategist,complete_scan
+gh:stripe:8181034,2026-12-24T15:13:02.947Z,2026-11-19T19:34:22.449Z,34.8,Stripe,"Manager, Customer Success Manager",complete_scan
+html:apple:retail-people-business-partner,2026-12-24T15:13:02.947Z,2026-12-23T23:04:07.997Z,0.7,Apple,Retail People Business Partner,complete_scan
+gh:mongodb:8381920,2026-12-24T15:13:02.947Z,2026-11-19T19:34:22.449Z,34.8,MongoDB,Talent Discovery Sourcer,complete_scan
+gh:pingidentity:8922584002,2026-12-24T15:13:02.947Z,2026-12-10T15:13:00.978Z,14,Ping Identity,GTM Solutions Management Director,complete_scan
+lever:saviynt:610e8373-558b-4abf-8206-84d5d3d60015,2026-12-24T15:13:02.947Z,2026-12-10T11:13:03.071Z,14.2,Saviynt,Group Vice President  Field Sales - Public Sector,complete_scan
+radancy:panw:102455361968,2026-12-24T15:13:02.947Z,2026-11-21T21:58:58.541Z,32.7,Palo Alto Networks,Sase Sales Specialist,complete_scan
+gh:tokensecurity:5036374101,2026-12-24T15:13:02.947Z,2026-12-10T11:13:03.071Z,14.2,Token Security,Founding Customer Success Manager,complete_scan
+ashby:openai:91cf75be-a3c6-4f39-9623-f72186fd8553,2026-12-24T15:13:02.947Z,2026-11-19T19:34:22.449Z,34.8,OpenAI,"Commissioning Project Lead, Data Center Delivery",complete_scan
+gh:alpaca:6254813004,2026-12-24T15:13:02.947Z,2026-11-21T01:22:16.425Z,33.6,Alpaca,Marketing Manager - Market Data ,complete_scan
+wd:salesforce:JR369203,2026-12-24T15:13:02.947Z,2026-12-08T20:29:22.738Z,15.8,Salesforce,Lead Solution Engineer - Financial Services,complete_search
+gh:gitlab:8922013002,2026-12-24T15:13:02.947Z,2026-11-19T19:34:22.449Z,34.8,GitLab,"Senior Data Scientist, Enterprise Analytics",complete_scan
