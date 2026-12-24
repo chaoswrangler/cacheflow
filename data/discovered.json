@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-24T15:13:02.947Z",
+ "updated_at": "2026-12-24T22:11:12.779Z",
  "employers": [
   {
    "employer": "Slash",
@@ -10380,6 +10380,36 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-22: board reachable with 8 postings; ownership: linked from avoca.ai.",
       "date": "2026-12-22"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Kaizen",
+   "sector": "Enterprise SaaS",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 6,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/kaizen",
+   "careers_url": "https://kaizenautomation.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:kaizen",
+     "ats": "ashby",
+     "slug": "kaizen",
+     "board_url": "https://jobs.ashbyhq.com/kaizen",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-24: board reachable with 7 postings; ownership: postings name Kaizen.",
+      "date": "2026-12-24"
      }
     }
    ]
