@@ -11743,3 +11743,41 @@ cisco:splunk:CISCISGLOBAL2026064EXTERNALENGLOBAL,2026-12-25T04:10:20.175Z,Splunk
 orc:oracle:350661,2026-12-25T04:10:20.175Z,Oracle,"NA Sales Representative - Applications, Restaurants",reposted,2026-11-16T00:00:00.000Z,2026-12-07T00:00:00.000Z
 radancy:panw:103224025760,2026-12-25T04:10:20.175Z,Palo Alto Networks,Domain Consultant - (SASE / NGFW),pay,none,206400-283800
 radancy:panw:103224025760,2026-12-25T04:10:20.175Z,Palo Alto Networks,Domain Consultant - (SASE / NGFW),title,Domain Consultant Sase Ngfw,Domain Consultant - (SASE / NGFW)
+wd:mimecast:R6925,2026-12-25T11:13:01.297Z,Mimecast,Sales Engineer,reposted,2026-11-24T00:00:00.000Z,2026-11-30T00:00:00.000Z
+wd:gartner:114570,2026-12-25T11:13:01.297Z,Gartner,"Business Development Executive, LE",reopened,2026-12-22T23:13:01.003Z,2026-12-25T11:13:01.297Z
+wd:gartner:114570,2026-12-25T11:13:01.297Z,Gartner,"Business Development Executive, LE",reposted,2026-09-26T00:00:00.000Z,2026-12-25T00:00:00.000Z
+wd:gartner:115334,2026-12-25T11:13:01.297Z,Gartner,"Senior Director Analyst, Physical AI",reposted,2026-11-24T00:00:00.000Z,2026-12-17T00:00:00.000Z
+orc:oracle:350669,2026-12-25T11:13:01.297Z,Oracle,Channel Sales Representative IV,reposted,2026-11-16T00:00:00.000Z,2026-12-09T00:00:00.000Z
+wd:salesforce:JR368573,2026-12-25T11:13:01.297Z,Salesforce,Principal Security Content Strategist,reposted,2026-11-24T00:00:00.000Z,2026-12-04T00:00:00.000Z
+radancy:panw:103229860608,2026-12-25T11:13:01.297Z,Palo Alto Networks,Mdr Analyst Unit 42,reopened,2026-12-25T02:46:18.436Z,2026-12-25T11:13:01.297Z
+radancy:panw:99430671696,2026-12-25T11:13:01.297Z,Palo Alto Networks,Domain Consultant 2,title,%E8%A3%Bd%E5%93%81%E3%82%Bb%E3%83%Bc%E3%83%Ab%E3%82%B9%E3%82%A8%E3%83%B3%E3%82%B7%E3%83%8b%E3%82%A2 Domain Consultant 2,Domain Consultant 2
+avature:deloitte:372285,2026-12-25T11:13:01.297Z,Deloitte,"US E - Consulting Services - Manager, Functional Transformation - ServiceNow HRSD - HC - HRST",pay,none,141200-278300
+avature:deloitte:372285,2026-12-25T11:13:01.297Z,Deloitte,"US E - Consulting Services - Manager, Functional Transformation - ServiceNow HRSD - HC - HRST",title,"Manager, Functional Transformation - ServiceNow HRSD","US E - Consulting Services - Manager, Functional Transformation - ServiceNow HRSD - HC - HRST"
+avature:deloitte:374734,2026-12-25T11:13:01.297Z,Deloitte,"US E-Consulting Services-Customer-Sales & Service-Dynamics, Manager, Technical Transformation, L-55",pay,none,150000-230000
+avature:deloitte:374734,2026-12-25T11:13:01.297Z,Deloitte,"US E-Consulting Services-Customer-Sales & Service-Dynamics, Manager, Technical Transformation, L-55",title,"Microsoft Dynamics Manager, Technical Transformation","US E-Consulting Services-Customer-Sales & Service-Dynamics, Manager, Technical Transformation, L-55"
+ms:eightfold:1970393557114596,2026-12-25T11:13:01.297Z,Microsoft,Senior Product Manager,pay,none,160200-261000
+wd:nvidia:JR2024647-1,2026-12-25T11:13:01.297Z,NVIDIA,Principal Product Manager - Laptop GPU and SoC,reposted,2026-11-24T00:00:00.000Z,2026-11-25T00:00:00.000Z
+wd:nvidia:JR2023533,2026-12-25T11:13:01.297Z,NVIDIA,"Senior Solutions Architect, AI Inference",reposted,2026-11-24T00:00:00.000Z,2026-11-25T00:00:00.000Z
+wd:nvidia:JR2009074,2026-12-25T11:13:01.297Z,NVIDIA,Senior Customer Technical Program Manager - AI Datacenter,reposted,2026-11-24T00:00:00.000Z,2026-11-25T00:00:00.000Z
+wd:accenture:R00322443,2026-12-25T11:13:01.297Z,Accenture,AI/ML Computational Science Specialist,pay,70350-205800,72400-205800
+wd:accenture:R00322443,2026-12-25T11:13:01.297Z,Accenture,AI/ML Computational Science Specialist,reposted,2026-11-24T00:00:00.000Z,2026-12-18T00:00:00.000Z
+wd:accenture:R00373559,2026-12-25T11:13:01.297Z,Accenture,Fulfillment Strategy and Network Design Consultant,pay,70350-205800,72400-205800
+wd:accenture:R00373559,2026-12-25T11:13:01.297Z,Accenture,Fulfillment Strategy and Network Design Consultant,reposted,2026-11-19T00:00:00.000Z,2026-12-16T00:00:00.000Z
+wd:accenture:R00373778,2026-12-25T11:13:01.297Z,Accenture,Utilities/Technology Project Management Consultant,pay,70350-154800,72400-154800
+wd:accenture:R00373778,2026-12-25T11:13:01.297Z,Accenture,Utilities/Technology Project Management Consultant,reposted,2026-11-19T00:00:00.000Z,2026-12-22T00:00:00.000Z
+wd:accenture:R00352794,2026-12-25T11:13:01.297Z,Accenture,SAP Development Consultant - Resources/Energy,pay,70350-205800,72400-205800
+wd:accenture:R00352794,2026-12-25T11:13:01.297Z,Accenture,SAP Development Consultant - Resources/Energy,reposted,2026-09-29T00:00:00.000Z,2026-12-24T00:00:00.000Z
+wd:accenture:R00351807,2026-12-25T11:13:01.297Z,Accenture,"Microsoft Sales Origination Senior Manager | Communications, Media, & Technology",reposted,2026-09-25T00:00:00.000Z,2026-12-16T00:00:00.000Z
+wd:accenture:R00363958,2026-12-25T11:13:01.297Z,Accenture,Customer Growth Strategy Consultant | Utilities,pay,70350-205800,72400-205800
+wd:accenture:R00363958,2026-12-25T11:13:01.297Z,Accenture,Customer Growth Strategy Consultant | Utilities,reposted,2026-10-28T00:00:00.000Z,2026-12-22T00:00:00.000Z
+wd:accenture:R00366613,2026-12-25T11:13:01.297Z,Accenture,SAP IS-U ABAP Developer Consultant - Resources/Utilities,pay,70350-205800,72400-205800
+wd:accenture:R00366613,2026-12-25T11:13:01.297Z,Accenture,SAP IS-U ABAP Developer Consultant - Resources/Utilities,reposted,2026-11-05T00:00:00.000Z,2026-12-24T00:00:00.000Z
+wd:accenture:R00359336,2026-12-25T11:13:01.297Z,Accenture,Sourcing & Procurement Management Consultant - NASPFY26,pay,70350-205800,72400-205800
+wd:accenture:R00359336,2026-12-25T11:13:01.297Z,Accenture,Sourcing & Procurement Management Consultant - NASPFY26,reposted,2026-09-23T00:00:00.000Z,2026-12-18T00:00:00.000Z
+wd:accenture:R00351675,2026-12-25T11:13:01.297Z,Accenture,"Amazon - Sales Origination Senior Manager | Communications, Media, & Technology",reposted,2026-09-25T00:00:00.000Z,2026-12-16T00:00:00.000Z
+wd:accenture:R00360119,2026-12-25T11:13:01.297Z,Accenture,"Technology Energy Sales Capture Senior Manager - Houston, TX",reposted,2026-09-25T00:00:00.000Z,2026-12-16T00:00:00.000Z
+wd:accenture:R00356089,2026-12-25T11:13:01.297Z,Accenture,Technology Chemical & Natural Resources Sales Capture Senior Manager,reposted,2026-09-25T00:00:00.000Z,2026-12-16T00:00:00.000Z
+wd:accenture:R00348492,2026-12-25T11:13:01.297Z,Accenture,"Sales Development Program Specialist - Utilities, Energy, Chem & Nat. Resources",pay,70350-154800,72400-154800
+wd:accenture:R00348492,2026-12-25T11:13:01.297Z,Accenture,"Sales Development Program Specialist - Utilities, Energy, Chem & Nat. Resources",reposted,2026-09-30T00:00:00.000Z,2026-12-22T00:00:00.000Z
+wd:accenture:R00356552,2026-12-25T11:13:01.297Z,Accenture,Ivalua Technical Consultant,pay,78500-201300,72400-196000
+wd:accenture:R00356552,2026-12-25T11:13:01.297Z,Accenture,Ivalua Technical Consultant,reposted,2026-10-30T00:00:00.000Z,2026-12-18T00:00:00.000Z

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-25T04:10:20.175Z",
+ "updated_at": "2026-12-25T11:13:01.297Z",
  "employers": [
   {
    "employer": "Slash",
@@ -10410,6 +10410,36 @@
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-24: board reachable with 7 postings; ownership: postings name Kaizen.",
       "date": "2026-12-24"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "Revion",
+   "sector": "AI",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 10,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/revion",
+   "careers_url": "https://revion.inc",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:revion",
+     "ats": "ashby",
+     "slug": "revion",
+     "board_url": "https://jobs.ashbyhq.com/revion",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-25: board reachable with 1 postings; ownership: linked from revion.inc.",
+      "date": "2026-12-25"
      }
     }
    ]

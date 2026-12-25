@@ -23355,3 +23355,318 @@ wd:accenture:R00351856-1,2026-12-25T04:10:20.175Z,2026-11-21T21:58:58.541Z,33.3,
 wd:guidehouse:47823,2026-12-25T04:10:20.175Z,2026-12-23T23:04:07.997Z,1.2,Guidehouse,Intern - Energy Providers - Campus 2027,complete_search
 wd:guidehouse:45087,2026-12-25T04:10:20.175Z,2026-11-22T02:50:32.012Z,33.1,Guidehouse,ROI Coordinator,complete_search
 gh:stripe:8387814,2026-12-25T04:10:20.175Z,2026-12-16T15:12:54.599Z,8.5,Stripe,Deal Strategist,complete_scan
+gh:pindropsecurity:8318148,2026-12-25T11:13:01.297Z,2026-12-10T02:20:25.575Z,15.4,Pindrop,Revenue Operations Technology Manager,complete_scan
+gh:okta:8331368,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Okta,People Partner Specialist ,complete_scan
+gh:okta:8287639,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Okta,"Senior Director, R&D Planning & Operations",complete_scan
+gh:okta:8293675,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Okta,"Senior Director, R&D Planning & Operations",complete_scan
+gh:cloudflare:8373969,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Cloudflare,Senior Territory Account Executive (Kansas City),complete_scan
+ms:eightfold:1970393557074518,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Senior System Engineer - Networking,complete_pass
+ms:eightfold:1970393557075583,2026-12-25T11:13:01.297Z,2026-11-20T04:50:02.629Z,35.3,Microsoft,Senior Thermal Engineer,complete_pass
+ms:eightfold:1970393557078519,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,"Principal Technical Program Manager, AI Infrastructure",complete_pass
+ms:eightfold:1970393556960250,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,"Senior Product Manager, Python and Java Developer Experiences",complete_pass
+ms:eightfold:1970393557071868,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,"Principal Engineer, AI SoC Power Delivery Network Design",complete_pass
+ms:eightfold:1970393557069985,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Applied Scientist,complete_pass
+ms:eightfold:1970393556952524,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Principal Applied Scientist,complete_pass
+ms:eightfold:1970393557130912,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Research Scientist - Economist,complete_pass
+ms:eightfold:1970393557113825,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,"Technical Program Manager II, AI Hardware Serviceability & Operational Readiness",complete_pass
+ms:eightfold:1970393557115279,2026-12-25T11:13:01.297Z,2026-12-10T15:13:00.978Z,14.8,Microsoft,Principal Software Engineer,complete_pass
+ms:eightfold:1970393557071317,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Software Engineer II and Senior Software Engineer (Mutiple Positions),complete_pass
+ms:eightfold:1970393557076338,2026-12-25T11:13:01.297Z,2026-12-10T15:13:00.978Z,14.8,Microsoft,"Software Engineer II- Copilot, Agents and Platforms",complete_pass
+ms:eightfold:1970393556753211,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Member of Technical Staff - Responsible AI (CoreAI),complete_pass
+ms:eightfold:1970393556944737,2026-12-25T11:13:01.297Z,2026-12-09T19:12:52.287Z,15.7,Microsoft,Principal Software Engineer - GitHub Platform & Enterprise,complete_pass
+ms:eightfold:1970393556945449,2026-12-25T11:13:01.297Z,2026-12-09T19:12:52.287Z,15.7,Microsoft,Principal Software Engineer - GitHub Platform & Enterprise,complete_pass
+ms:eightfold:1970393557113457,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Software Engineer II,complete_pass
+ms:eightfold:1970393557056066,2026-12-25T11:13:01.297Z,2026-11-19T21:51:17.575Z,35.6,Microsoft,Principal Product Manager - CoreAI,complete_pass
+ms:eightfold:1970393557042180,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Senior Product Manager - CoreAI,complete_pass
+ms:eightfold:1970393557002380,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Director of Integrated Creative,complete_pass
+ms:eightfold:1970393557078530,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,"Senior Technical Program Manager, AI Infrastructure",complete_pass
+ms:eightfold:1970393557130841,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Principal Software Engineer,complete_pass
+ms:eightfold:1970393557076142,2026-12-25T11:13:01.297Z,2026-11-20T04:50:02.629Z,35.3,Microsoft,"Research Intern - AI Safety, Alignment, and Post-Training",complete_pass
+ms:eightfold:1970393557076429,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Physical Design Engineer (CAD),complete_pass
+ms:eightfold:1970393557114449,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Partner Marketing Manager,complete_pass
+ms:eightfold:1970393557109371,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Creative Director,complete_pass
+ms:eightfold:1970393557056013,2026-12-25T11:13:01.297Z,2026-11-20T17:30:27.385Z,34.7,Microsoft,Principal Hardware Technical Program Manager,complete_pass
+ms:eightfold:1970393557045395,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Director of Product Marketing  - Microsoft IQ,complete_pass
+ms:eightfold:1970393556867062,2026-12-25T11:13:01.297Z,2026-11-20T03:13:07.351Z,35.3,Microsoft,Applied Researcher 2/ Senior Applied Researcher,complete_pass
+ms:eightfold:1970393557131223,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Commercial Skilling Specialist - Global Skilling,complete_pass
+ms:eightfold:1970393557055348,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Senior Partner Technology Strategist,complete_pass
+ms:eightfold:1970393557113483,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Senior Product Marketing Manager - 1P Cybersecurity Services,complete_pass
+ms:eightfold:1970393557078592,2026-12-25T11:13:01.297Z,2026-12-10T11:13:03.071Z,15,Microsoft,Senior Customer Business Outcomes Specialist,complete_pass
+ms:eightfold:1970393556853720,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Senior Software Engineer - Performance Tooling,complete_pass
+ms:eightfold:1970393557001607,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Principal Applied Scientist-Ads Monetization,complete_pass
+ms:eightfold:1970393557001640,2026-12-25T11:13:01.297Z,2026-12-09T19:12:52.287Z,15.7,Microsoft,Senior Applied Scientist - Ads Monetization,complete_pass
+ms:eightfold:1970393556981197,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393557073488,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Senior Software Engineer - CoreAI,complete_pass
+ms:eightfold:1970393557069987,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Applied Scientist - Frontier Tuning,complete_pass
+ms:eightfold:1970393557040574,2026-12-25T11:13:01.297Z,2026-11-27T13:16:44.645Z,27.9,Microsoft,"Senior Software Engineer - AI Experiences, Monetization",complete_pass
+ms:eightfold:1970393557046042,2026-12-25T11:13:01.297Z,2026-12-09T19:12:52.287Z,15.7,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393557070127,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Principal Product Manager - Ads Measurement,complete_pass
+ms:eightfold:1970393556958369,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Senior Validation Engineer,complete_pass
+ms:eightfold:1970393556852883,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Principal Applied Scientist - Auction & Bidding,complete_pass
+ms:eightfold:1970393557040343,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,"Creative Director, Art & Film",complete_pass
+ms:eightfold:1970393556998575,2026-12-25T11:13:01.297Z,2026-11-19T23:55:25.225Z,35.5,Microsoft,Principal Technical Program Manager,complete_pass
+ms:eightfold:1970393557051168,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Principal Software Engineer,complete_pass
+ms:eightfold:1970393557053870,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Principal Technical Program Manager,complete_pass
+ms:eightfold:1970393557078619,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Senior Hardware Test Engineer,complete_pass
+ms:eightfold:1970393557042258,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Principal AI Back-End Network Systems Lead,complete_pass
+ms:eightfold:1970393556961611,2026-12-25T11:13:01.297Z,2026-11-20T03:13:07.351Z,35.3,Microsoft,"Senior HR Business Partner, AI Experiences",complete_pass
+ms:eightfold:1970393557044583,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Director Business Development,complete_pass
+ms:eightfold:1970393557053345,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Senior Product Marketing Manager - Copilot Demos,complete_pass
+ms:eightfold:1970393557000677,2026-12-25T11:13:01.297Z,2026-12-08T15:13:06.692Z,16.8,Microsoft,"Developer & GitHub Sales, Technical Enablement and Community Lead",complete_pass
+ms:eightfold:1970393557026899,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,"Senior Director, Data & AI Go-To-Market Lead - Fabric Platform",complete_pass
+ms:eightfold:1970393557114902,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Security Technical Strategy Lead,complete_pass
+ms:eightfold:1970393556986891,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,"Commercial Solution Area (CSA) Activation Lead, ABS",complete_pass
+ms:eightfold:1970393557026869,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Security Compete Lead,complete_pass
+ms:eightfold:1970393557112726,2026-12-25T11:13:01.297Z,2026-12-07T23:52:08.060Z,17.5,Microsoft,Strategic Account Executive - CTJ - Top Secret,complete_pass
+ms:eightfold:1970393557113853,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Mission Account Executive - Defense Industrial Base - CTJ - Top Secret,complete_pass
+ms:eightfold:1970393557008744,2026-12-25T11:13:01.297Z,2026-12-09T19:12:52.287Z,15.7,Microsoft,Senior Software Engineer - AI Infrastructure,complete_pass
+ms:eightfold:1970393557053467,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Critical Environment Electrical Engineer,complete_pass
+ms:eightfold:1970393557075661,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Data Center Inventory & Asset Technician Manager,complete_pass
+ms:eightfold:1970393557113284,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,State Government Affairs Director,complete_pass
+ms:eightfold:1970393557074685,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Bay ITIM Metro Lead,complete_pass
+ms:eightfold:1970393557070145,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Senior Security Engineer,complete_pass
+ms:eightfold:1970393557079338,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Software Engineer II and/or Senior Software Engineer - AI Accelerator Networking,complete_pass
+ms:eightfold:1970393556984932,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Recruiter,complete_pass
+ms:eightfold:1970393557072817,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Senior Finance Manager - Advertising Controllership,complete_pass
+ms:eightfold:1970393557096058,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Business Program Management -GitHub Execution Excellence,complete_pass
+ms:eightfold:1970393557079356,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Principal Firmware Architect,complete_pass
+ms:eightfold:1970393557026832,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Sr. Hardware Technical Program Manager,complete_pass
+ms:eightfold:1970393557115254,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Senior DFT Engineer,complete_pass
+ms:eightfold:1970393556991353,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Senior Platform Systems Engineer,complete_pass
+ms:eightfold:1970393557054124,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Senior Physical Design Verification Engineer,complete_pass
+ms:eightfold:1970393557079109,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Principal Design Verification Engineer,complete_pass
+ms:eightfold:1970393556998676,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Principal DFT Engineer,complete_pass
+ms:eightfold:1970393557073453,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Principal Firmware Engineer,complete_pass
+ms:eightfold:1970393557108916,2026-12-25T11:13:01.297Z,2026-12-09T17:20:47.792Z,15.7,Microsoft,Senior Physical Design Engineer,complete_pass
+ms:eightfold:1970393557113801,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,Metro Construction EHS Manager,complete_pass
+ms:eightfold:1970393557130843,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,Data Center Technician Manager,complete_pass
+ms:eightfold:1970393557073081,2026-12-25T11:13:01.297Z,2026-11-20T04:50:02.629Z,35.3,Microsoft,Senior Data Center Metro Director,complete_pass
+ms:eightfold:1970393557076036,2026-12-25T11:13:01.297Z,2026-11-21T01:22:16.425Z,34.4,Microsoft,Operations Deal Manager,complete_pass
+ms:eightfold:1970393557076437,2026-12-25T11:13:01.297Z,2026-11-25T19:14:28.472Z,29.7,Microsoft,Partner Account Management Director-Global Partner Sales,complete_pass
+ms:eightfold:1970393556983479,2026-12-25T11:13:01.297Z,2026-11-25T04:15:57.751Z,30.3,Microsoft,Sales & Business Development Manager,complete_pass
+ms:eightfold:1970393557027446,2026-12-25T11:13:01.297Z,2026-11-25T19:14:28.472Z,29.7,Microsoft,Principal Software Engineer,complete_pass
+ms:eightfold:1970393557045916,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Senior UX Engineer,complete_pass
+ms:eightfold:1970393557053572,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Firmware Architect,complete_pass
+ms:eightfold:1970393557042245,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Principal Firmware Development Engineer,complete_pass
+ms:eightfold:1970393557053972,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Software Engineer - Cloud Infrastructure & AI Systems,complete_pass
+ms:eightfold:1970393556933528,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,System Product Test Engineer,complete_pass
+ms:eightfold:1970393557026608,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Sr. Technical Program Manager,complete_pass
+ms:eightfold:1970393557037897,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Package Engineer,complete_pass
+ms:eightfold:1970393557053388,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Senior Design Verification Engineer,complete_pass
+ms:eightfold:1970393557073481,2026-12-25T11:13:01.297Z,2026-11-25T19:14:28.472Z,29.7,Microsoft,Senior Hardware Systems Engineer - Storage,complete_pass
+ms:eightfold:1970393557070264,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Senior Quality Engineer,complete_pass
+ms:eightfold:1970393557019464,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Hardware Engineer - Networking,complete_pass
+ms:eightfold:1970393557043774,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Optical Engineer,complete_pass
+ms:eightfold:1970393557037647,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Design Verification Engineer,complete_pass
+ms:eightfold:1970393557070040,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Senior Package Design Engineer,complete_pass
+ms:eightfold:1970393557072561,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Senior SoC Verification & Productivity Engineer,complete_pass
+ms:eightfold:1970393557037844,2026-12-25T11:13:01.297Z,2026-11-25T19:14:28.472Z,29.7,Microsoft,Senior Design Verification Engineer,complete_pass
+ms:eightfold:1970393557054107,2026-12-25T11:13:01.297Z,2026-11-25T19:14:28.472Z,29.7,Microsoft,Senior Silicon Design Verification Engineer,complete_pass
+ms:eightfold:1970393557074561,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Principal Forward Deployed Engineer,complete_pass
+ms:eightfold:1970393556982143,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Test Engineer,complete_pass
+ms:eightfold:1970393557037862,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Senior Physical Design Engineer,complete_pass
+ms:eightfold:1970393557075810,2026-12-25T11:13:01.297Z,2026-11-25T19:14:28.472Z,29.7,Microsoft,Principal Silicon Technical Program Manager,complete_pass
+ms:eightfold:1970393557004696,2026-12-25T11:13:01.297Z,2026-11-25T19:14:28.472Z,29.7,Microsoft,Senior Hardware Security Engineer,complete_pass
+ms:eightfold:1970393556870706,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Silicon Design Verification Engineer,complete_pass
+ms:eightfold:1970393557022617,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Partner Solution Architect,complete_pass
+ms:eightfold:1970393557052943,2026-12-25T11:13:01.297Z,2026-11-26T02:35:05.784Z,29.4,Microsoft,Principal Hardware Engineer,complete_pass
+ms:eightfold:1970393557070095,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,Global Category Manager - New Product Introduction,complete_pass
+ms:eightfold:1970393557075613,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,Global Category Manager - Generators,complete_pass
+ms:eightfold:1970393557109368,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,AMER Principal Regional Critical Environment Program Manager (Mechanical),complete_pass
+ms:eightfold:1970393557106218,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,Logistics Technician Manager- Phoenix East Valley,complete_pass
+ms:eightfold:1970393557077617,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,Business Operations Data Center Program Manager,complete_pass
+ms:eightfold:1970393557073015,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,Azure Solution Area Specialist,complete_pass
+ms:eightfold:1970393557072900,2026-12-25T11:13:01.297Z,2026-12-09T15:12:58.685Z,15.8,Microsoft,Strategic Account Executive,complete_pass
+ms:eightfold:1970393557079453,2026-12-25T11:13:01.297Z,2026-12-09T11:12:57.473Z,16,Microsoft,EHS Campus Manager,complete_pass
+ms:eightfold:1970393557045423,2026-12-25T11:13:01.297Z,2026-11-23T22:48:25.691Z,31.5,Microsoft,"Lease Commissioning Manager - Phoenix, AZ",complete_pass
+ms:eightfold:1970393556928891,2026-12-25T11:13:01.297Z,2026-11-23T22:48:25.691Z,31.5,Microsoft,Critical Environment Electrical Engineer,complete_pass
+ms:eightfold:1970393557022366,2026-12-25T11:13:01.297Z,2026-11-23T22:48:25.691Z,31.5,Microsoft,"Solution Sales Leader, Cloud & AI",complete_pass
+ms:eightfold:1970393556944756,2026-12-25T11:13:01.297Z,2026-11-21T01:22:16.425Z,34.4,Microsoft,Commissioning Manager,complete_pass
+ms:eightfold:1970393557072522,2026-12-25T11:13:01.297Z,2026-11-23T22:48:25.691Z,31.5,Microsoft,Datacenter IT Operations Manager,complete_pass
+ms:eightfold:1970393556933333,2026-12-25T11:13:01.297Z,2026-11-23T22:48:25.691Z,31.5,Microsoft,Senior Firmware Engineer,complete_pass
+ms:eightfold:1970393557008062,2026-12-25T11:13:01.297Z,2026-11-24T20:42:14.987Z,30.6,Microsoft,"Senior Recruiter, Datacenter",complete_pass
+ms:eightfold:1970393557056090,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Sr. Partner Solution Architect - AI Apps,complete_pass
+ms:eightfold:1970393557053881,2026-12-25T11:13:01.297Z,2026-12-09T11:12:57.473Z,16,Microsoft,Customer Success Strategy Lead,complete_pass
+ms:eightfold:1970393557106781,2026-12-25T11:13:01.297Z,2026-12-09T11:12:57.473Z,16,Microsoft,Strategic Account Technology - Strategist,complete_pass
+ms:eightfold:1970393557078600,2026-12-25T11:13:01.297Z,2026-12-09T11:12:57.473Z,16,Microsoft,"Director, Solution Engineering Management",complete_pass
+ms:eightfold:1970393556958087,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Principal Software Engineer,complete_pass
+ms:eightfold:1970393557048452,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Client Delivery Partner - Professional Services,complete_pass
+ms:eightfold:1970393557055903,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,"Business Program Manager, Strategy & Transformation - MCAPS Core",complete_pass
+ms:eightfold:1970393557051251,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Principal Product Design Researcher,complete_pass
+ms:eightfold:1970393557054016,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Digital Account Executive,complete_pass
+ms:eightfold:1970393556958336,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Principal Software Engineer - Azure Storage,complete_pass
+ms:eightfold:1970393557073026,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393557078603,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Principal Solution Engineer - CTJ - Top Secret,complete_pass
+ms:eightfold:1970393556744853,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Principal Software Engineer,complete_pass
+ms:eightfold:1970393557048165,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Senior Technical Program Manager,complete_pass
+ms:eightfold:1970393557050110,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Senior Product Manager,complete_pass
+ms:eightfold:1970393557055902,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Logic Design Engineer,complete_pass
+ms:eightfold:1970393557108858,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,"Principal Software Engineer, Customer Experience (CX) Solution Architecture",complete_pass
+ms:eightfold:1970393556955752,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Principal Software Engineer - AI Frameworks,complete_pass
+ms:eightfold:1970393557027437,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,"Principal Software Engineering, AI Infrastructure",complete_pass
+ms:eightfold:1970393557070195,2026-12-25T11:13:01.297Z,2026-11-22T22:02:50.277Z,32.5,Microsoft,Senior Solution Engineer - Cloud & AI Data Platform,complete_pass
+ms:eightfold:1970393557042106,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393556984004,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Global Partner Development Manager,complete_pass
+ms:eightfold:1970393557109210,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Americas Region Events Marketing Manager,complete_pass
+ms:eightfold:1970393557113837,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Security Solution Advisor,complete_pass
+ms:eightfold:1970393556955745,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393557071353,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Cybersecurity Infrastructure Engineer,complete_pass
+ms:eightfold:1970393557008115,2026-12-25T11:13:01.297Z,2026-11-19T23:55:25.225Z,35.5,Microsoft,Principal Technical Program Manager,complete_pass
+ms:eightfold:1970393557114716,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Principal AI Incident Responder,complete_pass
+ms:eightfold:1970393557023026,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Technology Auditor,complete_pass
+ms:eightfold:1970393557115218,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Security Operations Engineer (US Central and US East regions),complete_pass
+ms:eightfold:1970393557114678,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Senior Security Researcher,complete_pass
+ms:eightfold:1970393557113778,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Technology Consultant - CTJ - TS/SCI,complete_pass
+ms:eightfold:1970393557079276,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Threat Intelligence Analyst,complete_pass
+ms:eightfold:1970393557004798,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Strategic Account Technology- Strategist,complete_pass
+ms:eightfold:1970393557075899,2026-12-25T11:13:01.297Z,2026-12-08T22:22:09.784Z,16.5,Microsoft,Senior Business Program Manager,complete_pass
+ms:eightfold:1970393557075631,2026-12-25T11:13:01.297Z,2026-11-20T04:50:02.629Z,35.3,Microsoft,Principal Cloud Solution Architect - CTJ Top Secret,complete_pass
+ms:eightfold:1970393557071316,2026-12-25T11:13:01.297Z,2026-11-21T23:36:19.243Z,33.5,Microsoft,Principal Customer Experience Program Manager,complete_pass
+ms:eightfold:1970393556984074,2026-12-25T11:13:01.297Z,2026-11-22T15:57:15.604Z,32.8,Microsoft,Senior Solution Engineering - AI Business Process,complete_pass
+ms:eightfold:1970393557023190,2026-12-25T11:13:01.297Z,2026-12-08T15:13:06.692Z,16.8,Microsoft,Principal Software Engineer,complete_pass
+ms:eightfold:1970393557073343,2026-12-25T11:13:01.297Z,2026-11-22T15:57:15.604Z,32.8,Microsoft,Solution Engineer - Cloud & AI Infrastructure,complete_pass
+ms:eightfold:1970393557040295,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Microsoft,"Principal Product Manager, Azure PaaS & Serverless - CoreAI",complete_pass
+ms:eightfold:1970393557001895,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Principal Program Manager - Datacenter Construction,complete_pass
+ms:eightfold:1970393557023055,2026-12-25T11:13:01.297Z,2026-11-22T15:57:15.604Z,32.8,Microsoft,Principal Land Acquisition Manager,complete_pass
+ms:eightfold:1970393557130722,2026-12-25T11:13:01.297Z,2026-12-08T13:53:14.470Z,16.9,Microsoft,"Senior Business Manager, AGC",complete_pass
+ms:eightfold:1970393557070458,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Digital Cloud Solution Architect,complete_pass
+ms:eightfold:1970393557113806,2026-12-25T11:13:01.297Z,2026-12-08T13:53:14.470Z,16.9,Microsoft,Startups Customer Marketing Lead,complete_pass
+ms:eightfold:1970393557113821,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Contracting and Legal Lead,complete_pass
+ms:eightfold:1970393557055341,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Microsoft,Senior Account Executive,complete_pass
+ms:eightfold:1970393557047468,2026-12-25T11:13:01.297Z,2026-12-08T13:53:14.470Z,16.9,Microsoft,Strategic Account Executive,complete_pass
+ms:eightfold:1970393556984110,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Senior Sales Specialist -Cloud & AI Platforms,complete_pass
+ms:eightfold:1970393557045393,2026-12-25T11:13:01.297Z,2026-11-19T21:51:17.575Z,35.6,Microsoft,Cloud Solution Architect,complete_pass
+ms:eightfold:1970393557023053,2026-12-25T11:13:01.297Z,2026-11-21T23:36:19.243Z,33.5,Microsoft,"Director, Cost Management - Air Gap Cloud",complete_pass
+ms:eightfold:1970393557045399,2026-12-25T11:13:01.297Z,2026-11-21T01:22:16.425Z,34.4,Microsoft,Lease Commissioning Manager - Energy,complete_pass
+ms:eightfold:1970393556744851,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Software Engineer II,complete_pass
+ms:eightfold:1970393556962252,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Principal Software Engineer - Azure Blob Storage,complete_pass
+ms:eightfold:1970393557072474,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Principal Software Engineer - Azure Storage,complete_pass
+ms:eightfold:1970393557079313,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Sr Cloud Solution Architect,complete_pass
+ms:eightfold:1970393557075533,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Strategic Account Technology - Strategist,complete_pass
+ms:eightfold:1970393556984043,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Solution Engineer - AI Business Process,complete_pass
+ms:eightfold:1970393557070257,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Solution Sales Advisor - IQ Global Black Belt Team,complete_pass
+ms:eightfold:1970393557078574,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Senior Customer Business Outcomes Lead,complete_pass
+ms:eightfold:1970393557095745,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Senior Data Engineer,complete_pass
+ms:eightfold:1970393557130915,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Industry Solutions Delivery Area/ Organizational Unit Partner Commercial Lead,complete_pass
+ms:eightfold:1970393557004787,2026-12-25T11:13:01.297Z,2026-12-08T20:29:22.738Z,16.6,Microsoft,Sales Specialist - Cloud & AI Platforms,complete_pass
+ms:eightfold:1970393557047531,2026-12-25T11:13:01.297Z,2026-11-20T03:13:07.351Z,35.3,Microsoft,Land Development & Permitting Program Manager,complete_pass
+ms:eightfold:1970393557047532,2026-12-25T11:13:01.297Z,2026-11-19T21:51:17.575Z,35.6,Microsoft,Senior Land Development & Permitting Program Manager,complete_pass
+ms:eightfold:1970393556983961,2026-12-25T11:13:01.297Z,2026-12-07T23:52:08.060Z,17.5,Microsoft,Cloud Solution Architect- AI Business Process,complete_pass
+ms:eightfold:1970393556971398,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Developer Experience Engineer II and/or Senior Developer Experience Engineer,complete_pass
+ms:eightfold:1970393557000673,2026-12-25T11:13:01.297Z,2026-12-07T23:52:08.060Z,17.5,Microsoft,Senior Software Engineer - Azure Storage,complete_pass
+ms:eightfold:1970393557000185,2026-12-25T11:13:01.297Z,2026-11-22T15:57:15.604Z,32.8,Microsoft,Cloud Solution Architect - Cloud & AI Applications,complete_pass
+ms:eightfold:1970393557000186,2026-12-25T11:13:01.297Z,2026-11-22T15:57:15.604Z,32.8,Microsoft,Solution Engineer - Cloud & AI Applications,complete_pass
+ms:eightfold:1970393556874276,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Senior & Principal Technical Program Manager,complete_pass
+ms:eightfold:1970393556649786,2026-12-25T11:13:01.297Z,2026-12-07T23:52:08.060Z,17.5,Microsoft,Software Engineer II,complete_pass
+ms:eightfold:1970393557050159,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Unified Foundational Offers Strategy and Operations Lead,complete_pass
+ms:eightfold:1970393557039413,2026-12-25T11:13:01.297Z,2026-11-20T03:13:07.351Z,35.3,Microsoft,Cybersecurity Threat Hunter - Weekend shift,complete_pass
+ms:eightfold:1970393557073315,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Cloud Solution Architect - Cloud & AI Infrastructure,complete_pass
+ms:eightfold:1970393557021545,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Senior Security Engineer and Principal Security Engineer (Services)- Multiple Positions,complete_pass
+ms:eightfold:1970393557075623,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,AI Transformation Program Manager,complete_pass
+ms:eightfold:1970393556972756,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,"Intelligent Optimization Lead, Continuous Improvement",complete_pass
+ms:eightfold:1970393557026008,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393556971513,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,"Senior Software Engineer - AI Infrastructure, System Software",complete_pass
+ms:eightfold:1970393557044837,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Principal Software Engineers (Commerce Platforms),complete_pass
+ms:eightfold:1970393557071349,2026-12-25T11:13:01.297Z,2026-11-20T03:13:07.351Z,35.3,Microsoft,Cybersecurity Threat Hunter,complete_pass
+ms:eightfold:1970393557078604,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Cloud Solution Architect - Cloud & AI Apps,complete_pass
+ms:eightfold:1970393557051193,2026-12-25T11:13:01.297Z,2026-11-20T17:30:27.385Z,34.7,Microsoft,Technical Program Manager,complete_pass
+ms:eightfold:1970393557079415,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Principal Enterprise Cloud Solution Architect - CTJ - Top Secret,complete_pass
+ms:eightfold:1970393557072559,2026-12-25T11:13:01.297Z,2026-12-08T18:48:44.767Z,16.7,Microsoft,Principal Software Engineer,complete_pass
+ms:eightfold:1970393557001503,2026-12-25T11:13:01.297Z,2026-11-22T15:57:15.604Z,32.8,Microsoft,Cloud Solution Architect - Data Security,complete_pass
+ms:eightfold:1970393557073388,2026-12-25T11:13:01.297Z,2026-11-22T15:57:15.604Z,32.8,Microsoft,Solution Engineer - Cloud & AI Infrastructure,complete_pass
+ms:eightfold:1970393556950907,2026-12-25T11:13:01.297Z,2026-11-22T15:57:15.604Z,32.8,Microsoft,"Senior and/or Principal Software Engineer - AI Frameworks Networking, Systems and Tools",complete_pass
+ms:eightfold:1970393556939490,2026-12-25T11:13:01.297Z,2026-11-21T23:36:19.243Z,33.5,Microsoft,AGC Lease Cost Manager,complete_pass
+ms:eightfold:1970393557014931,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Principal Software Engineer - CoreAI,complete_pass
+ms:eightfold:1970393557055918,2026-12-25T11:13:01.297Z,2026-11-21T17:51:43.508Z,33.7,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393557071331,2026-12-25T11:13:01.297Z,2026-11-19T20:33:44.484Z,35.6,Microsoft,Customer Success Account Manager,complete_pass
+ms:eightfold:1970393557076443,2026-12-25T11:13:01.297Z,2026-11-26T19:40:13.680Z,28.6,Microsoft,Partner Account Management -Global Partner Sales,complete_pass
+ms:eightfold:1970393556748026,2026-12-25T11:13:01.297Z,2026-12-08T15:13:06.692Z,16.8,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393557075628,2026-12-25T11:13:01.297Z,2026-12-08T13:53:14.470Z,16.9,Microsoft,Principal Cloud Solution Architect-CTJ-Poly,complete_pass
+ms:eightfold:1970393557055287,2026-12-25T11:13:01.297Z,2026-11-19T21:51:17.575Z,35.6,Microsoft,"Strategic Consulting Executive, Federal Defense - CTJ - Top Secret",complete_pass
+ms:eightfold:1970393557048070,2026-12-25T11:13:01.297Z,2026-11-23T22:05:06.157Z,31.5,Microsoft,Senior Technical Program Manager,complete_pass
+ms:eightfold:1970393557076497,2026-12-25T11:13:01.297Z,2026-12-07T23:52:08.060Z,17.5,Microsoft,"Principal Technical Program Manager, AI Infrastructure",complete_pass
+ms:eightfold:1970393557095884,2026-12-25T11:13:01.297Z,2026-12-07T23:52:08.060Z,17.5,Microsoft,Senior Business Program Manager,complete_pass
+ms:eightfold:1970393557075194,2026-12-25T11:13:01.297Z,2026-12-07T23:52:08.060Z,17.5,Microsoft,Security Operations Engineering M4,complete_pass
+ms:eightfold:1970393557078680,2026-12-25T11:13:01.297Z,2026-12-07T23:52:08.060Z,17.5,Microsoft,"Solution Area Specialist, Clinical Applications",complete_pass
+avature:deloitte:366881,2026-12-25T11:13:01.297Z,2026-11-22T02:50:32.012Z,33.3,Deloitte,"FISCAM Financial Systems Controls Manager, Controllership",unverified_expired
+avature:deloitte:365716,2026-12-25T11:13:01.297Z,2026-11-22T02:50:32.012Z,33.3,Deloitte,Manager,unverified_expired
+avature:deloitte:376061,2026-12-25T11:13:01.297Z,2026-11-22T02:50:32.012Z,33.3,Deloitte,Life Sciences Market Access Manager,unverified_expired
+avature:deloitte:353837,2026-12-25T11:13:01.297Z,2026-11-22T02:50:32.012Z,33.3,Deloitte,Tax Manager - Insurance Tax,unverified_expired
+ashby:elevenlabs:71b1f886-593a-43a3-86db-1ab8e2a83496,2026-12-25T11:13:01.297Z,2026-12-15T11:13:02.627Z,10,ElevenLabs,Public Sector Partnerships - US,complete_scan
+gh:newrelic:5517239008,2026-12-25T11:13:01.297Z,2026-12-21T23:13:03.307Z,3.5,New Relic,Technical Success Manager I - Onboarding & Value Realization (West),complete_scan
+amazon:jobs:10625886,2026-12-25T11:13:01.297Z,2026-12-10T19:12:50.731Z,14.7,Amazon / AWS,"Principal Product Manager, WW Sustainability",complete_pass
+amazon:jobs:10633777,2026-12-25T11:13:01.297Z,2026-12-18T23:13:03.794Z,6.5,Amazon / AWS,"Global AI Alliance Manager, Partner Growth & Strategy, Partner Management, AWS WWCO ISV Ptnr Mgmt - VAR",complete_pass
+amazon:jobs:10591623,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Amazon / AWS,"Global AI Alliance Manager, Partner Growth & Strategy, Partner Management, AWS WWCO ISV Ptnr Mgmt - VAR",complete_pass
+amazon:jobs:10631763,2026-12-25T11:13:01.297Z,2026-12-20T19:12:55.557Z,4.7,Amazon / AWS,Data Center Technician,complete_pass
+amazon:jobs:10620407,2026-12-25T11:13:01.297Z,2026-12-20T19:12:55.557Z,4.7,Amazon / AWS,"AWS Sr. Account Manager, Commercial SSI, Texas",complete_pass
+amazon:jobs:10602414,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Amazon / AWS,"Principal Business Development Manager, Worldwide Public Sector, Amazon Connect, Amazon Connect",complete_pass
+amazon:jobs:10631602,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Amazon / AWS,"Sr. Community Program Manager, WW Sustainability",complete_pass
+amazon:jobs:10627243,2026-12-25T11:13:01.297Z,2026-12-20T19:12:55.557Z,4.7,Amazon / AWS,"Mechatronics & Robotics Technician, AZA5",complete_pass
+amazon:jobs:10566723,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Amazon / AWS,"Head of Digital Marketing, Quick, Integrated Demand Center",complete_pass
+amazon:jobs:10607438,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Amazon / AWS,"Software Development Engineer, Specialist AI Tooling, Specialist Technology Team, AWS Specialist Technology Team (STT)",complete_pass
+amazon:jobs:10607557,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Amazon / AWS,"Senior Program Manager III, SSD - NA Grocery Delivery (SSD-G)",complete_pass
+amazon:jobs:10605012,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"Prime Air Area Manager, Prime Air",complete_pass
+amazon:jobs:10607616,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Amazon / AWS,"Communications Specialist - NA Operations, Operations Internal Communications (OIC)",complete_pass
+amazon:jobs:10609337,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"Area Manager - Boise, ID",complete_pass
+amazon:jobs:10600274,2026-12-25T11:13:01.297Z,2026-11-22T23:39:07.041Z,32.5,Amazon / AWS,"Construction Technical Project Manager, GIS Construction Team",complete_pass
+amazon:jobs:10604200,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"Buyer, One - MHS ",complete_pass
+amazon:jobs:10596899,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"Software Development Engineer, Provisioning - Amazon Leo",complete_pass
+amazon:jobs:10597768,2026-12-25T11:13:01.297Z,2026-11-21T20:30:03.357Z,33.6,Amazon / AWS,"Data Engineer II, Eva Trust Dev Team",complete_pass
+amazon:jobs:10604980,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"NW Deployment Planner I, GND - Network Deployment Planning - Scaling",complete_pass
+amazon:jobs:10601769,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"IT Application Engineer I, Amazon Leo, ALM365, Amazon Leo",complete_pass
+amazon:jobs:10591972,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"Software Development Engineer, AWS Context",complete_pass
+amazon:jobs:10589450,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"Electrical Integration Leader - Power Distribution & Infrastructure, OMHS ",complete_pass
+amazon:jobs:10600478,2026-12-25T11:13:01.297Z,2026-11-21T20:30:03.357Z,33.6,Amazon / AWS,"Software Development Engineer, ML Symphony, ML-Symphony",complete_pass
+amazon:jobs:10587677,2026-12-25T11:13:01.297Z,2026-11-21T20:30:03.357Z,33.6,Amazon / AWS,"Software Development Engineer, Tax Central AI Engineering",complete_pass
+amazon:jobs:10585686,2026-12-25T11:13:01.297Z,2026-11-21T20:30:03.357Z,33.6,Amazon / AWS,"Principal Account Executive, Americas Sales, Amazon Leo",complete_pass
+amazon:jobs:10594536,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Amazon / AWS,"Principal Solutions Architect, FSI, AWS US FSI",complete_pass
+amazon:jobs:10584670,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Amazon / AWS,"Software Development Engineer II, Amazon Vulnerability Management Service (AVMS)",complete_pass
+amazon:jobs:10584443,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Amazon / AWS,"Product Designer, AWS Field Experience",complete_pass
+amazon:jobs:10600764,2026-12-25T11:13:01.297Z,2026-11-19T19:34:22.449Z,35.7,Amazon / AWS,"HR Business Partner, AMXL",complete_pass
+amazon:jobs:10579349,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Amazon / AWS,Transportation Operations Manager,complete_pass
+amazon:jobs:10585490,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,EHS Specialist,complete_pass
+amazon:jobs:10576380,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Amazon / AWS,Transportation Operations Manager,complete_pass
+amazon:jobs:10574837,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Amazon / AWS,Data Scientist II - AMZ10564056,complete_pass
+amazon:jobs:10581080,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"Sr. Software Development Engineer, EDS Device Software",complete_pass
+amazon:jobs:10572549,2026-12-25T11:13:01.297Z,2026-12-20T21:48:51.270Z,4.6,Amazon / AWS,"Area Maintenance Manager, Reliability Maintenance and Engineering (RME)",complete_pass
+amazon:jobs:10579146,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Amazon / AWS,HR Business Partner ,complete_pass
+cisco:splunk:CISCISGLOBAL2029751EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,Business Analyst,unverified_expired
+cisco:splunk:CISCISGLOBAL2019195EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,Staff Software Engineer,unverified_expired
+cisco:splunk:CISCISGLOBAL2029026EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,"Director, Product Marketing – Data Center Networking",unverified_expired
+cisco:splunk:CISCISGLOBAL2021020EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,UI Desktop macOS and IOS Engineer Hybird,unverified_expired
+cisco:splunk:CISCISGLOBAL2026303EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,Hardware Engineer Hybrid,unverified_expired
+cisco:splunk:CISCISGLOBAL2027092EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,Hardware Security Technical Leader CSDL Hybrid,unverified_expired
+cisco:splunk:CISCISGLOBAL2027087EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,Hardware Security Technical Leader - Hyperscaler Hybrid,unverified_expired
+cisco:splunk:CISCISGLOBAL2026304EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,Hardware Security Engineer - Hyperscaler Security Hybrid,unverified_expired
+cisco:splunk:CISCISGLOBAL2028795EXTERNALENGLOBAL,2026-12-25T11:13:01.297Z,2026-11-20T01:50:20.284Z,35.4,Splunk,"Engineering Manager, Cloud Security Engineering",unverified_expired
+orc:oracle:354137,2026-12-25T11:13:01.297Z,2026-12-16T15:12:54.599Z,8.8,Oracle,Security Product Management Architect,complete_pass
+orc:oracle:353407,2026-12-25T11:13:01.297Z,2026-12-10T02:20:25.575Z,15.4,Oracle,Senior Site Reliability Engineer,complete_pass
+orc:oracle:352991,2026-12-25T11:13:01.297Z,2026-12-09T11:12:57.473Z,16,Oracle,"Senior Engineer, OCI Object Storage",complete_pass
+orc:oracle:352705,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Oracle,Senior Data Center Design Manager,complete_pass
+orc:oracle:352711,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Oracle,Senior Data Center Design Manager,complete_pass
+orc:oracle:352708,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Oracle,Senior Data Center Design Manager,complete_pass
+orc:oracle:352706,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Oracle,Senior Data Center Design Manager,complete_pass
+orc:oracle:352710,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Oracle,Senior Data Center Design Manager,complete_pass
+orc:oracle:352709,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Oracle,Senior Data Center Design Manager,complete_pass
+orc:oracle:352712,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Oracle,Principal Data Center Design Manager,complete_pass
+orc:oracle:352714,2026-12-25T11:13:01.297Z,2026-12-17T11:12:51.763Z,8,Oracle,Principal Data Center Design Manager,complete_pass
+orc:oracle:352092,2026-12-25T11:13:01.297Z,2026-12-06T18:46:18.494Z,18.7,Oracle,"Director, Network Development",complete_pass
+orc:oracle:350483,2026-12-25T11:13:01.297Z,2026-11-25T04:15:57.751Z,30.3,Oracle,"Supervisor, Customer Service",complete_pass
+google:careers:117946045005996742,2026-12-25T11:13:01.297Z,2026-11-22T02:50:32.012Z,33.3,Google,"Staff Manufacturing Test Development Engineer, Platforms Infrastructure",complete_pass
+google:careers:139610822119695046,2026-12-25T11:13:01.297Z,2026-11-21T20:30:03.357Z,33.6,Google,"Senior UX Designer, Agentic Seller Experiences",complete_pass
+google:careers:134133647895601862,2026-12-25T11:13:01.297Z,2026-11-26T17:02:37.856Z,28.8,Google,"Program Manager, Customer Stories, Cloud Learning Services",complete_pass
+google:careers:77851253987517126,2026-12-25T11:13:01.297Z,2026-11-20T03:13:07.351Z,35.3,Google,"Senior Product Marketing Manager, Gemini for Knowledge Work",complete_pass
+google:careers:143605210424451782,2026-12-25T11:13:01.297Z,2026-11-20T03:13:07.351Z,35.3,Google,"Enablement Leader, Google Public Sector",complete_pass
+google:careers:86633047989854918,2026-12-25T11:13:01.297Z,2026-12-03T01:01:20.817Z,22.4,Google,"Security Engineer, Data Center Network Device Security",complete_pass
+google:careers:79472586961887942,2026-12-25T11:13:01.297Z,2026-11-22T02:50:32.012Z,33.3,Google,"Research Engineer, Benchmarking, Robotics, DeepMind",complete_pass
+google:careers:135614990705926854,2026-12-25T11:13:01.297Z,2026-11-20T17:30:27.385Z,34.7,Google,"Strategy and Operations Lead, Payments Partnerships, K&amp;I",complete_pass
+google:careers:130662034420179654,2026-12-25T11:13:01.297Z,2026-11-20T14:15:48.136Z,34.9,Google,"Strategy and Operations Manager, AI Futures Fund",complete_pass
+google:careers:89167015343727302,2026-12-25T11:13:01.297Z,2026-11-20T14:15:48.136Z,34.9,Google,"Manager, Systems Development Engineer",complete_pass
+google:careers:127897174993183430,2026-12-25T11:13:01.297Z,2026-11-22T02:50:32.012Z,33.3,Google,"Physical Design Lead, TPU, ASIC",complete_pass
+google:careers:125813288268112582,2026-12-25T11:13:01.297Z,2026-11-20T04:50:02.629Z,35.3,Google,"Security Engineer II, Core, Enterprise Access Security Engineering",complete_pass
+google:careers:118641623549518534,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Google,"Technical Program Manager, Logistics Solutions",complete_pass
+google:careers:97079529440191174,2026-12-25T11:13:01.297Z,2026-12-18T11:12:59.766Z,7,Google,"Logistics Operations Manager, Google Cloud Logistics",complete_pass
+google:careers:141001183564047046,2026-12-25T11:13:01.297Z,2026-12-03T01:01:20.817Z,22.4,Google,AI and Tooling Lead,complete_pass
+google:careers:128423357879067334,2026-12-25T11:13:01.297Z,2026-11-20T03:13:07.351Z,35.3,Google,"Senior Staff Software Engineer, AI Telemetry and Developer Intelligence",complete_pass
+google:careers:105695149010363078,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Google,Senior Staff UX Model Designer,complete_pass
+google:careers:131749863736910534,2026-12-25T11:13:01.297Z,2026-11-21T21:58:58.541Z,33.6,Google,"Group Product Manager, YouTube Live Discovery Lead",complete_pass
