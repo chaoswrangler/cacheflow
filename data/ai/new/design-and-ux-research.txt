@@ -1,5 +1,6 @@
 # Cache Flow: Design & UX research (AI, engineering & data)
-# 1 open roles first found 24 hours before 2026-12-25 15:35 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-25 19:32 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Brand Designer | Baseten | San Francisco | hybrid | base $190,000–$240,000 | category: Design & UX research | level: Mid | posted 2026-12-24 | found 2026-12-25 | skills: Observability, RevOps & CRM, Product marketing, Launches, Demand generation, Brand, Program management, AI / ML (general) | https://jobs.ashbyhq.com/baseten/49ca4009-751f-456d-8506-16190e4b5ff7
+Principal Product Designer - CTJ - Secret | Microsoft | US; United States, Multiple Locations, Multiple L | onsite | pay not stated | category: Design & UX research | level: Lead/principal | posted 2026-11-06 | found 2026-12-25 | req 200063867 | https://apply.careers.microsoft.com/careers/job/1970393557047361

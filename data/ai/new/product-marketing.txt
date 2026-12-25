@@ -1,5 +1,5 @@
 # Cache Flow: Product marketing (Marketing & GTM)
-# 2 open roles first found 24 hours before 2026-12-25 15:35 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-25 19:32 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Product Marketing Manager | Brex | San Francisco, California, United States; Remote | remote | pay $165,884–$207,355 | category: Product marketing, Brand, content & communications | level: Senior | first published 2026-12-24 | found 2026-12-24 | req JR101622 | skills: SaaS / B2B, Account management & expansion, Alliances & co-sell, Technology ecosystem & integrations, Go-to-market strategy, Product marketing, Positioning & messaging, Launches | https://www.brex.com/careers/8999765002?gh_jid=8999765002

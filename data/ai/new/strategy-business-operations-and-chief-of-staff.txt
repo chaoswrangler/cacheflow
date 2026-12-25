@@ -1,5 +1,5 @@
 # Cache Flow: Strategy, business operations & chief of staff (Strategy & business operations)
-# 10 open roles first found 24 hours before 2026-12-25 15:35 (UTC). Updated after each collection, about 4 times a day.
+# 10 open roles first found 24 hours before 2026-12-25 19:32 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Operations Manager | Amazon / AWS | Amarillo, Texas, USA | onsite | base $91,000–$136,500 | category: Strategy, business operations & chief of staff | level: Mid | posted 2026-12-22 | found 2026-12-25 | req 10634910 | skills: Forecasting & deal desk, Launches, Customer success & adoption, 0→1 incubation, Financial services, Pharma & life sciences, Webinars & events | https://www.amazon.jobs/en/jobs/10634910/operations-manager
