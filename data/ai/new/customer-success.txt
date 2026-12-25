@@ -1,5 +1,5 @@
 # Cache Flow: Customer success (Sales & customer success)
-# 4 open roles first found 24 hours before 2026-12-25 11:38 (UTC). Updated after each collection, about 4 times a day.
+# 4 open roles first found 24 hours before 2026-12-25 15:35 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Manager, Enterprise Customer Success | Brex | Vancouver, British Columbia, Canada; Remote +3 more | remote | pay not stated | category: Customer success | level: Lead/principal | first published 2026-12-24 | found 2026-12-24 | req JR101623 | skills: Pipeline & revenue, Account management & expansion, Forecasting & deal desk, RevOps & CRM, Territory & account planning, Executive & C-suite selling, Sales enablement, Customer success & adoption | https://www.brex.com/careers/8999727002?gh_jid=8999727002

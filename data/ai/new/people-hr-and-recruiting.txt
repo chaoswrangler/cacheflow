@@ -1,5 +1,5 @@
 # Cache Flow: People, HR & recruiting (Corporate functions)
-# 4 open roles first found 24 hours before 2026-12-25 11:38 (UTC). Updated after each collection, about 4 times a day.
+# 4 open roles first found 24 hours before 2026-12-25 15:35 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Recruiter, Amazon University Talent Acquisition | Amazon / AWS | Seattle, Washington, USA | onsite | base $80,200–$99,100 | category: People, HR & recruiting | level: Mid | posted 2026-12-24 | found 2026-12-24 | req 10636534 | skills: Customer success & adoption, Product management, Program management, Financial services, MBA / business strategy, Executive advisory, Cross-functional leadership, Webinars & events | https://www.amazon.jobs/en/jobs/10636534/recruiter-amazon-university-talent-acquisition
