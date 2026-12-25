@@ -6362,7 +6362,7 @@
    ]
   },
   "channel3": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:channel3=404",
@@ -6374,7 +6374,7 @@
    ]
   },
   "ghosteye": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:ghosteye=404",
@@ -6383,7 +6383,7 @@
    ]
   },
   "solva": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:solva=404",
@@ -6395,7 +6395,7 @@
    ]
   },
   "manufact": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:manufact=404",
@@ -6404,7 +6404,7 @@
    ]
   },
   "autosana": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:autosana=404",
@@ -6413,7 +6413,7 @@
    ]
   },
   "socratixai": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:socratixai=404",
@@ -6434,7 +6434,7 @@
    ]
   },
   "nautilus": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:nautilus=404",
@@ -6457,7 +6457,7 @@
    ]
   },
   "fleetline": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:fleetline=404",
@@ -6466,7 +6466,7 @@
    ]
   },
   "magnetic": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:magnetic=404",
@@ -6485,7 +6485,7 @@
    ]
   },
   "vulcantechnologies": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:vulcantechnologies=404",
@@ -6499,7 +6499,7 @@
    ]
   },
   "nosolabs": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:nosolabs=404",
@@ -6548,7 +6548,7 @@
    ]
   },
   "aircapsai": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:aircapsai=404",
@@ -6569,7 +6569,7 @@
    ]
   },
   "hyperspell": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:hyperspell=404",
@@ -6585,16 +6585,16 @@
    ]
   },
   "wardstone": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
-    "ashby:wardstone=404",
+    "ashby:wardstone=0 jobs",
     "greenhouse:wardstone=404",
     "lever:wardstone=404"
    ]
   },
   "semble": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:semble=404",
@@ -6613,7 +6613,7 @@
    ]
   },
   "allusai": {
-   "at": "2026-11-24T20:42:14.987Z",
+   "at": "2026-12-25T02:46:18.436Z",
    "result": "not_found",
    "tried": [
     "ashby:allusai=404",
@@ -7830,7 +7830,7 @@
    ]
   }
  },
- "updated_at": "2026-12-24T22:11:12.779Z",
+ "updated_at": "2026-12-25T02:46:18.436Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
