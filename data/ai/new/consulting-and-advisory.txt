@@ -1,5 +1,5 @@
 # Cache Flow: Consulting & advisory (Consulting & advisory)
-# 17 open roles first found 24 hours before 2026-12-25 03:10 (UTC). Updated after each collection, about 4 times a day.
+# 17 open roles first found 24 hours before 2026-12-25 04:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Associate Delivery Consultant – AIML, ProServe A2C Delivery, A2C ProServe Shared Delivery (SDT) | Amazon / AWS | Arlington, Virginia, USA | onsite | base $108,000–$185,000 | category: Consulting & advisory | level: Entry/associate | posted 2026-12-24 | found 2026-12-24 | req 10637372 | skills: Scripting (Python / PowerShell), AWS, Infrastructure as code, Hyperscaler partnerships, Pre-sales / solutions, Customer success & adoption, Professional services & delivery, 0→1 incubation | https://www.amazon.jobs/en/jobs/10637372/associate-delivery-consultant-aiml-proserve-a2c-delivery-a2c-proserve-shared-delivery-sdt

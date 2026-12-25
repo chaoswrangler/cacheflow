@@ -1,5 +1,5 @@
 # Cache Flow: Security engineering & architecture (Security practitioners)
-# 5 open roles first found 24 hours before 2026-12-25 03:10 (UTC). Updated after each collection, about 4 times a day.
+# 5 open roles first found 24 hours before 2026-12-25 04:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Enterprise Security Engineer | Chime | San Francisco, CA, USA; San Francisco, California, United States | onsite | base $130,000–$180,000 | category: Security engineering & architecture | level: Senior | first published 2026-12-24 | found 2026-12-24 | req R-103075 | skills: SOC operations, Incident response, Scripting (Python / PowerShell), Identity & access, Endpoint security, Data security / DLP, Mobile security, AI security | https://boards.greenhouse.io/chime/jobs/8987748002?gh_jid=8987748002

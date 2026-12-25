@@ -1,5 +1,5 @@
 # Cache Flow: Sales enablement & training (Learning & enablement)
-# 3 open roles first found 24 hours before 2026-12-25 03:10 (UTC). Updated after each collection, about 4 times a day.
+# 3 open roles first found 24 hours before 2026-12-25 04:29 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Software Dev Engineer III, SageMaker Training | Amazon / AWS | Santa Clara, California, USA | onsite | base $193,300–$261,500 | category: Sales enablement & training | level: Senior | posted 2026-12-24 | found 2026-12-24 | req 10632593 | skills: APIs & platforms, Customer success & adoption, Product management, AI / ML (general), Generative AI / LLMs, Agents & agentic workflows, Financial services, Operating model & BizOps | https://www.amazon.jobs/en/jobs/10632593/software-dev-engineer-iii-sagemaker-training
