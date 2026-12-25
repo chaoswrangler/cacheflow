@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-25T19:13:02.229Z",
+ "updated_at": "2026-12-25T23:12:59.048Z",
  "employers": [
   {
    "employer": "Slash",
@@ -10439,6 +10439,36 @@
      "verification": {
       "status": "auto_discovered",
       "method": "Seed probe 2026-12-25: board reachable with 1 postings; ownership: linked from revion.inc.",
+      "date": "2026-12-25"
+     }
+    }
+   ]
+  },
+  {
+   "employer": "GatherHQ",
+   "sector": "AI",
+   "vertical": "",
+   "tier": "core",
+   "type": "growth",
+   "discovered": true,
+   "size": 9,
+   "size_source": "YC directory team size",
+   "seed_source": "yc",
+   "seed_url": "https://www.ycombinator.com/companies/gatherhq",
+   "careers_url": "https://www.gatherhq.com",
+   "careers_url_verified": false,
+   "notes": [
+    "Found automatically from the Y Combinator directory seed list."
+   ],
+   "sources": [
+    {
+     "id": "ashby:gather",
+     "ats": "ashby",
+     "slug": "gather",
+     "board_url": "https://jobs.ashbyhq.com/gather",
+     "verification": {
+      "status": "auto_discovered",
+      "method": "Seed probe 2026-12-25: board reachable with 3 postings; ownership: linked from gatherhq.com.",
       "date": "2026-12-25"
      }
     }

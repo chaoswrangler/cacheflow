@@ -7020,7 +7020,7 @@
    ]
   },
   "minicor": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:minicor=404",
@@ -7029,7 +7029,7 @@
    ]
   },
   "aseonlabs": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:aseonlabs=404",
@@ -7043,7 +7043,7 @@
    ]
   },
   "tasklet": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:tasklet=404",
@@ -7052,7 +7052,7 @@
    ]
   },
   "biostackplatforms": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:biostackplatforms=404",
@@ -7066,7 +7066,7 @@
    ]
   },
   "runtime": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:runtime=404",
@@ -7078,7 +7078,7 @@
    ]
   },
   "asendiaai": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:asendiaai=404",
@@ -7092,7 +7092,7 @@
    ]
   },
   "manicule": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:manicule=404",
@@ -7101,7 +7101,7 @@
    ]
   },
   "astraea": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:astraea=404",
@@ -7113,7 +7113,7 @@
    ]
   },
   "intelligencefactory": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:intelligencefactory=404",
@@ -7125,7 +7125,7 @@
    ]
   },
   "edgerun": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:edgerun=404",
@@ -7134,7 +7134,7 @@
    ]
   },
   "torus": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:torus=404",
@@ -7146,7 +7146,7 @@
    ]
   },
   "pango": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:pango=404",
@@ -7155,7 +7155,7 @@
    ]
   },
   "lemonlime": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:lemonlime=404",
@@ -7164,7 +7164,7 @@
    ]
   },
   "pluto": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:pluto=404",
@@ -7176,7 +7176,7 @@
    ]
   },
   "nori": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:nori=404",
@@ -7188,19 +7188,14 @@
    ]
   },
   "ooakdata": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
-    "ashby:ooakdata=404",
-    "greenhouse:ooakdata=404",
-    "lever:ooakdata=404",
-    "ashby:ooak-data=404",
-    "greenhouse:ooak-data=404",
-    "lever:ooak-data=404"
+    "workable:j=404"
    ]
   },
   "hopaero": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:hopaero=404",
@@ -7212,7 +7207,7 @@
    ]
   },
   "voyager": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:voyager=404",
@@ -7221,7 +7216,7 @@
    ]
   },
   "runtimesi": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:runtimesi=404",
@@ -7235,7 +7230,7 @@
    ]
   },
   "heliosintelligence": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:heliosintelligence=404",
@@ -7249,7 +7244,7 @@
    ]
   },
   "orcaaerospace": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:orcaaerospace=404",
@@ -7261,7 +7256,7 @@
    ]
   },
   "ignitionbenefits": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:ignitionbenefits=404",
@@ -7273,12 +7268,10 @@
    ]
   },
   "gatherhq": {
-   "at": "2026-11-25T19:14:28.472Z",
-   "result": "not_found",
+   "at": "2026-12-25T23:12:59.048Z",
+   "result": "ashby:gather",
    "tried": [
-    "ashby:gatherhq=404",
-    "greenhouse:gatherhq=404",
-    "lever:gatherhq=404"
+    "ashby:gather=3 jobs"
    ]
   },
   "fireblocks": {
@@ -7289,7 +7282,7 @@
    ]
   },
   "upwind": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:upwind=404",
@@ -7313,10 +7306,10 @@
    ]
   },
   "savvy": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
-    "ashby:savvy=32 jobs (rejected: postings don't name the company or its domain)",
+    "ashby:savvy=38 jobs (rejected: postings don't name the company or its domain)",
     "greenhouse:savvy=404",
     "lever:savvy=404"
    ]
@@ -7329,7 +7322,7 @@
    ]
   },
   "avalor": {
-   "at": "2026-11-25T19:14:28.472Z",
+   "at": "2026-12-25T23:12:59.048Z",
    "result": "not_found",
    "tried": [
     "ashby:avalor=404",
@@ -7828,10 +7821,10 @@
    ]
   }
  },
- "updated_at": "2026-12-25T19:13:02.229Z",
+ "updated_at": "2026-12-25T23:12:59.048Z",
  "progress": {
   "seeds": 828,
   "checked": 843,
-  "found": 346
+  "found": 347
  }
 }
