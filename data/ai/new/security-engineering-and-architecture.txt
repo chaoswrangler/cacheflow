@@ -1,5 +1,5 @@
 # Cache Flow: Security engineering & architecture (Security practitioners)
-# 1 open roles first found 24 hours before 2026-12-25 23:37 (UTC). Updated after each collection, about 4 times a day.
+# 0 open roles first found 24 hours before 2026-12-26 11:35 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Security Engineer | Cisco | Research Triangle Park, North Carolina, Unite; Atlanta, Georgia, United States of America | onsite | pay $107,800–$157,400 | category: Security engineering & architecture | level: Mid | posted 2026-12-24 | found 2026-12-25 | req 2032901 | skills: Scripting (Python / PowerShell), SQL, Identity & access, CIEM & entitlements, APIs & platforms, Pipeline & revenue, Customer success & adoption, AI / ML (general) | https://careers.cisco.com/global/en/job/2032901
+
