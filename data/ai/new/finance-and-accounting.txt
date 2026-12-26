@@ -1,5 +1,6 @@
 # Cache Flow: Finance & accounting (Corporate functions)
-# 1 open roles first found 24 hours before 2026-12-26 11:35 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-26 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Senior Manager, Trucking Procurement | Flexport | Atlanta, Georgia, United States; Atlanta, Georgia, United States | onsite | pay not stated | category: Finance & accounting | level: Lead/principal | first published 2026-12-26 | found 2026-12-26 | req P-12779 | skills: Privacy, GRC & compliance, Complex deals & negotiation, Pricing & packaging, RFPs & security questionnaires, Customer success & adoption, Financial services, P&L & business cases | https://job-boards.greenhouse.io/flexport/jobs/8466481
+Finance Manager - Revenue Accounting Deals Lead | Microsoft | Redmond, WA, US; Reno, NV, US +4 more | onsite | pay not stated | category: Finance & accounting | level: Lead/principal | posted 2026-12-22 | found 2026-12-26 | req 200070970 | https://apply.careers.microsoft.com/careers/job/1970393557136558

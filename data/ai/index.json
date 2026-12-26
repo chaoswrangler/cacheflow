@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T11:35:06.782Z",
+ "generated_at": "2026-12-26T15:34:21.000Z",
  "window_hours": 24,
  "files": [
   {
@@ -14,7 +14,7 @@
    "category": "tpm",
    "label": "Program & project management (Product & program management)",
    "file": "data/ai/new/program-and-project-management.txt",
-   "roles": 5,
+   "roles": 4,
    "part": 1,
    "parts": 1
   },
@@ -174,7 +174,7 @@
    "category": "eng",
    "label": "Software & infrastructure engineering (AI, engineering & data)",
    "file": "data/ai/new/software-and-infrastructure-engineering.txt",
-   "roles": 6,
+   "roles": 4,
    "part": 1,
    "parts": 1
   },
@@ -182,7 +182,7 @@
    "category": "data",
    "label": "Data & analytics (AI, engineering & data)",
    "file": "data/ai/new/data-and-analytics.txt",
-   "roles": 1,
+   "roles": 2,
    "part": 1,
    "parts": 1
   },
@@ -206,7 +206,7 @@
    "category": "finance",
    "label": "Finance & accounting (Corporate functions)",
    "file": "data/ai/new/finance-and-accounting.txt",
-   "roles": 1,
+   "roles": 2,
    "part": 1,
    "parts": 1
   },
@@ -214,7 +214,7 @@
    "category": "people",
    "label": "People, HR & recruiting (Corporate functions)",
    "file": "data/ai/new/people-hr-and-recruiting.txt",
-   "roles": 2,
+   "roles": 3,
    "part": 1,
    "parts": 1
   },
@@ -230,7 +230,7 @@
    "category": "other",
    "label": "Other roles (Corporate functions)",
    "file": "data/ai/new/other-roles.txt",
-   "roles": 108,
+   "roles": 114,
    "part": 1,
    "parts": 1
   }

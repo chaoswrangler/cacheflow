@@ -1,5 +1,5 @@
 # Cache Flow: Sales & account management (Sales & customer success)
-# 4 open roles first found 24 hours before 2026-12-26 11:35 (UTC). Updated after each collection, about 4 times a day.
+# 4 open roles first found 24 hours before 2026-12-26 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Director, Security Sales Programs | Microsoft | US; United States, Multiple Locations, Multiple L | onsite | pay not stated | category: Sales & account management | level: Director/head | posted 2026-12-22 | found 2026-12-25 | req 200071857 | https://apply.careers.microsoft.com/careers/job/1970393557140421

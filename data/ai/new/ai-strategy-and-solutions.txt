@@ -1,5 +1,5 @@
 # Cache Flow: AI strategy & solutions (AI, engineering & data)
-# 3 open roles first found 24 hours before 2026-12-26 11:35 (UTC). Updated after each collection, about 4 times a day.
+# 3 open roles first found 24 hours before 2026-12-26 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Cloud Solution Architect - Cloud & AI Applications | Microsoft | US; United States, Multiple Locations, Multiple L | onsite | pay not stated | category: Sales & solutions engineering, AI strategy & solutions | level: Mid | posted 2026-12-18 | found 2026-12-25 | req 200068885 | skills: Pre-sales / solutions, AI / ML (general) | https://apply.careers.microsoft.com/careers/job/1970393557096761

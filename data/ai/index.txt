@@ -1,8 +1,8 @@
-# Cache Flow new-roles files, 2026-12-26 11:35 UTC
+# Cache Flow new-roles files, 2026-12-26 15:34 UTC
 # Roles first found in the last 24 hours, one file per job category. Paths are relative to the site address.
-data/ai/new-roles.csv | All categories in one CSV table | 145 roles
+data/ai/new-roles.csv | All categories in one CSV table | 151 roles
 data/ai/new/product-management.txt | Product management (Product & program management) | 2 roles
-data/ai/new/program-and-project-management.txt | Program & project management (Product & program management) | 5 roles
+data/ai/new/program-and-project-management.txt | Program & project management (Product & program management) | 4 roles
 data/ai/new/product-marketing.txt | Product marketing (Marketing & GTM) | 0 roles
 data/ai/new/brand-content-and-communications.txt | Brand, content & communications (Marketing & GTM) | 1 roles
 data/ai/new/demand-generation-and-growth.txt | Demand generation & growth (Marketing & GTM) | 1 roles
@@ -22,11 +22,11 @@ data/ai/new/security-engineering-and-architecture.txt | Security engineering & a
 data/ai/new/grc-risk-and-privacy.txt | GRC, risk & privacy (Security practitioners) | 0 roles
 data/ai/new/ai-strategy-and-solutions.txt | AI strategy & solutions (AI, engineering & data) | 3 roles
 data/ai/new/ml-engineering-and-research.txt | ML engineering & research (AI, engineering & data) | 2 roles
-data/ai/new/software-and-infrastructure-engineering.txt | Software & infrastructure engineering (AI, engineering & data) | 6 roles
-data/ai/new/data-and-analytics.txt | Data & analytics (AI, engineering & data) | 1 roles
+data/ai/new/software-and-infrastructure-engineering.txt | Software & infrastructure engineering (AI, engineering & data) | 4 roles
+data/ai/new/data-and-analytics.txt | Data & analytics (AI, engineering & data) | 2 roles
 data/ai/new/design-and-ux-research.txt | Design & UX research (AI, engineering & data) | 2 roles
 data/ai/new/customer-support.txt | Customer support (Corporate functions) | 0 roles
-data/ai/new/finance-and-accounting.txt | Finance & accounting (Corporate functions) | 1 roles
-data/ai/new/people-hr-and-recruiting.txt | People, HR & recruiting (Corporate functions) | 2 roles
+data/ai/new/finance-and-accounting.txt | Finance & accounting (Corporate functions) | 2 roles
+data/ai/new/people-hr-and-recruiting.txt | People, HR & recruiting (Corporate functions) | 3 roles
 data/ai/new/legal-policy-and-government-affairs.txt | Legal, policy & government affairs (Corporate functions) | 1 roles
-data/ai/new/other-roles.txt | Other roles (Corporate functions) | 108 roles
+data/ai/new/other-roles.txt | Other roles (Corporate functions) | 114 roles
