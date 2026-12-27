@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:34:56.665Z",
+ "generated_at": "2026-12-27T23:32:17.015Z",
  "window_hours": 24,
  "files": [
   {
@@ -62,7 +62,7 @@
    "category": "sales",
    "label": "Sales & account management (Sales & customer success)",
    "file": "data/ai/new/sales-and-account-management.txt",
-   "roles": 4,
+   "roles": 3,
    "part": 1,
    "parts": 1
   },
@@ -110,7 +110,7 @@
    "category": "strategy",
    "label": "Strategy, business operations & chief of staff (Strategy & business operations)",
    "file": "data/ai/new/strategy-business-operations-and-chief-of-staff.txt",
-   "roles": 14,
+   "roles": 15,
    "part": 1,
    "parts": 1
   },
@@ -158,7 +158,7 @@
    "category": "ai",
    "label": "AI strategy & solutions (AI, engineering & data)",
    "file": "data/ai/new/ai-strategy-and-solutions.txt",
-   "roles": 1,
+   "roles": 0,
    "part": 1,
    "parts": 1
   },
@@ -174,7 +174,7 @@
    "category": "eng",
    "label": "Software & infrastructure engineering (AI, engineering & data)",
    "file": "data/ai/new/software-and-infrastructure-engineering.txt",
-   "roles": 8,
+   "roles": 10,
    "part": 1,
    "parts": 1
   },
@@ -214,7 +214,7 @@
    "category": "people",
    "label": "People, HR & recruiting (Corporate functions)",
    "file": "data/ai/new/people-hr-and-recruiting.txt",
-   "roles": 4,
+   "roles": 2,
    "part": 1,
    "parts": 1
   },
@@ -222,7 +222,7 @@
    "category": "legal",
    "label": "Legal, policy & government affairs (Corporate functions)",
    "file": "data/ai/new/legal-policy-and-government-affairs.txt",
-   "roles": 4,
+   "roles": 3,
    "part": 1,
    "parts": 1
   },
@@ -230,7 +230,7 @@
    "category": "other",
    "label": "Other roles (Corporate functions)",
    "file": "data/ai/new/other-roles.txt",
-   "roles": 139,
+   "roles": 137,
    "part": 1,
    "parts": 1
   }

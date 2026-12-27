@@ -1,5 +1,5 @@
 # Cache Flow: Data & analytics (AI, engineering & data)
-# 2 open roles first found 24 hours before 2026-12-27 19:34 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-27 23:32 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Tech Risk and Controls Lead - Citizen Development Governance & Analytics | JPMorgan Chase | Plano, TX, United States | onsite | pay not stated | category: GRC, risk & privacy, Data & analytics | level: Lead/principal | posted 2026-12-23 | found 2026-12-27 | req 210816403 | skills: Cybersecurity (general), Data security / DLP, GRC & compliance, Cyber risk & quantification, Audit, Pipeline & revenue, Agile delivery, AI / ML (general) | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816403
