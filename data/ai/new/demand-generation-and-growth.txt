@@ -1,5 +1,5 @@
 # Cache Flow: Demand generation & growth (Marketing & GTM)
-# 2 open roles first found 24 hours before 2026-12-27 15:34 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-27 19:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 JPMorgan Wealth Management – Growth Strategy & Execution - Vice President, Enterprise Initiatives | JPMorgan Chase | New York, NY, United States | onsite | pay not stated | category: Demand generation & growth, Strategy, business operations & chief of staff | level: VP & executive | posted 2026-12-23 | found 2026-12-27 | req 210819718 | skills: Pricing & packaging, Competitive intelligence, Customer success & adoption, Product strategy & roadmap, AI / ML (general), Agents & agentic workflows, Financial services, MBA / business strategy | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819718
