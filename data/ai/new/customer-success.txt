@@ -1,5 +1,5 @@
 # Cache Flow: Customer success (Sales & customer success)
-# 2 open roles first found 24 hours before 2026-12-27 11:32 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2026-12-27 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Sr. Cloud Technical Account Manager - Financial Services, ES - SI - Financial Services | Amazon / AWS | New York, New York, USA | onsite | base $169,000–$228,600 | category: Customer success, Finance & accounting | level: Senior | posted 2026-12-27 | found 2026-12-27 | req 10591099 | skills: OT / IoT security, AWS, Market research & segmentation, Customer success & adoption, Technical account management, Customer discovery, AI / ML (general), Generative AI / LLMs | https://www.amazon.jobs/en/jobs/10591099/sr-cloud-technical-account-manager-financial-services-es-si-financial-services

@@ -1,5 +1,5 @@
 # Cache Flow: Software & infrastructure engineering (AI, engineering & data)
-# 7 open roles first found 24 hours before 2026-12-27 11:32 (UTC). Updated after each collection, about 4 times a day.
+# 7 open roles first found 24 hours before 2026-12-27 15:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 DevOps Software Engineer III - CI/CD Release Automation | JPMorgan Chase | Palo Alto, CA, United States | onsite | pay not stated | category: Software & infrastructure engineering | level: Senior | posted 2026-12-25 | found 2026-12-27 | req 210819919 | skills: Agile delivery, Automation | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819919

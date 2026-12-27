@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T11:32:21.797Z",
+ "generated_at": "2026-12-27T15:34:14.299Z",
  "window_hours": 24,
  "files": [
   {
@@ -14,7 +14,7 @@
    "category": "tpm",
    "label": "Program & project management (Product & program management)",
    "file": "data/ai/new/program-and-project-management.txt",
-   "roles": 2,
+   "roles": 1,
    "part": 1,
    "parts": 1
   },
@@ -62,7 +62,7 @@
    "category": "sales",
    "label": "Sales & account management (Sales & customer success)",
    "file": "data/ai/new/sales-and-account-management.txt",
-   "roles": 6,
+   "roles": 5,
    "part": 1,
    "parts": 1
   },
@@ -126,7 +126,7 @@
    "category": "threat",
    "label": "Threat intelligence & research (Security practitioners)",
    "file": "data/ai/new/threat-intelligence-and-research.txt",
-   "roles": 1,
+   "roles": 2,
    "part": 1,
    "parts": 1
   },
@@ -166,7 +166,7 @@
    "category": "mleng",
    "label": "ML engineering & research (AI, engineering & data)",
    "file": "data/ai/new/ml-engineering-and-research.txt",
-   "roles": 1,
+   "roles": 2,
    "part": 1,
    "parts": 1
   },
@@ -182,7 +182,7 @@
    "category": "data",
    "label": "Data & analytics (AI, engineering & data)",
    "file": "data/ai/new/data-and-analytics.txt",
-   "roles": 3,
+   "roles": 2,
    "part": 1,
    "parts": 1
   },
@@ -206,7 +206,7 @@
    "category": "finance",
    "label": "Finance & accounting (Corporate functions)",
    "file": "data/ai/new/finance-and-accounting.txt",
-   "roles": 6,
+   "roles": 5,
    "part": 1,
    "parts": 1
   },
@@ -214,7 +214,7 @@
    "category": "people",
    "label": "People, HR & recruiting (Corporate functions)",
    "file": "data/ai/new/people-hr-and-recruiting.txt",
-   "roles": 4,
+   "roles": 3,
    "part": 1,
    "parts": 1
   },
@@ -230,7 +230,7 @@
    "category": "other",
    "label": "Other roles (Corporate functions)",
    "file": "data/ai/new/other-roles.txt",
-   "roles": 151,
+   "roles": 143,
    "part": 1,
    "parts": 1
   }
