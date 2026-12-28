@@ -1,5 +1,9 @@
 # Cache Flow: Customer support (Corporate functions)
-# 0 open roles first found 24 hours before 2026-12-28 15:34 (UTC). Updated after each collection, about 4 times a day.
+# 5 open roles first found 24 hours before 2026-12-28 19:33 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-
+Technology Support Specialist | JPMorgan Chase | Totowa, NJ, United States | onsite | pay not stated | category: Customer support | level: Mid | posted 2026-12-28 | found 2026-12-28 | req 210819808 | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819808
+Technology Support Specialist | JPMorgan Chase | Totowa, NJ, United States | onsite | pay not stated | category: Customer support | level: Mid | posted 2026-12-28 | found 2026-12-28 | req 210819818 | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819818
+Technology Support Specialist | JPMorgan Chase | Orangeburg, NY, United States | onsite | pay not stated | category: Customer support | level: Mid | posted 2026-12-28 | found 2026-12-28 | req 210819824 | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819824
+Technology Support Specialist | JPMorgan Chase | Orangeburg, NY, United States | onsite | pay not stated | category: Customer support | level: Mid | posted 2026-12-28 | found 2026-12-28 | req 210819828 | https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819828
+Technical Support Engineer | Palo Alto Networks | Santa Clara | onsite | pay not stated | category: Customer support | level: Mid | post date unknown | found 2026-12-28 | https://jobs.paloaltonetworks.com/en/job/santa-clara/technical-support-engineer/47263/105174687504
