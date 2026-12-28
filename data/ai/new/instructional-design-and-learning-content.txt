@@ -1,5 +1,7 @@
 # Cache Flow: Instructional design & learning content (Learning & enablement)
-# 0 open roles first found 24 hours before 2026-12-28 19:33 (UTC). Updated after each collection, about 4 times a day.
+# 3 open roles first found 24 hours before 2026-12-28 23:34 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-
+Technical Trainer (US Northeast) | Cyera | Northeast (US) | remote | pay not stated | category: Instructional design & learning content | level: Mid | post date unknown | found 2026-12-28 | skills: Identity & access, Cloud security, Data security / DLP, Data security posture (DSPM), AI security, GRC & compliance, CISSP / CISM / CCSP, CompTIA Security+ | https://www.comeet.com/jobs/cyera/17.008/technical-trainer-us-northeast/9A.674
+Technical Trainer (US Northeast) | Cyera | Boston | remote | pay not stated | category: Instructional design & learning content | level: Mid | post date unknown | found 2026-12-28 | skills: Identity & access, Cloud security, Data security / DLP, Data security posture (DSPM), AI security, GRC & compliance, CISSP / CISM / CCSP, CompTIA Security+ | https://www.comeet.com/jobs/cyera/17.008/technical-trainer-us-northeast/9A.674-BE.201
+Technical Trainer (US Northeast) | Cyera | NY Metro (US) | remote | pay not stated | category: Instructional design & learning content | level: Mid | post date unknown | found 2026-12-28 | skills: Identity & access, Cloud security, Data security / DLP, Data security posture (DSPM), AI security, GRC & compliance, CISSP / CISM / CCSP, CompTIA Security+ | https://www.comeet.com/jobs/cyera/17.008/technical-trainer-us-northeast/9A.674-7E.20A
