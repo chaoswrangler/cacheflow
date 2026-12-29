@@ -26006,3 +26006,65 @@ gh:humaninterest:8474630,2026-12-29T11:12:57.875Z,2026-12-20T21:48:51.270Z,8.6,H
 wd:qualys:R0005094,2026-12-29T11:12:57.875Z,2026-11-21T17:51:43.508Z,37.7,Qualys,Account Executive,complete_search
 orc:oracle:351964,2026-12-29T11:12:57.875Z,2026-12-03T01:01:20.817Z,26.4,Oracle,"Site Lead, Data Center Operations",complete_pass
 orc:oracle:343391,2026-12-29T11:12:57.875Z,2026-11-21T21:58:58.541Z,37.6,Oracle,"Integration Project Manager - Federal, Healthcare",complete_pass
+ashby:delinea:971d3679-f8fe-40e2-a387-d6dc51dd9e07,2026-12-29T15:13:01.787Z,2026-12-05T01:52:45.002Z,24.6,Delinea (incl. StrongDM),Senior Software Engineer - Identity Graph,complete_scan
+wd:trellix:JR0037518,2026-12-29T15:13:01.787Z,2026-12-18T23:13:03.794Z,10.7,Trellix,Senior Sales Engineer,complete_search
+wd:trellix:JR0038036,2026-12-29T15:13:01.787Z,2026-12-18T23:13:03.794Z,10.7,Trellix,Android Reverse Engineer,complete_search
+ashby:legora:ebaf1ee2-50df-41f5-b436-4a1e5de87b4d,2026-12-29T15:13:01.787Z,2026-12-08T13:53:14.470Z,21.1,Legora,Benefits Specialist,complete_scan
+gh:emarketer:6233023004,2026-12-29T15:13:01.787Z,2026-12-08T13:53:14.470Z,21.1,EMARKETER,VP of Growth Marketing ,complete_scan
+gh:justworks:8286388,2026-12-29T15:13:01.787Z,2026-11-19T19:34:22.449Z,39.8,Justworks,"Senior Software Engineer, Solutions Engineering",complete_scan
+gh:gomotive:8937756002,2026-12-29T15:13:01.787Z,2026-11-19T19:34:22.449Z,39.8,Motive,Systems Transformation Analyst II,complete_scan
+gh:stripe:8399913,2026-12-29T15:13:01.787Z,2026-11-23T22:05:06.157Z,35.7,Stripe,"Staff Offensive Security Engineer, Proactive threat",complete_scan
+html:apple:health-sensing-hw-sensor-engineer,2026-12-29T15:13:01.787Z,2026-12-10T02:20:25.575Z,19.5,Apple,Health Sensing HW - Sensor Engineer,complete_scan
+orc:fortinet:24247,2026-12-29T15:13:01.787Z,2026-11-23T22:05:06.157Z,35.7,Fortinet,Major Account Manager,complete_scan
+gh:alphasense:8930618002,2026-12-29T15:13:01.787Z,2026-12-10T15:13:00.978Z,19,AlphaSense,"Research Project Manager, Energy & Industrials",complete_scan
+gh:datadog:8128810,2026-12-29T15:13:01.787Z,2026-11-19T19:34:22.449Z,39.8,Datadog,"Manager, Internal Product Analytics",complete_scan
+gh:pingidentity:8843046002,2026-12-29T15:13:01.787Z,2026-12-10T15:13:00.978Z,19,Ping Identity,Support Account Manager,complete_scan
+radancy:panw:101938581952,2026-12-29T15:13:01.787Z,2026-11-20T03:13:07.351Z,39.5,Palo Alto Networks,Senior Staff Devops Engineer,complete_scan
+radancy:panw:100665936128,2026-12-29T15:13:01.787Z,2026-11-20T03:13:07.351Z,39.5,Palo Alto Networks,Channel Business Manager,complete_scan
+gh:mavenclinic:8970573002,2026-12-29T15:13:01.787Z,2026-12-09T15:12:58.685Z,20,Maven Clinic,Head of Partnerships ,complete_scan
+gh:doordashusa:6973900,2026-12-29T15:13:01.787Z,2026-11-20T04:50:02.629Z,39.4,DoorDash,Shift Lead - East Chattanooga,complete_scan
+gh:veeamsoftware:5042001101,2026-12-29T15:13:01.787Z,2026-12-09T22:59:25.102Z,19.7,Veeam,Alliances Sales Director - GSI,complete_scan
+gh:veeamsoftware:5047709101,2026-12-29T15:13:01.787Z,2026-11-25T04:15:57.751Z,34.5,Veeam,"Specialist Engineer, Advanced Technical Support, Public Cloud",complete_scan
+wd:mymoose:R12551,2026-12-29T15:13:01.787Z,2026-11-21T21:58:58.541Z,37.7,Rapid7,Incident Responder,complete_search
+wd:mimecast:R6966-1,2026-12-29T15:13:01.787Z,2026-12-10T19:12:50.731Z,18.8,Mimecast,Escalation Support Engineer,complete_search
+wd:mimecast:R6907-1,2026-12-29T15:13:01.787Z,2026-11-20T19:33:40.162Z,38.8,Mimecast,Channel Account Manager - Northeast US Territory,complete_search
+wd:mimecast:R6925,2026-12-29T15:13:01.787Z,2026-11-25T04:15:57.751Z,34.5,Mimecast,Sales Engineer,complete_search
+ms:eightfold:1970393557026762,2026-12-29T15:13:01.787Z,2026-12-15T11:13:02.627Z,14.2,Microsoft,"Senior Software Engineer, AI Infrastructure",complete_pass
+ms:eightfold:1970393557114593,2026-12-29T15:13:01.787Z,2026-12-15T11:13:02.627Z,14.2,Microsoft,Senior Software Engineer,complete_pass
+ms:eightfold:1970393557113290,2026-12-29T15:13:01.787Z,2026-12-12T23:12:51.811Z,16.7,Microsoft,People Operations Solutions Manager,complete_pass
+ms:eightfold:1970393557076223,2026-12-29T15:13:01.787Z,2026-12-13T15:09:40.349Z,16,Microsoft,Software Engineer II - CTJ - Top Secret,complete_pass
+gh:commvault:5503960008,2026-12-29T15:13:01.787Z,2026-12-09T19:12:52.287Z,19.8,Commvault,Partner Business Manager - Carolinas/TN,complete_scan
+lever:picus:bb069b79-c80f-44ce-b452-eb0d46dcb7dd,2026-12-29T15:13:01.787Z,2026-12-10T02:20:25.575Z,19.5,Picus Security,Sales Director - Public Sector,complete_scan
+amazon:jobs:10633868,2026-12-29T15:13:01.787Z,2026-12-20T19:12:55.557Z,8.8,Amazon / AWS,Mechatronics & Robotics Technician,complete_pass
+amazon:jobs:10623706,2026-12-29T15:13:01.787Z,2026-12-20T19:12:55.557Z,8.8,Amazon / AWS,Mechatronics & Robotics Technician,complete_pass
+amazon:jobs:10631846,2026-12-29T15:13:01.787Z,2026-12-20T19:12:55.557Z,8.8,Amazon / AWS,"Data Center Technician, DCC Communities ",complete_pass
+amazon:jobs:10630071,2026-12-29T15:13:01.787Z,2026-12-15T19:12:59.294Z,13.8,Amazon / AWS,"Production Test Engineer, Amazon Leo, Propulsion - Production Test",complete_pass
+amazon:jobs:10630106,2026-12-29T15:13:01.787Z,2026-12-17T11:12:51.763Z,12.2,Amazon / AWS,"Software Development Manager, AWS Generative AI & ML Servers",complete_pass
+amazon:jobs:10625698,2026-12-29T15:13:01.787Z,2026-12-20T19:12:55.557Z,8.8,Amazon / AWS,Data Center Technician,complete_pass
+amazon:jobs:10624585,2026-12-29T15:13:01.787Z,2026-12-09T19:12:52.287Z,19.8,Amazon / AWS,"Software Development Engineer, Amazon Customer Service",complete_pass
+amazon:jobs:10626400,2026-12-29T15:13:01.787Z,2026-12-10T23:12:54.483Z,18.7,Amazon / AWS,"Software Development Manager, TA Tech - Employee Onboarding Experience (EOE)",complete_pass
+amazon:jobs:10609940,2026-12-29T15:13:01.787Z,2026-11-20T17:30:27.385Z,38.9,Amazon / AWS,"Senior Financial Analyst, Pharmacy Finance",complete_pass
+amazon:jobs:10610093,2026-12-29T15:13:01.787Z,2026-11-20T14:15:48.136Z,39,Amazon / AWS,"Sr. Security TPM, Amazon Foundational Security Services",complete_pass
+amazon:jobs:10618335,2026-12-29T15:13:01.787Z,2026-12-20T19:12:55.557Z,8.8,Amazon / AWS,EHS Specialist,complete_pass
+amazon:jobs:10630493,2026-12-29T15:13:01.787Z,2026-12-16T11:12:56.825Z,13.2,Amazon / AWS,"Technical Program Manager, AWS Availability Product Team",complete_pass
+amazon:jobs:10622845,2026-12-29T15:13:01.787Z,2026-12-08T13:53:14.470Z,21.1,Amazon / AWS,"ISV Sr. Partner BD, Agentic Workspaces, AWS, Applied AI Solutions Partner GTM",complete_pass
+gh:braze:8262600,2026-12-29T15:13:01.787Z,2026-11-19T19:34:22.449Z,39.8,Braze,Senior Technical Architect,complete_scan
+orc:jpmc:210811387,2026-12-29T15:13:01.787Z,2026-12-03T01:01:20.817Z,26.6,JPMorgan Chase,Senior Strategy Associate,complete_scan
+orc:jpmc:210818064,2026-12-29T15:13:01.787Z,2026-12-23T23:04:07.997Z,5.7,JPMorgan Chase,"Part Time (30 hours) Associate Banker, Placerville Branch, Placerville, CA",complete_scan
+orc:jpmc:210818125,2026-12-29T15:13:01.787Z,2026-12-23T15:12:58.053Z,6,JPMorgan Chase,"Part Time (20 Hours) Associate Banker, Foothill and Mountain, Claremont, CA",complete_scan
+orc:jpmc:210818191,2026-12-29T15:13:01.787Z,2026-12-23T15:12:58.053Z,6,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Chino Hills Branch, Chino Hills, CA Bilingual Mandarin Required",complete_scan
+orc:jpmc:210818901,2026-12-29T15:13:01.787Z,2026-12-23T23:04:07.997Z,5.7,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Costa Mesa, CA - Baker St Branch, Bilingual Spanish Required",complete_scan
+orc:jpmc:210819337,2026-12-29T15:13:01.787Z,2026-12-23T23:04:07.997Z,5.7,JPMorgan Chase,"Part Time (30 Hours) Associate Banker, Riverside, CA - Riverside Central Branch, Bilingual Spanish Required",complete_scan
+orc:jpmc:210819338,2026-12-29T15:13:01.787Z,2026-12-23T23:04:07.997Z,5.7,JPMorgan Chase,"Part Time (20 Hours) Associate Banker, Delano, CA - Delano Branch",complete_scan
+orc:jpmc:210819531,2026-12-29T15:13:01.787Z,2026-12-22T19:13:05.792Z,6.8,JPMorgan Chase,Product Catalog Associate,complete_scan
+orc:jpmc:210817996,2026-12-29T15:13:01.787Z,2026-12-27T11:13:00.606Z,2.2,JPMorgan Chase,"Relationship Banker (New Build) – Austin Crossing – Miamisburg, OH",complete_scan
+orc:jpmc:210818090,2026-12-29T15:13:01.787Z,2026-12-23T19:13:04.183Z,5.8,JPMorgan Chase,"Relationship Banker - Belton Branch - Belton, MO",complete_scan
+orc:jpmc:210817756,2026-12-29T15:13:01.787Z,2026-12-16T19:12:55.748Z,12.8,JPMorgan Chase,Relationship Executive - Emerging Middle Market Banking - Executive Director,complete_scan
+orc:jpmc:210817461,2026-12-29T15:13:01.787Z,2026-12-16T19:12:55.748Z,12.8,JPMorgan Chase,Commercial Banker - Emerging Middle Market Banking - Vice President,complete_scan
+orc:jpmc:210817536,2026-12-29T15:13:01.787Z,2026-12-16T19:12:55.748Z,12.8,JPMorgan Chase,Relationship Executive – Emerging Middle Market Commercial Banking – Executive Director,complete_scan
+wd:salesforce:JR364927-2,2026-12-29T15:13:01.787Z,2026-12-10T19:12:50.731Z,18.8,Salesforce,Summer 2027 Intern - DevOps Engineer - Security & Government,complete_search
+gh:klaviyo:8048082003,2026-12-29T15:13:01.787Z,2026-11-19T19:34:22.449Z,39.8,Klaviyo,"Lead Product Data Scientist, Agents",complete_scan
+gh:klaviyo:8048080003,2026-12-29T15:13:01.787Z,2026-11-19T19:34:22.449Z,39.8,Klaviyo,Strategic Finance & Revenue Forecasting Lead,complete_scan
+orc:oracle:354418,2026-12-29T15:13:01.787Z,2026-12-20T19:12:55.557Z,8.8,Oracle,"Supervisor, Customer Service",complete_pass
+orc:oracle:349557,2026-12-29T15:13:01.787Z,2026-11-21T20:30:03.357Z,37.8,Oracle,Adoption Manager (AM3),complete_pass
+orc:oracle:349868,2026-12-29T15:13:01.787Z,2026-11-21T20:30:03.357Z,37.8,Oracle,Principal Site Reliability Engineer - Oracle Health (US REMOTE),complete_pass

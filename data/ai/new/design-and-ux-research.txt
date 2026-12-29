@@ -1,5 +1,5 @@
 # Cache Flow: Design & UX research (AI, engineering & data)
-# 4 open roles first found 24 hours before 2026-12-29 11:34 (UTC). Updated after each collection, about 4 times a day.
+# 4 open roles first found 24 hours before 2026-12-29 15:32 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Staff UX Quantitative Researcher, Ad Sales and Marketing Agentic AI | Google | Mountain View, CA, USA | onsite | base $188,000–$274,000 | category: Brand, content & communications, Sales & account management, AI strategy & solutions, Design & UX research | level: Lead/principal | post date unknown | found 2026-12-29 | skills: Scripting (Python / PowerShell), SaaS / B2B, RevOps & CRM, Demand generation, Product management, Experimentation & metrics, AI / ML (general), Generative AI / LLMs | https://www.google.com/about/careers/applications/jobs/results/136559470120444614-staff-ux-quantitative-researcher-ad-sales-and-marketing-agentic-ai
