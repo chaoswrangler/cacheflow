@@ -27161,3 +27161,87 @@ orc:oracle:355411,2026-12-31T15:13:03.238Z,2026-12-24T22:11:12.779Z,6.7,Oracle,S
 orc:oracle:355374,2026-12-31T15:13:03.238Z,2026-12-23T23:04:07.997Z,7.7,Oracle,Software Developer 3,complete_pass
 orc:oracle:333344,2026-12-31T15:13:03.238Z,2026-11-21T23:36:19.243Z,39.7,Oracle,"Senior Manager, Data Center Construction",complete_pass
 orc:oracle:347116,2026-12-31T15:13:03.238Z,2026-11-21T21:58:58.541Z,39.7,Oracle,Program Manager 3,complete_pass
+sr:checkpoint:744000166519677,2026-12-31T19:12:59.255Z,2026-12-10T23:12:54.483Z,20.8,Check Point,"Sales Engineer, Healthcare",complete_search
+sr:checkpoint:744000166521899,2026-12-31T19:12:59.255Z,2026-12-10T23:12:54.483Z,20.8,Check Point,"Sales Engineer, Healthcare",complete_search
+sr:checkpoint:744000166521799,2026-12-31T19:12:59.255Z,2026-12-10T23:12:54.483Z,20.8,Check Point,"Sales Engineer, Healthcare",complete_search
+gh:gomotive:8921183002,2026-12-31T19:12:59.255Z,2026-12-15T15:12:55.968Z,16.2,Motive,Sr. Support Account Manager,complete_scan
+wd:accenture:R00352311,2026-12-31T19:12:59.255Z,2026-11-22T02:50:32.012Z,39.7,Accenture,SAP Program Management Senior Manager,complete_search
+wd:accenture:R00358794,2026-12-31T19:12:59.255Z,2026-11-21T23:36:19.243Z,39.8,Accenture,Customer Service CCaaS & AI Technology Lead,complete_search
+wd:accenture:R00364467,2026-12-31T19:12:59.255Z,2026-11-21T21:58:58.541Z,39.9,Accenture,Supply Chain & Engineering- Engineering Systems PTC Windchill SLM Manager,unverified_expired
+wd:accenture:R00373838,2026-12-31T19:12:59.255Z,2026-11-24T20:42:14.987Z,36.9,Accenture,B2B Growth Strategist - Senior Manager,unverified_expired
+wd:accenture:R00352550,2026-12-31T19:12:59.255Z,2026-11-21T23:36:19.243Z,39.8,Accenture,"Management Consulting Delivery Specialist , Scientific and Laboratory Informatics",unverified_expired
+wd:accenture:R00348830,2026-12-31T19:12:59.255Z,2026-11-21T21:58:58.541Z,39.9,Accenture,Advertising Sales Rep Analyst - Agency Account Manager,unverified_expired
+wd:accenture:14962754,2026-12-31T19:12:59.255Z,2026-12-01T18:30:11.426Z,30,Accenture,Supply Chain Operations Program Lead - 6627300,unverified_expired
+wd:accenture:R00353047,2026-12-31T19:12:59.255Z,2026-11-22T02:50:32.012Z,39.7,Accenture,LearnVantage Software Sales Account Exec – Enterprise,unverified_expired
+wd:accenture:14865117,2026-12-31T19:12:59.255Z,2026-11-22T15:57:15.604Z,39.1,Accenture,Epic Certified Bridges and CorePoint Consultant 6566676,unverified_expired
+wd:accenture:14962846-1,2026-12-31T19:12:59.255Z,2026-12-01T18:30:11.426Z,30,Accenture,Sr Analyst - 6627396,unverified_expired
+orc:fortinet:20384,2026-12-31T19:12:59.255Z,2026-12-29T19:13:04.016Z,2,Fortinet,Staff Technical Support Engineer,complete_scan
+gh:alphasense:8895053002,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,AlphaSense,"Product Manager II, Financial Data - Screening & Search",complete_scan
+gh:databricks:8886944002,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Databricks,Solutions Engineer,complete_scan
+gh:spacex:8611189002,2026-12-31T19:12:59.255Z,2026-11-20T04:50:02.629Z,41.6,SpaceX,Application Software Engineer,complete_scan
+gh:spacex:8675232002,2026-12-31T19:12:59.255Z,2026-11-20T04:50:02.629Z,41.6,SpaceX,Full Stack Engineer (Application Software),complete_scan
+gh:spacex:8763492002,2026-12-31T19:12:59.255Z,2026-11-20T04:50:02.629Z,41.6,SpaceX,"Full Stack Engineer, Employee Experience ",complete_scan
+gh:spacex:8908183002,2026-12-31T19:12:59.255Z,2026-11-20T04:50:02.629Z,41.6,SpaceX,Hospitality Supervisor (Restaurants),complete_scan
+gh:spacex:8934043002,2026-12-31T19:12:59.255Z,2026-11-20T04:50:02.629Z,41.6,SpaceX,OT Network Engineer,complete_scan
+gh:spacex:8960894002,2026-12-31T19:12:59.255Z,2026-11-25T19:14:28.472Z,36,SpaceX,Physical Security Technology Manager,complete_scan
+gh:spacex:8978930002,2026-12-31T19:12:59.255Z,2026-12-09T19:12:52.287Z,22,SpaceX,Security Operations Manager,complete_scan
+gh:spacex:8962704002,2026-12-31T19:12:59.255Z,2026-11-30T23:27:16.922Z,30.8,SpaceX,Talent Sourcer,complete_scan
+gh:zscaler:5257756007,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Zscaler,Principal Product Manager,complete_scan
+lever:lyrahealth:dee3214c-a503-421c-b13e-fe51f3b51682,2026-12-31T19:12:59.255Z,2026-11-24T16:04:32.972Z,37.1,Lyra Health,"Mental Health Therapist - W2 -Telehealth (Unrestricted LCSW, LMFT, LCMHC - North Carolina)",complete_scan
+ashby:wealthsimple:09009028-1f83-4e0a-9976-d1f7a5864db8,2026-12-31T19:12:59.255Z,2026-12-30T23:13:01.756Z,0.8,Wealthsimple,"Senior Manager, Client Experience Operations",complete_scan
+radancy:panw:103531770640,2026-12-31T19:12:59.255Z,2026-11-20T03:13:07.351Z,41.7,Palo Alto Networks,Distribution Sales Specialist,complete_scan
+radancy:panw:102566735712,2026-12-31T19:12:59.255Z,2026-11-20T03:13:07.351Z,41.7,Palo Alto Networks,Global Solutions Architect Ai And Automation,complete_scan
+gh:relativity:8879714002,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Relativity,Senior EHS Specialist (Cape),complete_scan
+gh:vercel:5788954004,2026-12-31T19:12:59.255Z,2026-12-17T23:12:57.299Z,13.8,Vercel,"Software Engineer, Trust & Safety",complete_scan
+gh:coreweave:4735128006,2026-12-31T19:12:59.255Z,2026-12-09T15:12:58.685Z,22.2,CoreWeave,"Regional Director, Revenue Operations AMER",complete_scan
+avature:deloitte:364234,2026-12-31T19:12:59.255Z,2026-11-22T02:50:32.012Z,39.7,Deloitte,US E-Consulting Services-Manager – AI Governance – Enterprise Operations & Risk- FY27 (364234),unverified_expired
+avature:deloitte:368494,2026-12-31T19:12:59.255Z,2026-11-30T23:27:16.922Z,30.8,Deloitte,US E-Consulting Services-PTC Windchill PLM Manager FY27,unverified_expired
+avature:deloitte:374121,2026-12-31T19:12:59.255Z,2026-11-22T02:50:32.012Z,39.7,Deloitte,US E- ES Cybersecurity Architecture Manager - Cloud Security,unverified_expired
+avature:deloitte:376477,2026-12-31T19:12:59.255Z,2026-11-24T16:04:32.972Z,37.1,Deloitte,"US E – GPS Consulting Services – Inventory Management, Audit Remediation & Data Analytics – EP/SCNO– Core/L55 – MS 794433",unverified_expired
+avature:deloitte:350551,2026-12-31T19:12:59.255Z,2026-11-22T02:50:32.012Z,39.7,Deloitte,Cyber - SAP Security and GRC Access & Process Control Manager,unverified_expired
+avature:deloitte:374449,2026-12-31T19:12:59.255Z,2026-11-22T02:50:32.012Z,39.7,Deloitte,Cyber SAP Internal Controls Manager/ Engineering Manager II,unverified_expired
+avature:deloitte:374420,2026-12-31T19:12:59.255Z,2026-11-24T20:42:14.987Z,36.9,Deloitte,"Manager, Industry Solutions, Investment Wealth Management",unverified_expired
+avature:deloitte:365804,2026-12-31T19:12:59.255Z,2026-11-30T14:42:56.934Z,31.2,Deloitte,Software Engineer II - Full-stack Developer with Anthropic Experience,unverified_expired
+avature:deloitte:375982,2026-12-31T19:12:59.255Z,2026-11-30T14:42:56.934Z,31.2,Deloitte,Data Platform Support Lead,unverified_expired
+lever:ro:d10d9a48-1a8e-42bb-9320-0191fb1afdae,2026-12-31T19:12:59.255Z,2026-12-10T02:20:25.575Z,21.7,Ro,"Lead Fulfillment Pharmacy Technician -  Torrance, CA",complete_scan
+ashby:trm-labs:b5f265fc-c8fa-47aa-8382-3aa72108c513,2026-12-31T19:12:59.255Z,2026-12-08T13:53:14.470Z,23.2,TRM Labs,Head of Commercial Legal,complete_scan
+ashby:greptile:c6c26b6f-6841-48ff-9376-63cce17fbb3a,2026-12-31T19:12:59.255Z,2026-12-14T23:13:03.263Z,16.8,Greptile,Sales Development Representative,complete_scan
+gh:axon:8237418003,2026-12-31T19:12:59.255Z,2026-12-16T23:12:58.909Z,14.8,Axon,Senior Social Media Specialist,complete_scan
+gh:smartsheet:8399859,2026-12-31T19:12:59.255Z,2026-11-23T22:05:06.157Z,37.9,Smartsheet,"Manager, People Operations (Hybrid Eligible - Costa Rica)",complete_scan
+lever:zimperium:221152b6-6fbe-4576-983d-3bd4abd80c61,2026-12-31T19:12:59.255Z,2026-12-17T19:12:59.841Z,14,Zimperium,Regional Account Manager - Central (Technical/Cybersecurity),complete_scan
+lever:zimperium:f769ca42-61fd-456d-960d-2fea17b3c9c1,2026-12-31T19:12:59.255Z,2026-12-08T22:22:09.784Z,22.9,Zimperium,"Sr. SOC Engineer (Google SecOps) - Dallas, TX (Hybrid)",complete_scan
+cisco:splunk:CISCISGLOBAL2030713EXTERNALENGLOBAL,2026-12-31T19:12:59.255Z,2026-11-23T22:05:06.157Z,37.9,Splunk,"Senior Manager, Executive Communications",unverified_expired
+cisco:splunk:CISCISGLOBAL2030408EXTERNALENGLOBAL,2026-12-31T19:12:59.255Z,2026-11-19T21:51:17.575Z,41.9,Splunk,"Director, Strategy & Planning (Remote)",unverified_expired
+wd:optiv:2026-13960,2026-12-31T19:12:59.255Z,2026-11-20T04:50:02.629Z,41.6,Optiv,"Regional Director - Cybersecurity | Remote, South Atlantic Enterprise",complete_search
+gh:checkr:8306246,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Checkr,Product Counsel,complete_scan
+gh:robinhood:8327450,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Robinhood,"Customer Experience Associate, Money",complete_scan
+gh:robinhood:8162450,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Robinhood, Sanctions Crypto Investigator ,complete_scan
+gh:robinhood:8257655,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Robinhood,"Senior Product Manager, Trading Tools",complete_scan
+gh:trace3:8353764,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Trace3,Architect | GRC/AI Governance (Remote),complete_scan
+gh:trace3:8509266,2026-12-31T19:12:59.255Z,2026-12-22T19:13:05.792Z,9,Trace3,Help Desk Technician II ,complete_scan
+gh:trace3:8318943,2026-12-31T19:12:59.255Z,2026-11-19T19:34:22.449Z,42,Trace3,Senior Solutions Architect | Vulnerability/Exposure Management (Remote),complete_scan
+gh:cresta:5486727008,2026-12-31T19:12:59.255Z,2026-12-08T13:53:14.470Z,23.2,Cresta,Applied Data Scientist ,complete_scan
+ashby:ironcladhq:553e9083-2d24-4dba-8ee1-75f47095b926,2026-12-31T19:12:59.255Z,2026-11-20T04:50:02.629Z,41.6,Ironclad,"Senior Product Marketing Manager, Legal AI",complete_scan
+gh:freenome:8959380002,2026-12-31T19:12:59.255Z,2026-11-25T19:14:28.472Z,36,Freenome,"Associate Director, Marketing Operations",complete_scan
+orc:jpmc:210811387,2026-12-31T19:12:59.255Z,2026-12-03T01:01:20.817Z,28.8,JPMorgan Chase,Senior Strategy Associate,complete_scan
+orc:jpmc:210819853,2026-12-31T19:12:59.255Z,2026-12-28T19:13:01.036Z,3,JPMorgan Chase,"PT (20 Hours) Associate Banker - (New Build) Goodman Rd. Branch - Olive Branch, MS",complete_scan
+orc:jpmc:210819862,2026-12-31T19:12:59.255Z,2026-12-28T15:13:06.653Z,3.2,JPMorgan Chase,"PT (30 Hours) Associate Banker - (New Build) Goodman Rd. Branch - Olive Branch, MS",complete_scan
+orc:jpmc:210819865,2026-12-31T19:12:59.255Z,2026-12-28T15:13:06.653Z,3.2,JPMorgan Chase,"PT (30 Hours) Associate Banker - (New Build) Goodman Rd. Branch - Olive Branch, MS",complete_scan
+orc:jpmc:210819573,2026-12-31T19:12:59.255Z,2026-12-28T15:13:06.653Z,3.2,JPMorgan Chase,AI/ML Engineer - Senior Associate,complete_scan
+orc:jpmc:210819601,2026-12-31T19:12:59.255Z,2026-12-28T15:13:06.653Z,3.2,JPMorgan Chase,"Senior AI Engineering Lead , Asset Wealth Management Private Bank - Vice President",complete_scan
+orc:jpmc:210815209,2026-12-31T19:12:59.255Z,2026-12-27T11:13:00.606Z,4.3,JPMorgan Chase,Asset Associate II,complete_scan
+orc:jpmc:210808735,2026-12-31T19:12:59.255Z,2026-12-10T23:12:54.483Z,20.8,JPMorgan Chase,Trade Support Associate I,complete_scan
+orc:jpmc:210818532,2026-12-31T19:12:59.255Z,2026-12-21T19:13:04.640Z,10,JPMorgan Chase,Client Service Manager II,complete_scan
+orc:jpmc:210817490,2026-12-31T19:12:59.255Z,2026-12-19T12:40:24.757Z,12.3,JPMorgan Chase,"Branch Operations Lead - Greater Philadelphia Market Hire - Philadelphia, PA",complete_scan
+orc:jpmc:210819854,2026-12-31T19:12:59.255Z,2026-12-28T23:13:01.514Z,2.8,JPMorgan Chase,U.S. Private Bank - Investment Professional,complete_scan
+orc:jpmc:210820138,2026-12-31T19:12:59.255Z,2026-12-28T23:13:01.514Z,2.8,JPMorgan Chase,Business Relationship Manager II - Assistant Vice President,complete_scan
+orc:jpmc:210819497,2026-12-31T19:12:59.255Z,2026-12-29T11:12:57.875Z,2.3,JPMorgan Chase,"Branch Manager - Metro North Market - Westminster, CO and Surrounding Areas",complete_scan
+orc:jpmc:210817874,2026-12-31T19:12:59.255Z,2026-12-28T11:13:02.484Z,3.3,JPMorgan Chase,"Associate Relationship Banker - Ohio City - Cleveland, OH",complete_scan
+orc:jpmc:210817877,2026-12-31T19:12:59.255Z,2026-12-28T11:13:02.484Z,3.3,JPMorgan Chase,"Associate Relationship Banker - Cedar Fairmount - Cleveland Heights, OH",complete_scan
+orc:jpmc:210818323,2026-12-31T19:12:59.255Z,2026-12-28T19:13:01.036Z,3,JPMorgan Chase,"Relationship Banker - Sauganash Branch - Chicago, IL",complete_scan
+orc:jpmc:210818745,2026-12-31T19:12:59.255Z,2026-12-28T19:13:01.036Z,3,JPMorgan Chase,"Relationship Banker - Towne Center Branch - Baton Rouge, LA",complete_scan
+wd:gartner:115677-1,2026-12-31T19:12:59.255Z,2026-12-08T15:13:06.692Z,23.2,Gartner,"Client Executive, GTS",complete_search
+gh:natera:6285599004,2026-12-31T19:12:59.255Z,2026-12-21T23:13:03.307Z,9.8,Natera,QC Reagent Associate 3,complete_scan
+gh:gitlab:8995165002,2026-12-31T19:12:59.255Z,2026-12-22T23:13:01.003Z,8.8,GitLab,"Regional Sales Director, Federal Civilian",complete_scan
+wd:qualys:R0005263,2026-12-31T19:12:59.255Z,2026-12-10T15:13:00.978Z,21.2,Qualys,Channel Account Manager,complete_search
+wd:qualys:R0005180,2026-12-31T19:12:59.255Z,2026-11-20T19:33:40.162Z,41,Qualys,Customer Service Representative,complete_search
