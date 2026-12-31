@@ -1,5 +1,5 @@
 # Cache Flow: Security engineering & architecture (Security practitioners)
-# 11 open roles first found 24 hours before 2026-12-31 11:33 (UTC). Updated after each collection, about 4 times a day.
+# 11 open roles first found 24 hours before 2026-12-31 15:33 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Security Engineer II, AppSec Stores, Stores Security | Amazon / AWS | Seattle, Washington, USA | onsite | base $159,300–$202,400 | category: Security engineering & architecture | level: Mid | posted 2026-12-30 | found 2026-12-30 | req 10638981 | skills: Threat modeling, Scripting (Python / PowerShell), Security architecture, SASE / network security, AppSec / DevSecOps, Encryption, PKI & secrets, GRC & compliance, AWS | https://www.amazon.jobs/en/jobs/10638981/security-engineer-ii-appsec-stores-stores-security

@@ -27117,3 +27117,47 @@ wd:salesforce:JR364953,2026-12-31T11:12:59.930Z,2026-11-21T21:58:58.541Z,39.6,Sa
 wd:salesforce:JR318479,2026-12-31T11:12:59.930Z,2026-11-21T21:58:58.541Z,39.6,Salesforce,Commercial Account Executive - Manufacturing / Retail & Consumer Goods,complete_search
 gh:natera:6264409004,2026-12-31T11:12:59.930Z,2026-12-08T18:48:44.767Z,22.7,Natera,Lab Associate,complete_scan
 gh:dataiku:6292108004,2026-12-31T11:12:59.930Z,2026-12-23T23:04:07.997Z,7.5,Dataiku,Sr Data Scientist,complete_scan
+wd:trellix:JR0038132,2026-12-31T15:13:03.238Z,2026-12-13T23:13:02.639Z,17.7,Trellix,Trellix Professional Services Solution Consultant (Fluent German),complete_search
+wd:trellix:JR0037518,2026-12-31T15:13:03.238Z,2026-12-18T23:13:03.794Z,12.7,Trellix,Senior Sales Engineer,complete_search
+wd:trellix:JR0038036,2026-12-31T15:13:03.238Z,2026-12-18T23:13:03.794Z,12.7,Trellix,Android Reverse Engineer,complete_search
+wd:accenture:R00377336,2026-12-31T15:13:03.238Z,2026-12-04T00:34:05.186Z,27.6,Accenture,Content Automation and GenAI - Consulting and Delivery Manager,complete_search
+wd:accenture:15016510-1,2026-12-31T15:13:03.238Z,2026-12-13T19:12:53.566Z,17.8,Accenture,^Enterprise Change Risk Audit Manager - 6658940,complete_search
+wd:accenture:14496035,2026-12-31T15:13:03.238Z,2026-11-21T23:36:19.243Z,39.7,Accenture,Full Stack Engineer 6362140,complete_search
+gh:nice:5043735101,2026-12-31T15:13:03.238Z,2026-11-21T01:22:16.425Z,40.6,NICE,Solution Engineer,complete_scan
+gh:usenourish:5393397008,2026-12-31T15:13:03.238Z,2026-12-08T13:53:14.470Z,23.1,Nourish,Director of Strategy & Operations,complete_scan
+ashby:hackerone:4ba3af14-e8c5-451b-b630-34fb6dd70b6c,2026-12-31T15:13:03.238Z,2026-11-20T04:50:02.629Z,41.4,HackerOne,"Senior Vice President, Deputy General Counsel, Global Commercial and Privacy",complete_scan
+orc:fortinet:21761,2026-12-31T15:13:03.238Z,2026-11-21T20:30:03.357Z,39.8,Fortinet,Network Support Engineer,complete_scan
+gh:alphasense:8826885002,2026-12-31T15:13:03.238Z,2026-11-19T19:34:22.449Z,41.8,AlphaSense,Sales Enablement Lead (Product Enablement) ,complete_scan
+radancy:panw:103359885040,2026-12-31T15:13:03.238Z,2026-11-20T03:13:07.351Z,41.5,Palo Alto Networks,Channel Manager Japan,complete_scan
+radancy:panw:102224806672,2026-12-31T15:13:03.238Z,2026-11-20T03:13:07.351Z,41.5,Palo Alto Networks,Channel Domain Consultant Cortex,complete_scan
+radancy:panw:102422250736,2026-12-31T15:13:03.238Z,2026-11-20T03:13:07.351Z,41.5,Palo Alto Networks,Sr Principal Software Architect Privileged Cloud Digital Vault Idira,complete_scan
+gh:cloudflare:8495252,2026-12-31T15:13:03.238Z,2026-12-21T17:28:10.980Z,9.9,Cloudflare,Strategic Partnerships Manager,complete_scan
+gh:cloudflare:8494821,2026-12-31T15:13:03.238Z,2026-12-21T17:28:10.980Z,9.9,Cloudflare,"Systems Reliability Engineer (SRE), Edge",complete_scan
+gh:recordedfuture:8868303002,2026-12-31T15:13:03.238Z,2026-11-19T19:34:22.449Z,41.8,Recorded Future,"Associate Account Director, Mid Market TOLA/PACNW/Mountain",complete_scan
+gh:zuora:8050523,2026-12-31T15:13:03.238Z,2026-11-19T19:34:22.449Z,41.8,Zuora,Senior Software Engineer (Revenue),complete_scan
+gh:yubico:4566252009,2026-12-31T15:13:03.238Z,2026-12-23T23:04:07.997Z,7.7,Yubico,"Corporate Counsel, Commercial (Technology)",complete_scan
+amazon:jobs:10581844,2026-12-31T15:13:03.238Z,2026-11-19T19:34:22.449Z,41.8,Amazon / AWS,"Head of Specialists, Global Financial Services, WWSO Industries",complete_pass
+amazon:jobs:10599899,2026-12-31T15:13:03.238Z,2026-12-20T19:12:55.557Z,10.8,Amazon / AWS,"Area Manager, Devices and Services Physical Security ",complete_pass
+amazon:jobs:10581241,2026-12-31T15:13:03.238Z,2026-12-20T21:48:51.270Z,10.7,Amazon / AWS,"Senior Manager, Science and BI Lead, WWOS Tech",complete_pass
+amazon:jobs:10564296,2026-12-31T15:13:03.238Z,2026-11-21T21:58:58.541Z,39.7,Amazon / AWS,Sr. Communication Systems Engineer ,complete_pass
+amazon:jobs:10563668,2026-12-31T15:13:03.238Z,2026-12-20T23:13:00.711Z,10.7,Amazon / AWS,"Area Manager (L5), SSD",complete_pass
+amazon:jobs:10551383,2026-12-31T15:13:03.238Z,2026-12-20T23:13:00.711Z,10.7,Amazon / AWS,"Production Quality Manager, Amazon Leo",complete_pass
+amazon:jobs:10598905,2026-12-31T15:13:03.238Z,2026-11-21T20:30:03.357Z,39.8,Amazon / AWS,"Software Dev Engineer, Amazon Leo Customer Terminal Software",complete_pass
+amazon:jobs:10601020,2026-12-31T15:13:03.238Z,2026-12-20T21:48:51.270Z,10.7,Amazon / AWS,"Supply Chain Specialist, GPCS, GPCS",complete_pass
+lever:quantinuum:69fbca78-e6d1-40d7-82a8-314257dfe523,2026-12-31T15:13:03.238Z,2026-12-10T02:20:25.575Z,21.5,Quantinuum,"Offering Management Lead, Academic Programs - 1154",complete_scan
+gh:trace3:8434917,2026-12-31T15:13:03.238Z,2026-12-03T01:01:20.817Z,28.6,Trace3,Account Manager,complete_scan
+orc:jpmc:210820354,2026-12-31T15:13:03.238Z,2026-12-30T19:13:17.869Z,0.8,JPMorgan Chase,"J.P. Morgan Wealth Management – Private Client Advisor - St Charles Randall, IL and Surrounding areas",complete_scan
+orc:jpmc:210819839,2026-12-31T15:13:03.238Z,2026-12-28T19:13:01.036Z,2.8,JPMorgan Chase,"Relationship Banker - Tacoma Narrows Branch - Tacoma, WA",complete_scan
+orc:jpmc:210803536,2026-12-31T15:13:03.238Z,2026-12-28T23:13:01.514Z,2.7,JPMorgan Chase,Program/Project Manager,complete_scan
+orc:jpmc:210809352,2026-12-31T15:13:03.238Z,2026-12-19T12:40:24.757Z,12.1,JPMorgan Chase,Security Engineer III,complete_scan
+orc:jpmc:210819715,2026-12-31T15:13:03.238Z,2026-12-28T23:13:01.514Z,2.7,JPMorgan Chase,"Associate Relationship Banker - Downtown LA Market - Los Angeles, CA",complete_scan
+gh:adyen:8325581,2026-12-31T15:13:03.238Z,2026-11-24T20:42:14.987Z,36.8,Adyen,"Strategy and Program Manager, Global Operations ",complete_scan
+wd:gartner:115097,2026-12-31T15:13:03.238Z,2026-11-22T02:50:32.012Z,39.5,Gartner,Account Executive - GTS Midsize Enterprise,complete_search
+wd:gartner:110790-1,2026-12-31T15:13:03.238Z,2026-11-22T02:50:32.012Z,39.5,Gartner,Account Executive I GTS Midsize Enterprise,complete_search
+wd:gartner:114209,2026-12-31T15:13:03.238Z,2026-11-22T02:50:32.012Z,39.5,Gartner,"Business Development Executive, Supply Chain, LE",complete_search
+wd:gartner:108681,2026-12-31T15:13:03.238Z,2026-11-22T02:50:32.012Z,39.5,Gartner,Talent Sourcer,complete_search
+wd:gartner:96325-1,2026-12-31T15:13:03.238Z,2026-11-21T23:36:19.243Z,39.7,Gartner,"Large Enterprise Account Executive, Gartner for Finance",complete_search
+orc:oracle:355411,2026-12-31T15:13:03.238Z,2026-12-24T22:11:12.779Z,6.7,Oracle,Software Developer 2,complete_pass
+orc:oracle:355374,2026-12-31T15:13:03.238Z,2026-12-23T23:04:07.997Z,7.7,Oracle,Software Developer 3,complete_pass
+orc:oracle:333344,2026-12-31T15:13:03.238Z,2026-11-21T23:36:19.243Z,39.7,Oracle,"Senior Manager, Data Center Construction",complete_pass
+orc:oracle:347116,2026-12-31T15:13:03.238Z,2026-11-21T21:58:58.541Z,39.7,Oracle,Program Manager 3,complete_pass
