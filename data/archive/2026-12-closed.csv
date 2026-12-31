@@ -27245,3 +27245,47 @@ gh:natera:6285599004,2026-12-31T19:12:59.255Z,2026-12-21T23:13:03.307Z,9.8,Nater
 gh:gitlab:8995165002,2026-12-31T19:12:59.255Z,2026-12-22T23:13:01.003Z,8.8,GitLab,"Regional Sales Director, Federal Civilian",complete_scan
 wd:qualys:R0005263,2026-12-31T19:12:59.255Z,2026-12-10T15:13:00.978Z,21.2,Qualys,Channel Account Manager,complete_search
 wd:qualys:R0005180,2026-12-31T19:12:59.255Z,2026-11-20T19:33:40.162Z,41,Qualys,Customer Service Representative,complete_search
+gh:guidepointsecurity:6306869004,2026-12-31T23:12:54.734Z,2026-12-28T19:13:01.036Z,3.2,GuidePoint Security,Go-To-Market Director,complete_scan
+gh:vulncheck:4551854009,2026-12-31T23:12:54.734Z,2026-12-15T22:11:00.009Z,16,VulnCheck,"Senior Manager, Business Development (US)",complete_scan
+gh:iterativehealth:4722445006,2026-12-31T23:12:54.734Z,2026-12-08T13:53:14.470Z,23.4,Iterative Health,"Clinical Research Coordinator II -  Clifton, NJ",complete_scan
+ashby:goteleport:7872218d-8c1e-40f7-9b79-0076c2fa1564,2026-12-31T23:12:54.734Z,2026-12-10T11:13:03.071Z,21.5,Teleport,Solutions Engineer - West Coast,complete_scan
+gh:okta:8501352,2026-12-31T23:12:54.734Z,2026-12-18T23:13:03.794Z,13,Okta,Executive Assistant,complete_scan
+orc:fortinet:21761,2026-12-31T23:12:54.734Z,2026-11-21T20:30:03.357Z,40.1,Fortinet,Network Support Engineer,complete_scan
+orc:fortinet:23998,2026-12-31T23:12:54.734Z,2026-11-21T20:30:03.357Z,40.1,Fortinet,"Regional Account Manager, SLED",complete_scan
+ashby:nash:c3bcb8ae-7506-4808-ab59-165630a4858d,2026-12-31T23:12:54.734Z,2026-12-24T11:13:04.901Z,7.5,Nash,Head of Strategic Partnerships,complete_scan
+gh:mongodb:8440363,2026-12-31T23:12:54.734Z,2026-12-05T01:52:45.002Z,26.9,MongoDB,"Manager, Executive Assistant, Product & Technology",complete_scan
+gh:mongodb:8348102,2026-12-31T23:12:54.734Z,2026-11-19T19:34:22.449Z,42.2,MongoDB,"Software Engineer 3, Agentic Integrations",complete_scan
+gh:mongodb:8406812,2026-12-31T23:12:54.734Z,2026-11-20T19:33:40.162Z,41.2,MongoDB,"Software Engineer 3, Agentic Integrations",complete_scan
+gh:spacex:8910071002,2026-12-31T23:12:54.734Z,2026-11-20T04:50:02.629Z,41.8,SpaceX,AI Software Engineer (Vehicle Engineering),complete_scan
+gh:spacex:8654606002,2026-12-31T23:12:54.734Z,2026-11-20T04:50:02.629Z,41.8,SpaceX,Barista - Temporary (Cape Canaveral),complete_scan
+gh:spacex:8788062002,2026-12-31T23:12:54.734Z,2026-11-20T04:50:02.629Z,41.8,SpaceX,IT Licensing Technician,complete_scan
+gh:spacex:8695469002,2026-12-31T23:12:54.734Z,2026-11-20T04:50:02.629Z,41.8,SpaceX,Porter - Temporary,complete_scan
+gh:spacex:8708617002,2026-12-31T23:12:54.734Z,2026-11-20T04:50:02.629Z,41.8,SpaceX,Transport Technician,complete_scan
+gh:spacex:8886432002,2026-12-31T23:12:54.734Z,2026-11-20T04:50:02.629Z,41.8,SpaceX,Welding Technical Trainer ,complete_scan
+radancy:panw:102787447312,2026-12-31T23:12:54.734Z,2026-11-20T03:13:07.351Z,41.8,Palo Alto Networks,Professional Services Staff Consultant,complete_scan
+ashby:blee:5185d636-251b-48b6-bda2-9014dc12cd99,2026-12-31T23:12:54.734Z,2026-11-22T02:50:32.012Z,39.8,Blee,Strategic Implementation Manager,complete_scan
+ashby:deaa6ad2-d184-436b-b69e-17f761da1d94:b29f129c-15ba-4ad2-a311-63aef7da5b2e,2026-12-31T23:12:54.734Z,2026-12-17T23:12:57.299Z,14,Spring Health,"Platform Support Coordinator, Temporary",complete_scan
+amazon:jobs:10635341,2026-12-31T23:12:54.734Z,2026-12-22T19:13:05.792Z,9.2,Amazon / AWS,"Software Dev Engineer, Key Management Service",complete_pass
+amazon:jobs:10625388,2026-12-31T23:12:54.734Z,2026-12-20T19:12:55.557Z,11.2,Amazon / AWS,Data Center Technician Night Role,complete_pass
+amazon:jobs:10623822,2026-12-31T23:12:54.734Z,2026-12-20T19:12:55.557Z,11.2,Amazon / AWS,Onsite Medical Representative,complete_pass
+amazon:jobs:10617923,2026-12-31T23:12:54.734Z,2026-12-01T18:30:11.426Z,30.2,Amazon / AWS,"Applied Scientist, Shopping Convo Foundations - Pre-purchases Science, Shopping Convo Foundations - Pre-purchases Science ",complete_pass
+amazon:jobs:10620699,2026-12-31T23:12:54.734Z,2026-12-20T19:12:55.557Z,11.2,Amazon / AWS,"Shipper Performance Coach, Amazon Global Logistics, Inbound Transportation, Shipper Support",complete_pass
+amazon:jobs:10617920,2026-12-31T23:12:54.734Z,2026-12-20T19:12:55.557Z,11.2,Amazon / AWS,"Early Life Cycle Manager, Central RME",complete_pass
+gh:robinhood:8404475,2026-12-31T23:12:54.734Z,2026-11-20T19:33:40.162Z,41.2,Robinhood,Education Lead,complete_scan
+orc:jpmc:210810185,2026-12-31T23:12:54.734Z,2026-12-29T15:13:01.787Z,2.3,JPMorgan Chase,Executive Director- Change Management Lead- Consumer & Community Bank,complete_scan
+orc:jpmc:210819825,2026-12-31T23:12:54.734Z,2026-12-28T23:13:01.514Z,3,JPMorgan Chase,Business Relationship Manager Senior - Vice President,complete_scan
+orc:jpmc:210819718,2026-12-31T23:12:54.734Z,2026-12-27T11:13:00.606Z,4.5,JPMorgan Chase,"JPMorgan Wealth Management – Growth Strategy & Execution - Vice President, Enterprise Initiatives",complete_scan
+orc:jpmc:210792122,2026-12-31T23:12:54.734Z,2026-12-28T23:13:01.514Z,3,JPMorgan Chase,"Executive Director, Chase Auto High Net Worth Concierge",complete_scan
+orc:jpmc:210817718,2026-12-31T23:12:54.734Z,2026-12-19T12:40:24.757Z,12.4,JPMorgan Chase,Client Service Associate,complete_scan
+orc:jpmc:210819808,2026-12-31T23:12:54.734Z,2026-12-28T19:13:01.036Z,3.2,JPMorgan Chase,Technology Support Specialist,complete_scan
+orc:jpmc:210819818,2026-12-31T23:12:54.734Z,2026-12-28T19:13:01.036Z,3.2,JPMorgan Chase,Technology Support Specialist,complete_scan
+orc:jpmc:210819824,2026-12-31T23:12:54.734Z,2026-12-28T19:13:01.036Z,3.2,JPMorgan Chase,Technology Support Specialist,complete_scan
+orc:jpmc:210819828,2026-12-31T23:12:54.734Z,2026-12-28T19:13:01.036Z,3.2,JPMorgan Chase,Technology Support Specialist,complete_scan
+orc:jpmc:210816754,2026-12-31T23:12:54.734Z,2026-12-19T12:40:24.757Z,12.4,JPMorgan Chase,"J.P. Morgan Wealth Management - Senior Associate, Data Scientist, Sales Optimization",complete_scan
+orc:jpmc:210807486,2026-12-31T23:12:54.734Z,2026-11-30T23:27:16.922Z,31,JPMorgan Chase,Finance Data Strategy Senior Associate,complete_scan
+orc:jpmc:210815885,2026-12-31T23:12:54.734Z,2026-12-16T15:12:54.599Z,15.3,JPMorgan Chase,"Senior Home Lending Advisor, Westford, MA",complete_scan
+orc:jpmc:210816747,2026-12-31T23:12:54.734Z,2026-12-19T12:40:24.757Z,12.4,JPMorgan Chase,"J.P. Morgan Wealth Management - Vice President, Data Scientist Lead, Sales Optimization",complete_scan
+gh:natera:6196291004,2026-12-31T23:12:54.734Z,2026-11-19T19:34:22.449Z,42.2,Natera,"Clinical Data Operator - Pleasanton, CA",complete_scan
+gh:paveakatroveinformationtechnologies:4726157005,2026-12-31T23:12:54.734Z,2026-12-21T15:13:35.894Z,10.3,Pave,"Account Manager, Scaled",complete_scan
+orc:oracle:354908,2026-12-31T23:12:54.734Z,2026-12-22T11:13:17.874Z,9.5,Oracle,"Sales Manager, CSS NA",complete_pass
+orc:oracle:355417,2026-12-31T23:12:54.734Z,2026-12-25T02:46:18.436Z,6.9,Oracle,Software Developer 3,complete_pass
