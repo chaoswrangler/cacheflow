@@ -1,5 +1,5 @@
 # Cache Flow: AI strategy & solutions (AI, engineering & data)
-# 4 open roles first found 24 hours before 2027-01-01 19:31 (UTC). Updated after each collection, about 4 times a day.
+# 4 open roles first found 24 hours before 2027-01-01 23:31 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Agentic AI Delivery Senior Consultant | Deloitte | location not stated | unknown | pay not stated | category: Consulting & advisory, AI strategy & solutions | level: Senior | post date unknown | found 2027-01-01 | skills: AI / ML (general), Agents & agentic workflows | https://apply.deloitte.com/en_US/careers/JobDetail/Agentic-AI-Delivery-Senior-Consultant/378134

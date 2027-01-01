@@ -1,5 +1,5 @@
 # Cache Flow: Sales enablement & training (Learning & enablement)
-# 2 open roles first found 24 hours before 2027-01-01 19:31 (UTC). Updated after each collection, about 4 times a day.
+# 2 open roles first found 24 hours before 2027-01-01 23:31 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Field Enablement Specialist (Bilingual Spanish Speaking) | EliseAI | New York City | onsite | pay $70,000–$110,000 | category: Sales enablement & training | level: Mid | posted 2027-01-01 | found 2027-01-01 | skills: Demos & workshops, Sales enablement, Customer success & adoption, 0→1 incubation, AI / ML (general), Agents & agentic workflows, Healthcare, Executive advisory | https://jobs.ashbyhq.com/EliseAI/c80a6b47-d0e5-4be7-8146-7476089bbff1

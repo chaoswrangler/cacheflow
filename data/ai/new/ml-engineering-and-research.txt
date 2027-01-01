@@ -1,6 +1,5 @@
 # Cache Flow: ML engineering & research (AI, engineering & data)
-# 2 open roles first found 24 hours before 2027-01-01 19:31 (UTC). Updated after each collection, about 4 times a day.
+# 1 open roles first found 24 hours before 2027-01-01 23:31 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
-Early Careers: Applied AI Engineer | Fortinet | Sunnyvale, CA, United States | hybrid | pay not stated | category: ML engineering & research | level: Mid | posted 2026-12-31 | found 2026-12-31 | req 25587 | skills: SASE / network security, AI / ML (general), Generative AI / LLMs, Agents & agentic workflows | https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/25587
 Principal AI Engineer | Turing | New York, New York, United States; New York, New York, United States | onsite | base $220,000–$265,000 | category: ML engineering & research | level: Lead/principal | first published 2027-01-01 | found 2027-01-01 | req 1361 | skills: Scripting (Python / PowerShell), Privacy, APIs & platforms, Agile delivery, AI / ML (general), Generative AI / LLMs, Agents & agentic workflows, Prompt & RAG engineering | https://job-boards.greenhouse.io/turing/jobs/6306839004
