@@ -1,0 +1,438 @@
+uid,closed_at,first_seen,days_open,employer,title,basis
+gh:pindropsecurity:8447465,2027-01-01T11:12:58.643Z,2026-12-10T02:20:25.575Z,22.4,Pindrop,Partner Alliance Manager,complete_scan
+gh:pindropsecurity:8438937,2027-01-01T11:12:58.643Z,2026-12-10T02:20:25.575Z,22.4,Pindrop,"Vice President, Product Monetization & Operations",complete_scan
+html:apple:senior-retail-security-business-partner-manager,2027-01-01T11:12:58.643Z,2026-12-31T19:12:59.255Z,0.7,Apple,Senior Retail Security Business Partner Manager,complete_scan
+ashby:hackerone:f5893a1e-424c-4a5f-afdb-498602eb2ab5,2027-01-01T11:12:58.643Z,2026-12-07T22:23:19.956Z,24.5,HackerOne,"Field and Partner Marketing Lead, AMER",complete_scan
+gh:mongodb:8256571,2027-01-01T11:12:58.643Z,2026-11-19T19:34:22.449Z,42.7,MongoDB,"VP, Corporate Controller",complete_scan
+gh:spacex:8784022002,2027-01-01T11:12:58.643Z,2026-11-20T04:50:02.629Z,42.3,SpaceX,"Data Engineer, Ground Network Engineering (Gateway)",complete_scan
+gh:spacex:8999001002,2027-01-01T11:12:58.643Z,2026-12-23T23:04:07.997Z,8.5,SpaceX,Supply Chain Planning Manager (Starshield),complete_scan
+cisco:rss:CISCISGLOBAL2024745EXTERNALENGLOBAL,2027-01-01T11:12:58.643Z,2026-12-24T11:13:04.901Z,8,Cisco,Software Engineering Technical Leader,complete_pass
+cisco:rss:CISCISGLOBAL2026987EXTERNALENGLOBAL,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Cisco,Business Operations Analyst (Onsite),complete_pass
+cisco:rss:CISCISGLOBAL2021200EXTERNALENGLOBAL,2027-01-01T11:12:58.643Z,2026-11-22T22:02:50.277Z,39.5,Cisco,Senior Software Engineer,complete_pass
+cisco:rss:CISCISGLOBAL2027076EXTERNALENGLOBAL,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Cisco,"Leader, Business Product Management",complete_pass
+radancy:panw:103229860608,2027-01-01T11:12:58.643Z,2026-12-17T11:12:51.763Z,15,Palo Alto Networks,Mdr Analyst Unit 42,complete_scan
+avature:deloitte:372922,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Quantum Computing – Quantum Product & Engineering Manager_Products & Platforms,complete_search
+avature:deloitte:372520,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services-ConvergeHEALTH - Health Care Analytics and AI Senior Product Owner- Products & Platforms,complete_search
+avature:deloitte:359948,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services-IntelligentOps - VP of Business Development (Senior Manager)-Innovation_Delivery_Transformation,complete_search
+avature:deloitte:372925,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Quantum Computing – Research Manager, Research & Delivery _Products & Platforms",complete_search
+avature:deloitte:359453,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services-Customer-Sales & Service-Oracle Cx Field Service, Manager, Functional Transformation, L-55",complete_search
+avature:deloitte:352972,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,OneStream Manager,complete_search
+avature:deloitte:354697,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Oracle EPM Manager - FCCS,complete_search
+avature:deloitte:368451,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Global Audit and Assurance Technology Risk & Compliance Manager,complete_search
+avature:deloitte:373244,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Facilitator and Project Strategy Manager,complete_search
+avature:deloitte:360330,2027-01-01T11:12:58.643Z,2026-12-08T15:13:06.692Z,23.8,Deloitte,Finance Managed Services Manager - Controllership & Record-to-Report | Consumer Industry,complete_search
+avature:deloitte:360211,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Finance Managed Services Manager - Controllership & Record-to-Report | Financial Services Industry,complete_search
+avature:deloitte:360329,2027-01-01T11:12:58.643Z,2026-12-08T15:13:06.692Z,23.8,Deloitte,"Finance Managed Services Manager - Controllership & Record-to-Report | Technology, Media, & Telecom Industry",complete_search
+avature:deloitte:367379,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Business Financial Manager, Controllership",complete_search
+avature:deloitte:360331,2027-01-01T11:12:58.643Z,2026-12-10T15:13:00.978Z,21.8,Deloitte,Finance Managed Services Manager - Controllership & Record-to-Report | Life Sciences & Healthcare Industry,complete_search
+avature:deloitte:360328,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Finance Managed Services Manager - Controllership & Record-to-Report | Energy, Resources & Industrials Industry",complete_search
+avature:deloitte:366477,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Senior Manager, Finance Managed Services - Controllership & Record-to-Report | Life Sciences & Health Care Industry",complete_search
+avature:deloitte:366478,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Senior Manager, Finance Managed Services - Controllership & Record-to-Report | Energy, Resources & Industrials Industry",complete_search
+avature:deloitte:365464,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager - Clinical Documentation Specialist,complete_search
+avature:deloitte:366483,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Senior Manager, Finance Managed Services - Controllership & Record-to-Report | Technology, Media, & Telecom Industry",complete_search
+avature:deloitte:353956,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager - Pricing & Contracts,complete_search
+avature:deloitte:373135,2027-01-01T11:12:58.643Z,2026-11-22T15:57:15.604Z,39.8,Deloitte,Data Lead -Senior Consultant-AI&E,complete_search
+avature:deloitte:365805,2027-01-01T11:12:58.643Z,2026-11-30T14:42:56.934Z,31.9,Deloitte,Software Engineer III - Full-stack Developer with Anthropic Experience,complete_search
+avature:deloitte:376918,2027-01-01T11:12:58.643Z,2026-12-31T11:12:59.930Z,1,Deloitte,Sr. SRE Engineer Consultant,complete_search
+avature:deloitte:361781,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,RightAngle Manager – Commodity Product Solutions,complete_search
+avature:deloitte:375908,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Product Engineering Delivery Manager, Applied AI",complete_search
+avature:deloitte:364827,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services - Regulatory Compliance Consultant - Strategy, Growth, and Transformation - FY27 (364827) AW",complete_search
+avature:deloitte:364848,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services - Regulatory Compliance Senior Consultant - Strategy, Growth, and Transformation - FY27 (364848) AW",complete_search
+avature:deloitte:372198,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E - GPS Consulting Services - Product Manager - Top Secret clearance | Senior Engineering Management Specialist - AI&E / EAAS - CORE - (mysource ID: 765103) - DAB,complete_search
+avature:deloitte:378136,2027-01-01T11:12:58.643Z,2026-12-14T19:12:53.347Z,17.7,Deloitte,US E - GPS Consulting Services - Project Manager - Top Secret clearance | PROJECT - Senior Engineering Management Specialist - AI&E / EAAS - Project - (mysource ID: 779681) - DAB,complete_search
+avature:deloitte:368859,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services-Supply Chain Agentic Solutions Manager-EP/SCNO (368859),complete_search
+avature:deloitte:366141,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager – Capital Markets Operations and Technology,complete_search
+avature:deloitte:374202,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E- GPS Consulting Services- Core- Senior Manager Customer Experience (CX)- Customer/CS&D- Profile (AS),complete_search
+avature:deloitte:378368,2027-01-01T11:12:58.643Z,2026-12-15T11:13:02.627Z,17,Deloitte,Patient Services Delivery Manager,complete_search
+avature:deloitte:375754,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E- GPS Consulting Services- Core- Manager Customer Experience (CX)- Customer/CS&D- Profile (AS),complete_search
+avature:deloitte:361692,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager – Semiconductor Operations,complete_search
+avature:deloitte:354942,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Identity - CIAM Engineering Manager,complete_search
+avature:deloitte:350229,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber ServiceNow Manager,complete_search
+avature:deloitte:373700,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services - Manager – Capital Markets Operations & Trade Risk - FY27 (373700) AW,complete_search
+avature:deloitte:378232,2027-01-01T11:12:58.643Z,2026-12-15T19:12:59.294Z,16.7,Deloitte,Manager - Sports Performance Content & Experience Activation - Sports Platforms,complete_search
+avature:deloitte:361214,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Senior Manager - Technology Resilience FDE,complete_search
+avature:deloitte:377690,2027-01-01T11:12:58.643Z,2026-12-08T22:22:09.784Z,23.5,Deloitte,US E - GPS Consulting Services- Construction Project Manager L45- Core - S&T/SIRER MySource #796052 (AJ),complete_search
+avature:deloitte:375545,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E – GPS – Consulting Services – OPAL Developer/Implementor – EP/Oracle – Core/L55 – MySource #789152,complete_search
+avature:deloitte:356024,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services-Customer-Sales & Service-Salesforce CPQ, Senior Manager, Technical Transformation, L-65",complete_search
+avature:deloitte:368781,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,GPS HST Engineering Delivery Manager,complete_search
+avature:deloitte:356022,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services-Customer-Sales & Service-Salesforce CPQ, Manager, Technical Transformation, L-55",complete_search
+avature:deloitte:379380,2027-01-01T11:12:58.643Z,2026-12-24T22:11:12.779Z,7.5,Deloitte,Reconciliation Support Manager,complete_search
+avature:deloitte:353439,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services-Customer-Sales & Service-Amazon Connect, Manager, Technical Transformation, L-55",complete_search
+avature:deloitte:373357,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Manager, Financial Crime Services - Federal Healthcare Fraud, Waste, and Abuse",complete_search
+avature:deloitte:355810,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services-Customer-Sales & Service-SPM, Manager, Functional Transformation, L-55",complete_search
+avature:deloitte:379322,2027-01-01T11:12:58.643Z,2026-12-23T19:13:04.183Z,8.7,Deloitte,"Workday AMS Manager, HCM Optimization",complete_search
+avature:deloitte:371667,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Wealth Management & Trust Operations – Investment Management Manager,complete_search
+avature:deloitte:379081,2027-01-01T11:12:58.643Z,2026-12-18T23:13:03.794Z,13.5,Deloitte,"Manager, Financial Statement Audit",complete_search
+avature:deloitte:364556,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Identity - Saviynt Engineering Manager,complete_search
+avature:deloitte:352899,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services-Customer-Sales & Service-Google Gemini, Manager, Technical Transformation, L-55",complete_search
+avature:deloitte:371668,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Private Markets Manager,complete_search
+avature:deloitte:371671,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Transfer Agency and Tokenization – Investment Management Manager,complete_search
+avature:deloitte:366929,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Manager, Employment Tax - Global Employer Services",complete_search
+avature:deloitte:364080,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"CCaaS x AI, Manager, Technical Transformation",complete_search
+avature:deloitte:350656,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Manager - Technology Resilience,complete_search
+avature:deloitte:357205,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Commodity Trading & Value Chain Optimization Manager,complete_search
+avature:deloitte:353038,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Manager - AI SOC,complete_search
+avature:deloitte:350695,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,SAP Treasury Transformation Manager,complete_search
+avature:deloitte:350687,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Treasury Transformation Manager - Kyriba,complete_search
+avature:deloitte:364519,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,SAP S/4HANA Commodity Management Manager – Trading Transformation,complete_search
+avature:deloitte:374621,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Project - Manager, Forensics and Investigations, eDiscovery & Litigation Support",complete_search
+avature:deloitte:352871,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Salesforce CPQ Manager, Functional Transformation",complete_search
+avature:deloitte:353559,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Data Protection/PKI Manager,complete_search
+avature:deloitte:353001,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,PU&R Contact Center Operations and Transformation Manager,complete_search
+avature:deloitte:372541,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Cyber Senior Manager - Strategy, Growth, and Transformation",complete_search
+avature:deloitte:360754,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Manager - Technology Resilience FDE,complete_search
+avature:deloitte:352372,2027-01-01T11:12:58.643Z,2026-12-21T23:13:03.307Z,10.5,Deloitte,Cyber Data Protection Manager,complete_search
+avature:deloitte:361755,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Identity - PlainID/PBAC Engineering Manager II,complete_search
+avature:deloitte:353565,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Digital Assets Technical Architect,complete_search
+avature:deloitte:366970,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Lead AI Governance Analytics and Insights Engineer II,complete_search
+avature:deloitte:372625,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Network Engineer - Mid/Sr,complete_search
+avature:deloitte:362221,2027-01-01T11:12:58.643Z,2026-11-24T20:42:14.987Z,37.6,Deloitte,Oracle Technical Implementation Senior Consultant,complete_search
+avature:deloitte:379317,2027-01-01T11:12:58.643Z,2026-12-23T19:13:04.183Z,8.7,Deloitte,"Delivery Consultant, UX Design",complete_search
+avature:deloitte:357093,2027-01-01T11:12:58.643Z,2026-11-30T14:42:56.934Z,31.9,Deloitte,Cyber Identity - SailPoint Senior Consultant - Senior Engineering Management Specialist,complete_search
+avature:deloitte:350406,2027-01-01T11:12:58.643Z,2026-11-30T14:42:56.934Z,31.9,Deloitte,CyberArk Senior Consultant,complete_search
+avature:deloitte:353786,2027-01-01T11:12:58.643Z,2026-11-30T14:42:56.934Z,31.9,Deloitte,Data Scientist - National Federal Tax Services,complete_search
+avature:deloitte:367571,2027-01-01T11:12:58.643Z,2026-12-29T23:12:59.937Z,2.5,Deloitte,Performance & Cost Improvement Manager,complete_search
+avature:deloitte:376789,2027-01-01T11:12:58.643Z,2026-11-30T23:27:16.922Z,31.5,Deloitte,US E - Consulting Services - IT Project Manager - Non-Degree - FT/GBS - Core/L55 - G200 - MySource #773647,complete_search
+avature:deloitte:372285,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E - Consulting Services - Manager, Functional Transformation - ServiceNow HRSD - HC - HRST",complete_search
+avature:deloitte:377992,2027-01-01T11:12:58.643Z,2026-12-10T23:12:54.483Z,21.5,Deloitte,Financial Reporting Specialist Manager,complete_search
+avature:deloitte:377014,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,Information System Security Engineer (ISSE) Manager,complete_search
+avature:deloitte:377120,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,"Defense Cyber Operations (DCO) Engineer, Manager- Colorado Springs, CO",complete_search
+avature:deloitte:352069,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,M&A Human Capital Diligence Manager,complete_search
+avature:deloitte:375626,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services- Merchandising Transformation Senior Manager – Consumer -C-CS&D (375626),complete_search
+avature:deloitte:375620,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services- Merchandising Transformation Manager-C-CS&D (375620),complete_search
+avature:deloitte:377722,2027-01-01T11:12:58.643Z,2026-12-09T15:12:58.685Z,22.8,Deloitte,Program Manager (CRM),complete_search
+avature:deloitte:379077,2027-01-01T11:12:58.643Z,2026-12-18T23:13:03.794Z,13.5,Deloitte,Medicaid Senior Manager,complete_search
+avature:deloitte:371835,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager,complete_search
+avature:deloitte:378264,2027-01-01T11:12:58.643Z,2026-12-14T15:12:52.491Z,17.8,Deloitte,"Specialist Manager, Culture Inclusion & Belonging",complete_search
+avature:deloitte:355028,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Technology Strategy Manager,complete_search
+avature:deloitte:375195,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Deloitte,US E-Consulting Services- Innovation & Delivery Transformation Products+ - Product Management Excellence Lead_Products & Platforms,complete_search
+avature:deloitte:379005,2027-01-01T11:12:58.643Z,2026-12-18T19:12:56.090Z,13.7,Deloitte,US E-GPS Consulting Services-PPBE Domain SM-RR&F/R&FR-Domain/L65 (PD1),complete_search
+avature:deloitte:379045,2027-01-01T11:12:58.643Z,2026-12-18T19:12:56.090Z,13.7,Deloitte,Cyber Operate Manager - Detect and Respond,complete_search
+avature:deloitte:375789,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services - Manager, Retail Banking Transformation",complete_search
+avature:deloitte:378524,2027-01-01T11:12:58.643Z,2026-12-15T22:11:00.009Z,16.5,Deloitte,US E – GPS – Consulting Services – PMO Lead ND – FT/FO – Project/L55 – MySource #792276,complete_search
+avature:deloitte:363816,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Merger and Acquisitions Financial Due Diligence Private Equity Senior Manager,complete_search
+avature:deloitte:363829,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Merger and Acquisitions Financial Due Diligence Senior Manager ERI/Infrastructure,complete_search
+avature:deloitte:379027,2027-01-01T11:12:58.643Z,2026-12-20T19:12:55.557Z,11.7,Deloitte,Insurance Business Solutions Lead,complete_search
+avature:deloitte:366744,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Tax Senior Manager - IM Private Wealth,complete_search
+avature:deloitte:368856,2027-01-01T11:12:58.643Z,2026-11-30T23:27:16.922Z,31.5,Deloitte,Senior Network Engineer (On-site Colorado Springs),complete_search
+avature:deloitte:377704,2027-01-01T11:12:58.643Z,2026-12-09T15:12:58.685Z,22.8,Deloitte,US E-Consulting Services-Business Strategy Senior Manager-S&T Strategy ES&G-NAT-MD (377704),complete_search
+avature:deloitte:371247,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Senior Manager,complete_search
+avature:deloitte:378954,2027-01-01T11:12:58.643Z,2026-12-17T23:12:57.299Z,14.5,Deloitte,Cyber Operate Manager,complete_search
+avature:deloitte:378606,2027-01-01T11:12:58.643Z,2026-12-16T15:12:54.599Z,15.8,Deloitte,US E - GPS Consulting Services - ServiceNow Developer - EP/SNOW - Core/L55 - Profile Hire,complete_search
+avature:deloitte:377274,2027-01-01T11:12:58.643Z,2026-12-09T22:59:25.102Z,22.5,Deloitte,"Senior Manager, Forensic Analytics - Legal & Compliance Architect",complete_search
+avature:deloitte:352088,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,M&A Financial Due Diligence Manager,complete_search
+avature:deloitte:368870,2027-01-01T11:12:58.643Z,2026-12-18T11:12:59.766Z,14,Deloitte,US E-Consulting Services – Sr. Consultant – S&T/Strategy/I&RE – Maximo (Functional) – 368870 – OK,complete_search
+avature:deloitte:375613,2027-01-01T11:12:58.643Z,2026-11-28T02:11:08.719Z,34.4,Deloitte,Merchandising Transformation Senior Consultant,complete_search
+avature:deloitte:364317,2027-01-01T11:12:58.643Z,2026-11-23T13:31:29.972Z,38.9,Deloitte,"Delivery Consultant, UX Design",complete_search
+avature:deloitte:364856,2027-01-01T11:12:58.643Z,2026-11-23T13:31:29.972Z,38.9,Deloitte,"Delivery Analyst, UX Design",complete_search
+avature:deloitte:376938,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Deloitte,"US E - GPS Consulting - L55 Product/Development Manager (779681, 788658) - AI&E/EaaS - Project - KOB",complete_search
+avature:deloitte:376423,2027-01-01T11:12:58.643Z,2026-11-23T22:48:25.691Z,38.5,Deloitte,US E - GPS Consulting - L45 Product/Development Manager (779681) - AI&E/EaaS - Project - KOB,complete_search
+avature:deloitte:366773,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,US E-Consulting Services - Cyber Security & Risk Strategy Manager - Cyber Strategy & Transformation - 366773 - (CW) FY27,complete_search
+avature:deloitte:373360,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services - WMS Solution Architect Manager EP/SCNO,complete_search
+avature:deloitte:372315,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,WMS Architect - Senior Manager,complete_search
+avature:deloitte:372629,2027-01-01T11:12:58.643Z,2026-12-16T23:12:58.909Z,15.5,Deloitte,"US E ES - Manager, Strategy, Growth, and Transformation - JG",complete_search
+avature:deloitte:352226,2027-01-01T11:12:58.643Z,2026-12-18T23:13:03.794Z,13.5,Deloitte,M&A Strategy & Governance Manager,complete_search
+avature:deloitte:369461,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services- Techno-Functional PLM Consulting Manager - Chemicals/Advanced Materials - EP/SCNO FY27,complete_search
+avature:deloitte:374171,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,PLM (Centric/Flex) Functional Manager FY27,complete_search
+avature:deloitte:374172,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services- PLM (Centric/Flex) Techno-Functional CPG Solution Architect Manager FY27,complete_search
+avature:deloitte:351986,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Integrated Manufacturing Ops Architect Manager,complete_search
+avature:deloitte:351992,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services- Reliability & Maintenance Digital Transformation Senior Manager Architect - Downstream/Chemicals FY27,complete_search
+avature:deloitte:375812,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services Physical AI Manager EP/SCNO (375812),complete_search
+avature:deloitte:375884,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services Physical AI Senior Manager EP/SCNO (375884),complete_search
+avature:deloitte:367260,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Oracle Tech Cloud Manager,complete_search
+avature:deloitte:374104,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Life Sciences Market Access Manager,complete_search
+avature:deloitte:374105,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Life Sciences Market Access Senior Manager,complete_search
+avature:deloitte:366681,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Oracle Gen AI Manager,complete_search
+avature:deloitte:378675,2027-01-01T11:12:58.643Z,2026-12-16T23:12:58.909Z,15.5,Deloitte,Life Sciences Customer and Commercial Strategy Senior Manager,complete_search
+avature:deloitte:369390,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services - Manager-Velocity - RFR-Risk Technology, Data - AB - (369390)",complete_search
+avature:deloitte:356096,2027-01-01T11:12:58.643Z,2026-11-30T23:27:16.922Z,31.5,Deloitte,US E-Consulting Services - Manager - S&T M&A Dilg&Trans TS&D FDD Data Analytics (DTBA) - TK FY27 (356096),complete_search
+avature:deloitte:372491,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Salesforce Technical Architect - Project, Manager Technical Transformation",complete_search
+avature:deloitte:363531,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E - Tax - Manager – National Tax - Technical Product Owner (TPO) (TTO - P&A Asset Portfolio),complete_search
+avature:deloitte:372701,2027-01-01T11:12:58.643Z,2026-12-10T23:12:54.483Z,21.5,Deloitte,Payroll Strategy and Operate Manager,complete_search
+avature:deloitte:372765,2027-01-01T11:12:58.643Z,2026-12-10T23:12:54.483Z,21.5,Deloitte,Payroll Strategy and Operate Senior Manager,complete_search
+avature:deloitte:350208,2027-01-01T11:12:58.643Z,2026-12-04T19:11:05.510Z,27.7,Deloitte,"Senior Manager, Capital Markets Transactions",complete_search
+avature:deloitte:374170,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Manager, Payroll Solutions Architect",complete_search
+avature:deloitte:362321,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,ServiceNow Manager,complete_search
+avature:deloitte:374418,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Investment Management & Trust Operations Senior Manager,complete_search
+avature:deloitte:375068,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services- Healthcare Product Strategy Senior Manager-C-CS&D (375068),complete_search
+avature:deloitte:375064,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services-Healthcare Product Strategy & Design –Consultant-C-CS&D (375064),complete_search
+avature:deloitte:375065,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services- Healthcare Product Strategy & Design – Senior Consultant-C-CS&D (375065),complete_search
+avature:deloitte:366844,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Healthcare Marketing Strategy Manager,complete_search
+avature:deloitte:378000,2027-01-01T11:12:58.643Z,2026-12-10T23:12:54.483Z,21.5,Deloitte,ServiceNow Developer - Managed Services,complete_search
+avature:deloitte:375433,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services-Commercialization Group Product Manager-Products & Platforms,complete_search
+avature:deloitte:365661,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services-ConvergeHEALTH Life Sciences - Product Management & Strategy Manager-Innovation_Delivery_Transformation,complete_search
+avature:deloitte:350268,2027-01-01T11:12:58.643Z,2026-12-18T11:12:59.766Z,14,Deloitte,Software Engineer III- AI & Engineering/Software as a Service,complete_search
+avature:deloitte:376274,2027-01-01T11:12:58.643Z,2026-11-23T22:05:06.157Z,38.5,Deloitte,US E - GPS Consulting Services - BenefitsIQ Health and Wellness Product Manager II - HC/IIO - Core - MySource #759295 (JK),complete_search
+avature:deloitte:367322,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Engineering Delivery Manager II,complete_search
+avature:deloitte:378155,2027-01-01T11:12:58.643Z,2026-12-11T23:12:57.231Z,20.5,Deloitte,US E- GPS Consulting Services- Core- Manager Customer Experience (CX)- Customer/CS&D- Profile (AS),complete_search
+avature:deloitte:375814,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Manager, Total Rewards, Benefits Administration",complete_search
+avature:deloitte:370605,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Engineering Delivery Manager II,complete_search
+avature:deloitte:378208,2027-01-01T11:12:58.643Z,2026-12-12T11:12:53.358Z,20,Deloitte,Project - Health Data and Performance Management Project Manager,complete_search
+avature:deloitte:378207,2027-01-01T11:12:58.643Z,2026-12-12T11:12:53.358Z,20,Deloitte,Project - Health Research and Evaluation Project Manager,complete_search
+avature:deloitte:378205,2027-01-01T11:12:58.643Z,2026-12-12T11:12:53.358Z,20,Deloitte,"Manager, Federal Health Strategy, Growth, and Transformation",complete_search
+avature:deloitte:378206,2027-01-01T11:12:58.643Z,2026-12-12T11:12:53.358Z,20,Deloitte,Project - Federal Health Project Manager,complete_search
+avature:deloitte:374532,2027-01-01T11:12:58.643Z,2026-11-30T14:42:56.934Z,31.9,Deloitte,"Project - Manager, Industrial Base Policy",complete_search
+avature:deloitte:371253,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Rural Health Senior Manager,complete_search
+avature:deloitte:370341,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Project - Manager, Industrial Base Policy",complete_search
+avature:deloitte:375166,2027-01-01T11:12:58.643Z,2026-12-17T23:12:57.299Z,14.5,Deloitte,Capital Projects Manager - Utilities,complete_search
+ms:eightfold:1970393557041562,2027-01-01T11:12:58.643Z,2026-11-28T14:50:06.897Z,33.8,Microsoft,Senior Systems Engineer- Bill of Materials & Configuration Control,complete_pass
+ms:eightfold:1970393557043763,2027-01-01T11:12:58.643Z,2026-11-28T14:50:06.897Z,33.8,Microsoft,Applied Scientist - AI Experiences Search,complete_pass
+ms:eightfold:1970393557043771,2027-01-01T11:12:58.643Z,2026-11-19T20:33:44.484Z,42.6,Microsoft,"Senior Product Manager, Excel Copilot",complete_pass
+ms:eightfold:1970393557077582,2027-01-01T11:12:58.643Z,2026-12-04T00:34:05.186Z,28.4,Microsoft,Principal Software Engineer- CTJ-Poly,complete_pass
+avature:deloitte:352834,2027-01-01T11:12:58.643Z,2026-12-16T23:12:58.909Z,15.5,Deloitte,Mergers and Acquisitions Product Technology Diligence Senior Manager,complete_search
+avature:deloitte:376458,2027-01-01T11:12:58.643Z,2026-11-24T16:04:32.972Z,37.8,Deloitte,Healthcare Revenue Cycle Manager,complete_search
+avature:deloitte:371319,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Healthcare Operations Manager,complete_search
+avature:deloitte:375973,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Logistics Planner, Strategy, Growth, and Transformation, Manager",complete_search
+avature:deloitte:377013,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,Information System Security Officer (ISSO) Manager,complete_search
+avature:deloitte:375830,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,SAP AI Transformation – Manager – SAP Finance,complete_search
+avature:deloitte:364658,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,"Senior Manager, Healthcare Solutions",complete_search
+avature:deloitte:377993,2027-01-01T11:12:58.643Z,2026-12-10T23:12:54.483Z,21.5,Deloitte,"US E - ES -Internal Services - Leadership Excellence Business Advisory, Product Manager",complete_search
+avature:deloitte:375375,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Manager, Program and Project Management",complete_search
+avature:deloitte:376113,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,Oracle ERP Delivery Manager,complete_search
+avature:deloitte:375308,2027-01-01T11:12:58.643Z,2026-12-08T18:08:16.982Z,23.7,Deloitte,"Project - Senior Manager, Program Management - Active TS/SCI w/ Poly",complete_search
+avature:deloitte:370006,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services-Commerce Product Manager-AM&C (370006),complete_search
+avature:deloitte:351753,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services - MES Solution Architect Manager (iBase-t Solumina) FY27,complete_search
+avature:deloitte:378542,2027-01-01T11:12:58.643Z,2026-12-15T22:11:00.009Z,16.5,Deloitte,Merger and Acquisitions Financial Due Diligence Senior Manager,complete_search
+avature:deloitte:373851,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Senior Manager, ServiceNow HRSD Program and Solution Management",complete_search
+avature:deloitte:354801,2027-01-01T11:12:58.643Z,2026-11-23T22:48:25.691Z,38.5,Deloitte,US E-Consulting Services-Business Strategy Manager-S&T Strategy ES&G-NAT (354801),complete_search
+avature:deloitte:369018,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Operate Senior Manager- Detect and Respond,complete_search
+avature:deloitte:375977,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Data Platform Engineering Manager,complete_search
+avature:deloitte:377845,2027-01-01T11:12:58.643Z,2026-12-09T22:59:25.102Z,22.5,Deloitte,"Manager, Mission and Program Strategy, Growth, and Transformation",complete_search
+avature:deloitte:377665,2027-01-01T11:12:58.643Z,2026-12-08T20:29:22.738Z,23.6,Deloitte,"OneStream Senior Developer Delivery Manager, AI and Analytics Solutions",complete_search
+avature:deloitte:377719,2027-01-01T11:12:58.643Z,2026-12-09T17:20:47.792Z,22.7,Deloitte,"Business Analyst - Strategy, Growth, and Transformation Consultant",complete_search
+avature:deloitte:378149,2027-01-01T11:12:58.643Z,2026-12-11T19:12:54.335Z,20.7,Deloitte,"US E - GPS Consulting Services - Strategy, Growth, and Transformation Domain Senior Manager- AI&E / IS - Domain - L65 - DAB",complete_search
+avature:deloitte:376230,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,PMO Lead Project Finance Managed Services Manager,complete_search
+avature:deloitte:355600,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Network Security Architecture – Senior Manager,complete_search
+avature:deloitte:364889,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Cyber Zscaler Network Security Engineering Manager / Manager, Strategy, Growth, and Transformation",complete_search
+avature:deloitte:365595,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Network Security Architecture - Manager,complete_search
+avature:deloitte:371416,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"ConvergeCONSUMER, FDE Sales & Delivery Lead_Products & Platforms",complete_search
+avature:deloitte:360429,2027-01-01T11:12:58.643Z,2026-11-23T13:31:29.972Z,38.9,Deloitte,"Senior, Technology Innovation - Tax Transformation",complete_search
+avature:deloitte:368353,2027-01-01T11:12:58.643Z,2026-11-23T13:31:29.972Z,38.9,Deloitte,Lead Adobe Commerce Architect,complete_search
+avature:deloitte:377934,2027-01-01T11:12:58.643Z,2026-12-10T19:12:50.731Z,21.7,Deloitte,Manager – Digital Assets - AML/KYC/BSA Knowledge,complete_search
+avature:deloitte:363375,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Mergers & Acquisitions Finance and Operations Manager,complete_search
+avature:deloitte:373110,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,Analytics and Insights Senior Manager,complete_search
+avature:deloitte:375741,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,IT Project Manager - TS/SCI w/Poly Required,complete_search
+avature:deloitte:367960,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Project Manager - Design and Visual Communications - TS/SCI Polygraph,complete_search
+avature:deloitte:377530,2027-01-01T11:12:58.643Z,2026-12-07T22:23:19.956Z,24.5,Deloitte,ERP Modernization Manager with Secret Clearance,complete_search
+avature:deloitte:371860,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Manager, Audit and Assurance Controllership - Workiva",complete_search
+avature:deloitte:373200,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Logistics Management and Ship Parts Validation Senior Consultant- Secret Cleared,complete_search
+avature:deloitte:350381,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services-Life Actuary Consulting Manager HC/IIO (350381),complete_search
+avature:deloitte:377325,2027-01-01T11:12:58.643Z,2026-12-04T19:11:05.510Z,27.7,Deloitte,Direct Sourcing Manager,complete_search
+avature:deloitte:367283,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager – Capital Markets Surveillance Technology & Implementation,complete_search
+avature:deloitte:358310,2027-01-01T11:12:58.643Z,2026-12-05T01:52:45.002Z,27.4,Deloitte,"Manager, Industry Solutions, Investment Wealth Management",complete_search
+avature:deloitte:360348,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,CATMS and Correspondence Transformation Consultant,complete_search
+avature:deloitte:361782,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,RightAngle Senior Manager – Commodity Product Solutions,complete_search
+avature:deloitte:377533,2027-01-01T11:12:58.643Z,2026-12-07T22:23:19.956Z,24.5,Deloitte,US E-Consulting Services E2E Supply Chain Strategy & Transformation SM EP/SCNO FY27,complete_search
+avature:deloitte:376910,2027-01-01T11:12:58.643Z,2026-12-04T00:34:05.186Z,28.4,Deloitte,"Project - Manager, Financial Crime and Healthcare Fraud Services",complete_search
+avature:deloitte:372245,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,AI Security Senior Manager,complete_search
+avature:deloitte:377402,2027-01-01T11:12:58.643Z,2026-12-04T19:11:05.510Z,27.7,Deloitte,Performance & Cost Improvement Senior Manager,complete_search
+avature:deloitte:376183,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Capital Projects Manager – Oil & Gas,complete_search
+avature:deloitte:370470,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Information System Security Engineer (ISSE) Manager,complete_search
+avature:deloitte:369218,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager,complete_search
+avature:deloitte:365901,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager,complete_search
+avature:deloitte:374572,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Manager, Contracts and Procurement Management",complete_search
+avature:deloitte:355550,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"AI Engineer, Manager - Tax Transformation",complete_search
+avature:deloitte:377174,2027-01-01T11:12:58.643Z,2026-12-04T00:34:05.186Z,28.4,Deloitte,Information Systems Security Manager (ISSM),complete_search
+avature:deloitte:376182,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Services Manager - Deputy BISO,complete_search
+avature:deloitte:377233,2027-01-01T11:12:58.643Z,2026-12-04T00:34:05.186Z,28.4,Deloitte,Supply Chain as a Service Senior Manager,complete_search
+avature:deloitte:377165,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,US E-Consulting Services – Manager – S&T/Strategy/I&RE – RE Tech (Technical Transformation) – 377165 – OK,complete_search
+avature:deloitte:368933,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager,complete_search
+avature:deloitte:376836,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Deloitte,Engineering Delivery Manager,complete_search
+avature:deloitte:373026,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Human Capital Manager, Implementation Training Lead",complete_search
+avature:deloitte:375026,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Operate - Service Delivery Manager,complete_search
+avature:deloitte:374422,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Cyber Senior Manager: AI Security, Infrastructure",complete_search
+avature:deloitte:376892,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Deloitte,DevOps Engineer with Python Development and AI Skills,complete_search
+avature:deloitte:372240,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Financial Accounting Operations Controllership Manager,complete_search
+avature:deloitte:350468,2027-01-01T11:12:58.643Z,2026-12-05T17:27:31.895Z,26.7,Deloitte,Data Engineer,complete_search
+avature:deloitte:365424,2027-01-01T11:12:58.643Z,2026-11-30T14:42:56.934Z,31.9,Deloitte,DevOps Engineer III,complete_search
+avature:deloitte:376625,2027-01-01T11:12:58.643Z,2026-11-30T14:42:56.934Z,31.9,Deloitte,Transportation Operations Specialist,complete_search
+avature:deloitte:353887,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services-ConvergeProsperity - Product Forward Deployed Engineer, Insurance Growth Suite (Manager)-Products & Platforms",complete_search
+avature:deloitte:369677,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Data and AI Policies & Enablement Senior Manager,complete_search
+avature:deloitte:376811,2027-01-01T11:12:58.643Z,2026-11-30T23:27:16.922Z,31.5,Deloitte,Property Accounting and Controllership Manager,complete_search
+avature:deloitte:368750,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager,complete_search
+avature:deloitte:353910,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Property, Plant, and Equipment (PP&E) Specialist Controllership Manager",complete_search
+avature:deloitte:369391,2027-01-01T11:12:58.643Z,2026-11-30T14:42:56.934Z,31.9,Deloitte,Senior Consultant-Data Risk Management,complete_search
+avature:deloitte:364874,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E-Consulting Services - Regulatory Compliance Manager - Strategy, Growth, and Transformation - FY27 (364874) AW",complete_search
+avature:deloitte:377127,2027-01-01T11:12:58.643Z,2026-12-04T19:11:05.510Z,27.7,Deloitte,US E-Consulting Services-Business Strategy Senior Manager-S&T Strategy ES&G-NAT-MD (377127),complete_search
+avature:deloitte:372097,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Healthcare Operations Manager,complete_search
+avature:deloitte:375228,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,O&M Lead Security Engineer II,complete_search
+avature:deloitte:375056,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Security & Testing Engineering,complete_search
+avature:deloitte:376919,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Deloitte,AI and Data Science Engineer II - Marketing Measurement,complete_search
+avature:deloitte:368537,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Manager,complete_search
+avature:deloitte:376832,2027-01-01T11:12:58.643Z,2026-11-30T23:27:16.922Z,31.5,Deloitte,"Delivery Engineer Manager II with AI, IaC, CI/CS, Containerization, and GitHub Experience",complete_search
+avature:deloitte:377000,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,"Senior Manager, Washington National Tax - Compensation and Benefits",complete_search
+avature:deloitte:364666,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E – GPS Consulting – Momentum Financials Functional Support (TS/SCI W/ CI Poly Required)– FT/BF – Project – MS 741685,complete_search
+avature:deloitte:370260,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Manager, AI Risk & Validation",complete_search
+avature:deloitte:371729,2027-01-01T11:12:58.643Z,2026-11-23T13:31:29.972Z,38.9,Deloitte,Data Engineer II,complete_search
+avature:deloitte:360540,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Program Senior Manager,complete_search
+avature:deloitte:360539,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"US E - GPS Cyber ES Core, Program Manager, L55, MySource 749636, LL",complete_search
+avature:deloitte:376413,2027-01-01T11:12:58.643Z,2026-11-23T22:05:06.157Z,38.5,Deloitte,Engineering Delivery Manager II,complete_search
+avature:deloitte:366899,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Snowflake Finance Data & AI Architect Manager,complete_search
+avature:deloitte:372866,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Strategic Communications Manager, Technical Transformation",complete_search
+avature:deloitte:375719,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Working Capital Fund Finance Manager,complete_search
+avature:deloitte:373036,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Human Capital Manager, Implementation OCM Lead",complete_search
+avature:deloitte:371090,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Workday OCM Communications Manager (Project) - TS/SCI (Polygraph eligible),complete_search
+avature:deloitte:373179,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Rural Health Performance & Transformation Manager,complete_search
+avature:deloitte:372308,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Rural Health Performance and Transformation Manager,complete_search
+avature:deloitte:369647,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Supply Chain Optimization Data Scientist Manager,complete_search
+avature:deloitte:351386,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,US E-Consulting Services - MES Solution Architect Manager (Appriso/Opcenter/Aveva) FY27,complete_search
+avature:deloitte:371845,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,"Project - Manager, Legal Trainer Analytics and Insights Engineer III",complete_search
+avature:deloitte:371701,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,Cyber Senior Manager - ASM Vulnerability Management - Patching,complete_search
+avature:deloitte:376380,2027-01-01T11:12:58.643Z,2026-11-23T22:05:06.157Z,38.5,Deloitte,US E GPS Consulting - Manager Functional Transformation - Customer / S&S - Core - Transfer - EB,complete_search
+avature:deloitte:376517,2027-01-01T11:12:58.643Z,2026-11-24T20:42:14.987Z,37.6,Deloitte,"Senior Manager, Washington National Tax - Policy",complete_search
+avature:deloitte:354009,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Deloitte,Capital Projects Manager - Project Delivery,complete_search
+avature:deloitte:371551,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Deloitte,NVTI | New Ventures | Deloitte Catalyst Silicon Valley Leader (Senior Manager),complete_search
+ashby:verne:a7d1d847-b050-4ed8-92d6-7c224b3d3041,2027-01-01T11:12:58.643Z,2026-11-25T04:15:57.751Z,37.3,Verne Robotics,Data Infrastructure Engineer,complete_scan
+ashby:verne:bb78cdd4-449b-49f0-bd10-2c62fc85f83b,2027-01-01T11:12:58.643Z,2026-11-25T04:15:57.751Z,37.3,Verne Robotics,Engineering Intern,complete_scan
+ashby:elevenlabs:ce3d5a59-fb8c-482b-bc3f-60e44576c5e0,2027-01-01T11:12:58.643Z,2026-11-19T19:34:22.449Z,42.7,ElevenLabs,Full-Stack Engineer (Backend Leaning) - Platform Engineering,complete_scan
+ashby:elevenlabs:e4e0450f-d139-4f8e-b210-2f326a680d90,2027-01-01T11:12:58.643Z,2026-11-19T19:34:22.449Z,42.7,ElevenLabs,Full-Stack Engineer (Backend Leaning) - Payments Engineering,complete_scan
+ashby:elevenlabs:98f8ca46-95d1-40ad-8b41-f6d9c6860840,2027-01-01T11:12:58.643Z,2026-11-19T19:34:22.449Z,42.7,ElevenLabs,Account Executive - Enterprise - Financial Services,complete_scan
+amazon:jobs:10618118,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Amazon / AWS,"Senior Product Manager, Amazon Customer Service",complete_pass
+amazon:jobs:10636192,2027-01-01T11:12:58.643Z,2026-12-22T23:13:01.003Z,9.5,Amazon / AWS,"Finance Manager, CPL Tech, Prime Video Finance",complete_pass
+amazon:jobs:10631973,2027-01-01T11:12:58.643Z,2026-12-17T19:12:59.841Z,14.7,Amazon / AWS,"Solutions Architect II, Applied AI Solutions Partner GTM",complete_pass
+amazon:jobs:10635829,2027-01-01T11:12:58.643Z,2026-12-22T23:13:01.003Z,9.5,Amazon / AWS,"Technical Infrastructure Program Manager, Data Center Commissioning, AWS Infrastructure Services, AWS Commissioning (ACx) AMER",complete_pass
+amazon:jobs:10631609,2027-01-01T11:12:58.643Z,2026-12-17T11:12:51.763Z,15,Amazon / AWS,Technical Program Manager II,complete_pass
+amazon:jobs:10607763,2027-01-01T11:12:58.643Z,2026-12-20T19:12:55.557Z,11.7,Amazon / AWS,"Sr. ASIC Design Engineer, Amazon Leo",complete_pass
+amazon:jobs:10605054,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Amazon / AWS,Transportation Operations Manager,complete_pass
+amazon:jobs:10607461,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,EHS Specialist,complete_pass
+amazon:jobs:10598902,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Amazon / AWS,"Sr. Software Dev Engineer, Amazon Leo Customer Terminal Software",complete_pass
+amazon:jobs:10606186,2027-01-01T11:12:58.643Z,2026-12-03T12:40:48.844Z,28.9,Amazon / AWS,Operations Manager,complete_pass
+amazon:jobs:10598236,2027-01-01T11:12:58.643Z,2026-11-19T19:34:22.449Z,42.7,Amazon / AWS,"Tech Infra Program Manager, Global Connectivity Infrastructure Development - Government Fiber Deployment",complete_pass
+amazon:jobs:10595783,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Amazon / AWS,"Applied Scientist, AWS Science of Security, AWS Provable Security",complete_pass
+amazon:jobs:10595826,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,Area Manager II ,complete_pass
+amazon:jobs:10596638,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,EHS Specialist,complete_pass
+amazon:jobs:10606608,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,Injury Prevention Specialist,complete_pass
+amazon:jobs:10602792,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,Supply Chain Manager I,complete_pass
+amazon:jobs:10591711,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,"IT Support Associate II, OTS ",complete_pass
+amazon:jobs:10587687,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,"Software Development Engineer, Ads - Publisher Technology",complete_pass
+amazon:jobs:10591320,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,Engineering Operations Technician (Night Shift),complete_pass
+amazon:jobs:10604636,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Amazon / AWS,"Art Director , Brand Innovation Lab ",complete_pass
+amazon:jobs:10590169,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,"Sr. Customer Advocacy Manager, US Immigration",complete_pass
+amazon:jobs:10582692,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,"Prime Air Area Manager, Amazon Prime Air",complete_pass
+amazon:jobs:10585223,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,"Performance Ops Specialist II, Delivery Feedback and Insights ",complete_pass
+amazon:jobs:10581486,2027-01-01T11:12:58.643Z,2026-11-21T21:58:58.541Z,40.6,Amazon / AWS,"Operations Manager, XLFC",complete_pass
+amazon:jobs:10578077,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,"Technician III - Nights, re:Cycle Reverse Logistics ",complete_pass
+amazon:jobs:10578071,2027-01-01T11:12:58.643Z,2026-12-20T21:48:51.270Z,11.6,Amazon / AWS,"Technician III, re:Cycle Reverse Logistics ",complete_pass
+amazon:jobs:10577303,2027-01-01T11:12:58.643Z,2026-11-19T19:34:22.449Z,42.7,Amazon / AWS,"Principal Product Manager - Technical, Mechanical Infrastructure, Data Center Engineering",complete_pass
+amazon:jobs:10589198,2027-01-01T11:12:58.643Z,2026-11-21T21:58:58.541Z,40.6,Amazon / AWS,"Audit Manager - Internal Controls, WWGS GRC",complete_pass
+gh:robinhood:8417892,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Capital Markets Intern (Summer 2027),complete_scan
+gh:robinhood:8415840,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Corporate and Commercial Legal Intern (Summer 2027),complete_scan
+gh:robinhood:8383411,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Corporate Systems Intern (Summer 2027),complete_scan
+gh:robinhood:8417835,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Corporate Treasury Operations Intern (Summer 2027),complete_scan
+gh:robinhood:8421058,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Crypto Compliance Intern (Summer 2027),complete_scan
+gh:robinhood:8417792,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Crypto Legal Intern (Summer 2027),complete_scan
+gh:robinhood:8383312,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Enterprise Security Intern (Summer 2027),complete_scan
+gh:robinhood:8430220,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Financial Analyst Intern (Summer 2027),complete_scan
+gh:robinhood:8475675,2027-01-01T11:12:58.643Z,2026-12-12T11:12:53.358Z,20,Robinhood,Financial Reporting Intern (Summer 2027),complete_scan
+gh:robinhood:8415762,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Government Affairs Intern (Summer 2027),complete_scan
+gh:robinhood:8412547,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Internal Audit Intern (Summer 2027),complete_scan
+gh:robinhood:8412429,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Internal Communications Intern (Summer 2027),complete_scan
+gh:robinhood:8406644,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,Product Design Intern (Summer 2027),complete_scan
+gh:robinhood:8207970,2027-01-01T11:12:58.643Z,2026-12-22T23:13:01.003Z,9.5,Robinhood,Security Risk Management Intern (Summer 2027),complete_scan
+gh:robinhood:8417735,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Robinhood,"Software Engineering Intern, iOS (Summer 2027)",complete_scan
+phenom:pwc:PUVPUIUS765414WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,PwC,Deals Delivering Deal Value HR Due Diligence Senior Manager,complete_pass
+phenom:pwc:PUVPUIUS771691WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-11-25T04:15:57.751Z,37.3,PwC,Deals Delivering Deal Value HR Due Diligence Senior Associate,complete_pass
+phenom:pwc:PUVPUIUS767746WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,PwC,Deals Accelerated Solutions IT Director,complete_pass
+phenom:pwc:PUVPUIUS772094WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-11-22T15:57:15.604Z,39.8,PwC,Deals Accelerated Solutions IT Senior Manager,complete_pass
+phenom:pwc:PUVPUIUS777599WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,PwC,Deals Accelerated Solutions IT Senior Associate,complete_pass
+phenom:pwc:PUVPUIUS772099WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,PwC,Deals Accelerated Solutions IT Associate,complete_pass
+phenom:pwc:PUVPUIUS772096WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-11-22T15:57:15.604Z,39.8,PwC,Deals Accelerated Solutions IT Manager,complete_pass
+phenom:pwc:PUVPUIUS777543WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,PwC,Clinical Applications Epic Director,complete_pass
+phenom:pwc:PUVPUIUS776526WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-12-11T23:12:57.231Z,20.5,PwC,Deals Delivering Deal Value Senior Associate,complete_pass
+phenom:pwc:PUVPUIUS780713WDEXTERNALENUS,2027-01-01T11:12:58.643Z,2026-12-17T23:12:57.299Z,14.5,PwC,Engineering Recruiter (Experienced - Full Life Cycle),complete_pass
+orc:jpmc:210818328,2027-01-01T11:12:58.643Z,2026-12-19T12:40:24.757Z,12.9,JPMorgan Chase,Consumer Originations Proactive Outbound Manager,complete_scan
+wd:salesforce:JR373274,2027-01-01T11:12:58.643Z,2026-12-23T00:32:15.323Z,9.4,Salesforce,Software Engineer SMTS,complete_search
+wd:salesforce:JR370378-1,2027-01-01T11:12:58.643Z,2026-12-09T17:20:47.792Z,22.7,Salesforce,"AI Builder, Emerging Talent",complete_search
+orc:oracle:322167,2027-01-01T11:12:58.643Z,2026-12-23T19:13:04.183Z,8.7,Oracle,AI Performance Architect,complete_pass
+orc:oracle:354972,2027-01-01T11:12:58.643Z,2026-12-21T23:13:03.307Z,10.5,Oracle,"Director, Data Center Low Voltage",complete_pass
+orc:oracle:354974,2027-01-01T11:12:58.643Z,2026-12-22T11:13:17.874Z,10,Oracle,"Director, Data Center Low Voltage",complete_pass
+orc:oracle:354975,2027-01-01T11:12:58.643Z,2026-12-21T23:13:03.307Z,10.5,Oracle,"Senior Manager, Data Center Low Voltage",complete_pass
+orc:oracle:338594,2027-01-01T11:12:58.643Z,2026-11-19T19:34:22.449Z,42.7,Oracle,Principal Product Manager,complete_pass
+orc:oracle:352182,2027-01-01T11:12:58.643Z,2026-12-09T11:12:57.473Z,23,Oracle,"Director of Physical Security Operations - Port Washington, WI",complete_pass
+google:careers:129552395259519686,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Seed Studio Visual Design Manager, Devices and Services",complete_pass
+google:careers:109369278783726278,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Product Strategy and Operations Lead, Google Play",complete_pass
+google:careers:74126907456529094,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,Data Center Mechanical Engineer,complete_pass
+google:careers:83061264065929926,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,Chrome Product Strategy Manager,complete_pass
+google:careers:100047894081348294,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Senior Product Manager, Google Global Infrastructure",complete_pass
+google:careers:124501792892297926,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Staff Software Engineer, Global Networking Technology",complete_pass
+google:careers:80536235612742342,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Physical Design Technical Lead, ASIC, TPU",complete_pass
+google:careers:140821034382041798,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Group Product Manager, Relevance, GeminiApp, DeepMind",complete_pass
+google:careers:111199141010252486,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Product Manager II, Android XR Hardware and System Health",complete_pass
+google:careers:77783333374698182,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,Data Center Server Operations Manager,complete_pass
+google:careers:81161033095226054,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,Principal Architect,complete_pass
+google:careers:129777644819358406,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Senior Staff Software Engineer, AI/ML Diagnostic Systems and Hardware Coverage",complete_pass
+google:careers:129242332980486854,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,Global Threat Analyst,complete_pass
+google:careers:135708492143960774,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,EHS Operations Program Manager,complete_pass
+google:careers:130740817005290182,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Staff Software Engineer, Backend Infrastructure and Rapid Prototyping, Google Labs",complete_pass
+google:careers:111486873754313414,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Senior Staff Software Engineer, Search Privacy and Trust Engineering",complete_pass
+google:careers:121117835404419782,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,Network Implementation Engineer,complete_pass
+google:careers:122993602241405638,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Senior Product Manager, AI Models and Agentic Platform, Google Distributed Cloud",complete_pass
+google:careers:136102448019186374,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Staff Software Engineer, Front End Infrastructure, Geo",complete_pass
+google:careers:112088495593267910,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Staff AI Engineer, Multimodal Agentic AI for Glasses",complete_pass
+google:careers:143826858654212806,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Technical Program Manager, Gemini Post-Training, Subagents, DeepMind",complete_pass
+google:careers:137573139310617286,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Senior Staff Software Engineer, BigQuery Workload Management",complete_pass
+google:careers:126767008036332230,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Senior Security Engineer, Agentic Red Team, DeepMind",complete_pass
+google:careers:105039887324848838,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Senior Staff Software Engineer, Agentic AI for XR",complete_pass
+google:careers:92250763207549638,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Senior Staff Software Engineer, Uber TL, P2020 Rollouts",complete_pass
+google:careers:79527502413734598,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Technical Program Manager, Data Center Construction",complete_pass
+google:careers:137845506809176774,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Research Scientist, SAMBA, DeepMind",complete_pass
+google:careers:93150318337893062,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Staff Software Engineer, AI Incubation and Rapid Infrastructure Automation",complete_pass
+google:careers:77099986898035398,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Staff Technical Threat Investigator, Trust and Safety Intel Investigations",complete_pass
+google:careers:82669069127295686,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Senior Staff AI Engineer, Multimodal Agentic AI for Glasses",complete_pass
+google:careers:124093064477057734,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Legal Transformer, Compliance, Professional Intelligence, DeepMind",complete_pass
+google:careers:121070831282332358,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Data Center Logistics Operations Manager, Google Cloud",complete_pass
+google:careers:114469614724752070,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Google,"Research Engineer, Gen Media, DeepMind",complete_pass
+google:careers:120262621516440262,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Application Modernization Engineer, Professional Services, Google Cloud",complete_pass
+google:careers:127153245855326918,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Legal Counsel, DeepMind",complete_pass
+google:careers:106386557140640454,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Google,SEC Reporting Manager,complete_pass
+google:careers:130041250584634054,2027-01-01T11:12:58.643Z,2026-11-21T20:30:03.357Z,40.6,Google,"Logistics Operations Manager, Warehouse Operations",complete_pass
+google:careers:120425692834734790,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Senior Business Data Scientist, Ads Finance",complete_pass
+google:careers:93191764772299462,2027-01-01T11:12:58.643Z,2026-11-22T02:50:32.012Z,40.3,Google,CPU RTL Design Engineer,complete_pass
+google:careers:107844585794740934,2027-01-01T11:12:58.643Z,2026-12-01T18:30:11.426Z,30.7,Google,"Network Implementation Engineer, Network Delivery Implementation",complete_pass
+google:careers:72435308817195718,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Program Manager, Data Center Construction",complete_pass
+google:careers:117552394073449158,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Network Implementation Engineer, Network Delivery Implementation",complete_pass
+google:careers:129996941554524870,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Product Manager, Retail Media Networks, DV360 + SA360",complete_pass
+google:careers:122227964191351494,2027-01-01T11:12:58.643Z,2026-11-27T13:16:44.645Z,34.9,Google,"Manager, Novel Testing, Trust and Safety Responsible AI Testing",complete_pass
+google:careers:75419726972363462,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Product Manager II, YouTube Ads Responsibility",complete_pass
+google:careers:126013410927092422,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Federal Security Sales Specialist, Public Sector",complete_pass
+google:careers:73631577468216006,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Social Intelligence Manager, Brand Social",complete_pass
+google:careers:97769504125133510,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Software Engineering Manager, High Performance Networking",complete_pass
+google:careers:124863253044961990,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Staff Site Reliability Engineer, AQI Data SRE",complete_pass
+google:careers:100458286796415686,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,Senior Product Manager,complete_pass
+google:careers:84516398985814726,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Senior Network Engineer, Google Enterprise Network",complete_pass
+google:careers:100321672476664518,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Product Manager II, Google Play Monetization",complete_pass
+google:careers:135794666367787718,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Administrative Business Partner, Google Cloud Security",complete_pass
+google:careers:81013148781290182,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Global Sales Finance Lead, Exchange Platforms and Agency Strategy",complete_pass
+google:careers:107716947956638406,2027-01-01T11:12:58.643Z,2026-12-15T15:12:55.968Z,16.8,Google,"Community Development Manager, Strategic Partnerships Office",complete_pass
+google:careers:79586313400918726,2027-01-01T11:12:58.643Z,2026-11-21T21:58:58.541Z,40.6,Google,"Staff Software Engineer, AI/ML, Generative AI, Ads Safety",complete_pass
+google:careers:132090068096426694,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,Senior Product Manager,complete_pass
+google:careers:78806085346960070,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Senior Design Verification Engineer, TPU Compute",complete_pass
+google:careers:142235536763822790,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,Authorized Training Partner Program Manager,complete_pass
+google:careers:144065798422307526,2027-01-01T11:12:58.643Z,2026-11-21T21:58:58.541Z,40.6,Google,"Senior Test Engineer, Project Suncatcher, Google Cloud",complete_pass
+google:careers:79701762121835206,2027-01-01T11:12:58.643Z,2026-11-21T21:58:58.541Z,40.6,Google,"Staff Software Engineer, AI Data Safety",complete_pass
+google:careers:142095039793636038,2027-01-01T11:12:58.643Z,2026-11-27T13:16:44.645Z,34.9,Google,"Senior Program Manager, Learning Design and Content Management",complete_pass
+google:careers:79215657723273926,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Staff Software Engineer, Mobile and On-Device Agentic AI, XR",complete_pass
+google:careers:132114948841972422,2027-01-01T11:12:58.643Z,2026-11-21T21:58:58.541Z,40.6,Google,"ASIC Design Verification Engineer, Machine Learning",complete_pass
+google:careers:92534162329608902,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Staff Software Engineer, Next Gen Data Platform",complete_pass
+google:careers:87479376664240838,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Senior UX Designer, Chrome Search",complete_pass
+google:careers:108579691996029638,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Scaled Operations Manager, Google Cloud",complete_pass
+google:careers:98920070029157062,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Field Sales Representative, Civilian, Google Public Sector",complete_pass
+google:careers:76577718874841798,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Research Scientist, Women's Health",complete_pass
+google:careers:91432120966095558,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Head of Cross-Solutions GTM Strategic Initiatives, Google Cloud",complete_pass
+google:careers:126245064283169478,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Account Executive, B2B Retail",complete_pass
+google:careers:141607990502269638,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,AI Capabilities and Solutions Program Manager,complete_pass
+google:careers:138280387280282310,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Technical Solutions Engineer I, Infrastructure, Compute, Google Cloud",complete_pass
+google:careers:95832903371367110,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Staff Software Engineer, Data Processing Platform",complete_pass
+google:careers:116076162274206406,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Technical Program Manager, Global Server Operations Network Critical Capacity",complete_pass
+google:careers:98309173208326854,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Senior Research Engineer, AI Assisted Chip Design, DeepMind",complete_pass
+google:careers:99527481484026566,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Technical Solutions Consultant, Global Security Systems and Technology Applied Data and AI Solutions",complete_pass
+google:careers:96344738918998726,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Network Engineer, GEN Network Engineering",complete_pass
+google:careers:86543142513189574,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Energy Strategic Negotiator, Origination and Partnerships",complete_pass
+google:careers:96764889799762630,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Senior Cyber Defense Consultant, Mandiant Google Cloud",complete_pass
+google:careers:75143955712221894,2027-01-01T11:12:58.643Z,2026-11-25T19:14:28.472Z,36.7,Google,"Cyber Defense Manager, Mandiant, Google Cloud",complete_pass
+google:careers:72380539394237126,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,Data Center Services Metro Lead,complete_pass
+google:careers:97596408353170118,2027-01-01T11:12:58.643Z,2026-11-20T03:13:07.351Z,42.3,Google,"Principal, Silicon Technology Sourcing and Strategic Partnerships",complete_pass
+google:careers:91535117503079110,2027-01-01T11:12:58.643Z,2026-12-03T01:01:20.817Z,29.4,Google,"Network Implementation Engineer, Network Delivery Implementation",complete_pass
+google:careers:96822133123883718,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Associate Principal Analyst, Trust and Safety, RAI Neutrality",complete_pass
+google:careers:122227998551089862,2027-01-01T11:12:58.643Z,2026-11-26T17:02:37.856Z,35.8,Google,"Executive Strategy Manager, Cloud Marketing",complete_pass
+google:careers:102052084735451846,2027-01-01T11:12:58.643Z,2026-11-21T23:36:19.243Z,40.5,Google,"Senior Staff Software Engineer, High Performance Networking, Platforms Infrastructure Engineering",complete_pass

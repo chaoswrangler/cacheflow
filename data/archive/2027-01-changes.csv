@@ -1,0 +1,66 @@
+uid,changed_at,employer,title,change,was,now
+amazon:jobs:10630485,2027-01-01T11:12:58.643Z,Amazon / AWS,"Program Manager, Amazon Leo",reopened,2026-12-27T23:12:59.015Z,2027-01-01T11:12:58.643Z
+amazon:jobs:10598371,2027-01-01T11:12:58.643Z,Amazon / AWS,"Delivery Consultant- DevOps, AWS Professional Services",reopened,2026-12-27T11:13:00.606Z,2027-01-01T11:12:58.643Z
+amazon:jobs:10628280,2027-01-01T11:12:58.643Z,Amazon / AWS,"Sr. Data Engineer, ACE RTX",reopened,2026-12-29T11:12:57.875Z,2027-01-01T11:12:58.643Z
+orc:jpmc:210786434,2027-01-01T11:12:58.643Z,JPMorgan Chase,Liquidity & Account Solutions- Analytics & AI Enablement - Vice President,reopened,2026-12-21T11:13:00.143Z,2027-01-01T11:12:58.643Z
+orc:oracle:348474,2027-01-01T11:12:58.643Z,Oracle,Senior Site Reliability Engineer,reopened,2026-12-11T23:12:57.231Z,2027-01-01T11:12:58.643Z
+orc:oracle:348474,2027-01-01T11:12:58.643Z,Oracle,Senior Site Reliability Engineer,reposted,2026-10-22T00:00:00.000Z,2026-12-31T00:00:00.000Z
+ms:eightfold:1970393556950856,2027-01-01T11:12:58.643Z,Microsoft,Principal Security Engineer Manager,reopened,2026-12-26T19:12:59.333Z,2027-01-01T11:12:58.643Z
+ms:eightfold:1970393556950856,2027-01-01T11:12:58.643Z,Microsoft,Principal Security Engineer Manager,reposted,2026-09-10T17:41:23.000Z,2026-12-31T01:17:55.000Z
+ms:eightfold:1970393557075581,2027-01-01T11:12:58.643Z,Microsoft,Principal Software Engineer,reopened,2026-12-28T11:13:02.484Z,2027-01-01T11:12:58.643Z
+ms:eightfold:1970393557075581,2027-01-01T11:12:58.643Z,Microsoft,Principal Software Engineer,reposted,2026-11-30T20:31:44.000Z,2026-12-31T00:58:25.000Z
+ms:eightfold:1970393557046329,2027-01-01T11:12:58.643Z,Microsoft,Principal Product Engineer,reopened,2026-12-18T19:12:56.090Z,2027-01-01T11:12:58.643Z
+ms:eightfold:1970393557046329,2027-01-01T11:12:58.643Z,Microsoft,Principal Product Engineer,reposted,2026-11-09T20:49:51.000Z,2026-12-30T17:02:23.000Z
+ms:eightfold:1970393556944449,2027-01-01T11:12:58.643Z,Microsoft,Senior Security Engineer and Principal Security Engineer (Multiple Positions),reposted,2026-09-16T17:13:16.000Z,2026-12-31T01:08:44.000Z
+avature:deloitte:375411,2027-01-01T11:12:58.643Z,Deloitte,US E - GPS Consulting Services - Medical Logistics Planner Manager - EP/SCNO MySource# 787346,pay,none,125000-208300
+avature:deloitte:375411,2027-01-01T11:12:58.643Z,Deloitte,US E - GPS Consulting Services - Medical Logistics Planner Manager - EP/SCNO MySource# 787346,title,"Medical Logistics Planner, Strategy, Growth, and Transformation Manager",US E - GPS Consulting Services - Medical Logistics Planner Manager - EP/SCNO MySource# 787346
+avature:deloitte:369306,2027-01-01T11:12:58.643Z,Deloitte,US E - GPS - Consulting Services - Human Capital Cyber Talent Project Manager - Project/L55 - MySource #762360,pay,none,131000-218300
+avature:deloitte:369306,2027-01-01T11:12:58.643Z,Deloitte,US E - GPS - Consulting Services - Human Capital Cyber Talent Project Manager - Project/L55 - MySource #762360,title,"Human Capital Project Manager, Cyber Talent Optimization with Active TS/SCI with Polygraph Clearance",US E - GPS - Consulting Services - Human Capital Cyber Talent Project Manager - Project/L55 - MySource #762360
+avature:deloitte:379345,2027-01-01T11:12:58.643Z,Deloitte,"US E- GPS Consulting Services- Senior Manager, Strategy, Growth, and Transformation- Core- Customer/CS&D- Profile (AS)",pay,none,203000-338300
+avature:deloitte:379345,2027-01-01T11:12:58.643Z,Deloitte,"US E- GPS Consulting Services- Senior Manager, Strategy, Growth, and Transformation- Core- Customer/CS&D- Profile (AS)",title,"Senior Manager, Strategy, Growth, and Transformation","US E- GPS Consulting Services- Senior Manager, Strategy, Growth, and Transformation- Core- Customer/CS&D- Profile (AS)"
+ashby:verne:34b8ec26-2bb0-47b0-912c-09fa0389b2c6,2027-01-01T11:12:58.643Z,Verne Robotics,"Software Engineer, Machine Learning",title,Software Engineer,"Software Engineer, Machine Learning"
+ashby:verne:e8d61490-789c-4912-a445-2095d438a147,2027-01-01T11:12:58.643Z,Verne Robotics,Forward Deployed Engineer,pay,52000-72800,70000-90000
+ashby:verne:e8d61490-789c-4912-a445-2095d438a147,2027-01-01T11:12:58.643Z,Verne Robotics,Forward Deployed Engineer,title,Robot Operations Engineer,Forward Deployed Engineer
+ashby:verne:c84bc1b7-3a00-4b7f-a7c1-872e3acd0ce4,2027-01-01T11:12:58.643Z,Verne Robotics,"Electrical Engineer, Robotics Hardware",title,Electrical Engineer,"Electrical Engineer, Robotics Hardware"
+gh:dropbox:8433783,2027-01-01T11:12:58.643Z,Dropbox,"Account Executive, Acquisition",pay,187900-254100,197400-267000
+gh:dropbox:8487913,2027-01-01T11:12:58.643Z,Dropbox,"Account Executive, Growth",pay,146500-198300,153800-208000
+gh:dropbox:8328511,2027-01-01T11:12:58.643Z,Dropbox,Application Security Engineer,pay,193500-261900,198900-269100
+gh:dropbox:8415561,2027-01-01T11:12:58.643Z,Dropbox,"Backend Product Software Engineer, Product Trust",pay,183600-248400,189000-255600
+gh:dropbox:8457829,2027-01-01T11:12:58.643Z,Dropbox," Business Development Representative, DBX Agent Cloud",pay,91800-124200,94500-127900
+gh:dropbox:8465427,2027-01-01T11:12:58.643Z,Dropbox,Chief of Staff to CTO,pay,173300-234500,178200-241200
+gh:dropbox:8431856,2027-01-01T11:12:58.643Z,Dropbox,Compliance Program Manager,pay,135400-183200,138500-187300
+gh:dropbox:8411603,2027-01-01T11:12:58.643Z,Dropbox,Customer Success Business Operations Manager,pay,143800-194600,147600-199800
+gh:dropbox:8427989,2027-01-01T11:12:58.643Z,Dropbox,"Developer Marketing Manager, Campaigns & Ecosystem",pay,138500-187300,142300-192500
+gh:dropbox:8275002,2027-01-01T11:12:58.643Z,Dropbox,Director of Pricing and Packaging,pay,253300-342700,261000-353100
+gh:dropbox:8417461,2027-01-01T11:12:58.643Z,Dropbox,Director of Product Design,pay,235600-318800,244800-331200
+gh:dropbox:8048844,2027-01-01T11:12:58.643Z,Dropbox,"Director, Strategic AI Partnerships",pay,253300-342700,261000-353100
+gh:dropbox:8328491,2027-01-01T11:12:58.643Z,Dropbox,"FDE & AI Platform Engineering Manager, Corp IT",pay,167500-226700,173700-234900
+gh:dropbox:8381092,2027-01-01T11:12:58.643Z,Dropbox,"Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",pay,143800-194600,147600-199800
+gh:dropbox:8386762,2027-01-01T11:12:58.643Z,Dropbox,"Finance Transformation Project Manager, Order to Cash",pay,117000-158400,120500-163100
+gh:dropbox:8381085,2027-01-01T11:12:58.643Z,Dropbox,Finsys Record to Report Functional Lead,pay,162200-219400,166800-225600
+gh:dropbox:8494967,2027-01-01T11:12:58.643Z,Dropbox,Global Sales Productivity Lead,pay,138500-187300,142300-192500
+gh:dropbox:8522670,2027-01-01T11:12:58.643Z,Dropbox,"Infrastructure Software Engineer, Fleet Automation",pay,183600-248400,189000-255600
+gh:dropbox:8366660,2027-01-01T11:12:58.643Z,Dropbox,"Marketing Analytics Manager, Revenue Operations",pay,152200-206000,156500-211700
+gh:dropbox:8433775,2027-01-01T11:12:58.643Z,Dropbox,Partner Sales Manager - LATAM ,pay,218800-296000,225700-305300
+gh:dropbox:8469729,2027-01-01T11:12:58.643Z,Dropbox,"Principal Product Manager, Tigris Agent Cloud   ",pay,272000-368000,282200-381800
+gh:dropbox:8494956,2027-01-01T11:12:58.643Z,Dropbox,"Program Manager, GTM Enablement Onboarding & Content",pay,138500-187300,142300-192500
+gh:dropbox:8328568,2027-01-01T11:12:58.643Z,Dropbox,"Security Engineer, Offensive Security",pay,193500-261900,198900-269100
+gh:dropbox:8301489,2027-01-01T11:12:58.643Z,Dropbox,"Senior Atlassian Cloud Engineer, Confluence & AI Enablement",pay,162200-219400,166800-225600
+gh:dropbox:8328529,2027-01-01T11:12:58.643Z,Dropbox,"Senior Atlassian Cloud Engineer, Jira Service Management",pay,162200-219400,166800-225600
+gh:dropbox:8430013,2027-01-01T11:12:58.643Z,Dropbox,Senior Business Development Manager,pay,210800-285200,217200-293800
+gh:dropbox:8356941,2027-01-01T11:12:58.643Z,Dropbox,"Senior Client Platform Engineer, Endpoint Platform & Automation",pay,159100-215300,163700-221500
+gh:dropbox:8280093,2027-01-01T11:12:58.643Z,Dropbox,"Senior Corporate Enterprise Platform Engineer, Windows",pay,159100-215300,163700-221500
+gh:dropbox:8430025,2027-01-01T11:12:58.643Z,Dropbox,"Senior Developer Support Engineer, Object Storage",pay,182500-246900,187100-253100
+gh:dropbox:8430062,2027-01-01T11:12:58.643Z,Dropbox,"Senior Product Manager, Web Experience",pay,138500-187300,142300-192500
+gh:dropbox:8405839,2027-01-01T11:12:58.643Z,Dropbox,"Senior Program Manager, Talent Acquisition Strategy",pay,173300-234500,178200-241200
+gh:dropbox:8328546,2027-01-01T11:12:58.643Z,Dropbox,"Senior Security Engineer, AI Security",pay,214200-289800,220300-298100
+gh:dropbox:8328556,2027-01-01T11:12:58.643Z,Dropbox,"Senior Security Engineer, Offensive Security",pay,214200-289800,220300-298100
+gh:dropbox:8411560,2027-01-01T11:12:58.643Z,Dropbox,"Senior Solutions Engineer, DBX Agent Cloud",pay,215500-291500,219700-297300
+gh:dropbox:8430006,2027-01-01T11:12:58.643Z,Dropbox,Senior Venture Capital & Private Equity Partnerships Manager,pay,210800-285200,217200-293800
+gh:dropbox:8443107,2027-01-01T11:12:58.643Z,Dropbox,"Staff Backend Product Software Engineer, Tigris Agent Cloud",pay,248200-335800,256700-347300
+gh:dropbox:8469714,2027-01-01T11:12:58.643Z,Dropbox,"Staff Infrastructure Software Engineer, Tigris Agent Cloud",pay,248200-335800,256700-347300
+gh:dropbox:8412492,2027-01-01T11:12:58.643Z,Dropbox,"Staff Product Marketing Manager, Dropbox Agent Cloud ",pay,185100-250500,191300-258700
+gh:dropbox:8411607,2027-01-01T11:12:58.643Z,Dropbox,"Technical Account Manager, Dropbox Agent Cloud",pay,201900-273100,206100-278900
+gh:robinhood:7580272,2027-01-01T11:12:58.643Z,Robinhood,"Customer Experience Representative, Advanced Services",pay,none,28.1-40
+gh:zuora:8397585,2027-01-01T11:12:58.643Z,Zuora,"Customer Solutions Engineer, Zuora + Workday Financial Management (FINS)",pay,128800-193000,128800-193200
+gh:zuora:8448636,2027-01-01T11:12:58.643Z,Zuora,"Manager, Customer Solutions Engineering",pay,109500-146154,128800-193200
