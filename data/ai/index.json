@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-02T11:31:51.774Z",
+ "generated_at": "2027-01-02T15:31:55.930Z",
  "window_hours": 24,
  "files": [
   {
    "category": "product",
    "label": "Product management (Product & program management)",
    "file": "data/ai/new/product-management.txt",
-   "roles": 14,
+   "roles": 13,
    "part": 1,
    "parts": 1
   },
@@ -14,7 +14,7 @@
    "category": "tpm",
    "label": "Program & project management (Product & program management)",
    "file": "data/ai/new/program-and-project-management.txt",
-   "roles": 4,
+   "roles": 2,
    "part": 1,
    "parts": 1
   },
@@ -30,7 +30,7 @@
    "category": "marketing",
    "label": "Brand, content & communications (Marketing & GTM)",
    "file": "data/ai/new/brand-content-and-communications.txt",
-   "roles": 4,
+   "roles": 3,
    "part": 1,
    "parts": 1
   },
@@ -46,7 +46,7 @@
    "category": "gtm",
    "label": "GTM strategy & revenue operations (Marketing & GTM)",
    "file": "data/ai/new/gtm-strategy-and-revenue-operations.txt",
-   "roles": 6,
+   "roles": 5,
    "part": 1,
    "parts": 1
   },
@@ -70,7 +70,7 @@
    "category": "se",
    "label": "Sales & solutions engineering (Sales & customer success)",
    "file": "data/ai/new/sales-and-solutions-engineering.txt",
-   "roles": 16,
+   "roles": 14,
    "part": 1,
    "parts": 1
   },
@@ -158,7 +158,7 @@
    "category": "ai",
    "label": "AI strategy & solutions (AI, engineering & data)",
    "file": "data/ai/new/ai-strategy-and-solutions.txt",
-   "roles": 5,
+   "roles": 7,
    "part": 1,
    "parts": 1
   },
@@ -174,7 +174,7 @@
    "category": "eng",
    "label": "Software & infrastructure engineering (AI, engineering & data)",
    "file": "data/ai/new/software-and-infrastructure-engineering.txt",
-   "roles": 33,
+   "roles": 38,
    "part": 1,
    "parts": 1
   },
@@ -230,7 +230,7 @@
    "category": "other",
    "label": "Other roles (Corporate functions)",
    "file": "data/ai/new/other-roles.txt",
-   "roles": 179,
+   "roles": 138,
    "part": 1,
    "parts": 1
   }

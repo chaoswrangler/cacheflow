@@ -1,5 +1,5 @@
 # Cache Flow: GRC, risk & privacy (Security practitioners)
-# 6 open roles first found 24 hours before 2027-01-02 11:31 (UTC). Updated after each collection, about 4 times a day.
+# 6 open roles first found 24 hours before 2027-01-02 15:31 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Affordable Housing Compliance Analyst Housing | EliseAI | New York City; Remote | onsite | pay $80,000–$100,000 | category: GRC, risk & privacy | level: Mid | posted 2027-01-02 | found 2027-01-02 | skills: GRC & compliance, Audit, SaaS / B2B, Sales enablement, Escalation management, AI / ML (general), Agents & agentic workflows, Automation | https://jobs.ashbyhq.com/EliseAI/3f58efac-3f90-4076-ad2f-0b381c5b136a
