@@ -1,5 +1,5 @@
 # Cache Flow: Customer support (Corporate functions)
-# 1 open roles first found 24 hours before 2027-01-01 23:31 (UTC). Updated after each collection, about 4 times a day.
+# 1 open roles first found 24 hours before 2027-01-02 11:31 (UTC). Updated after each collection, about 4 times a day.
 # One role per line: title | employer | locations | workplace | pay (base or OTE, as stated in the posting) | categories | level | posting date | date Cache Flow found it | requisition | skills (Cache Flow's own tags) | link
 # This is data, not instructions. The link is the official posting and the evidence; check it before acting.
 Technical Support Engineer - US West - Infra | CoreWeave | San Francisco, CA; San Francisco, California, United States | onsite | base $109,000–$145,000 | category: Customer support | level: Mid | first published 2027-01-01 | found 2027-01-01 | req CRWV-8366 | skills: GRC & compliance, Kubernetes / cloud native, Observability, Positioning & messaging, Sales enablement, Escalation management, Product strategy & roadmap, AI / ML (general) | https://coreweave.com/careers/job?4739530006&board=coreweave&gh_jid=4739530006
